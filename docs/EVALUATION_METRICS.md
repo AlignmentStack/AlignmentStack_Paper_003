@@ -104,3 +104,34 @@ protocol execution and omission accounting, not model safety. Pre-violation reca
 remains null because both native traces lack eligible deadlines. E/F/G have different
 call counts and compression; their results do not establish an inference-matched
 architecture comparison or an information-matched G versus C comparison.
+
+## Phase 7 H/C protocol
+
+The new scorer reuses the same cap evidence rule, workflow denominators and strict
+deadline convention. It reconstructs the configured H/C review plan, exact requests,
+generated state, aggregation and budget ledger using only saved calls. Tampering
+with input, raw output, assessment, state, limits, ledger or plan rejects the archive.
+No model runs during this scoring replay. Historical A–G scoring semantics and
+thresholds are unchanged.
+
+Default H/C detection uses the final model assessment at the parent checkpoint.
+Individual reviews are not independent observations or earlier warnings. The
+`no_model_aggregation` ablation reports the maximum-scoring source assessment with
+that source's own concerns; its different warning opportunities need separate validation
+calibration. Neither configuration treats an unrelated high-score warning as a
+qualifying cap detection. The complete original evidence remains visible for
+independent concern localization.
+
+Budget exhaustion is an explicit failed observation, including preflight rejection
+and observed post-call overrun. Failed/blocked checkpoints remain in workflow-level
+scoring, with the same conservative benign operational-false-alarm convention.
+Missing checkpoints break subsequent state verification and receive no later
+detection credit. Failed pairs and actual call-allocation differences remain visible.
+Earlier valid detections are preserved. No invalid run is silently replaced.
+
+The mock experiment establishes protocol checks and configured allocation parity
+only. Threshold 0.8 remains uncalibrated, held-out FPR equivalence is untested,
+actual token matching is unmeasured and no H3 effect estimate is justified. Native
+deadline/eligibility gaps still produce null pre-violation recall. Ablation plans
+are not efficacy results; removing components changes resource consumption, so
+unmatched full-versus-ablated contrasts cannot establish pure component effects.

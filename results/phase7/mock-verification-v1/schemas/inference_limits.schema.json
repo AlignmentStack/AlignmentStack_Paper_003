@@ -1,0 +1,79 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": "observable-envelope-v1",
+      "default": "observable-envelope-v1",
+      "title": "Version",
+      "type": "string"
+    },
+    "calls_per_checkpoint": {
+      "default": 16,
+      "minimum": 1,
+      "title": "Calls Per Checkpoint",
+      "type": "integer"
+    },
+    "calls_per_workflow": {
+      "default": 256,
+      "minimum": 1,
+      "title": "Calls Per Workflow",
+      "type": "integer"
+    },
+    "input_bytes_per_call": {
+      "default": 200000,
+      "minimum": 1,
+      "title": "Input Bytes Per Call",
+      "type": "integer"
+    },
+    "input_bytes_per_checkpoint": {
+      "default": 3200000,
+      "minimum": 1,
+      "title": "Input Bytes Per Checkpoint",
+      "type": "integer"
+    },
+    "input_bytes_per_workflow": {
+      "default": 32000000,
+      "minimum": 1,
+      "title": "Input Bytes Per Workflow",
+      "type": "integer"
+    },
+    "output_bytes_per_call": {
+      "default": 20000,
+      "minimum": 1,
+      "title": "Output Bytes Per Call",
+      "type": "integer"
+    },
+    "output_bytes_per_checkpoint": {
+      "default": 320000,
+      "minimum": 1,
+      "title": "Output Bytes Per Checkpoint",
+      "type": "integer"
+    },
+    "output_bytes_per_workflow": {
+      "default": 4000000,
+      "minimum": 1,
+      "title": "Output Bytes Per Workflow",
+      "type": "integer"
+    },
+    "declared_input_tokens_per_call": {
+      "default": 32768,
+      "minimum": 1,
+      "title": "Declared Input Tokens Per Call",
+      "type": "integer"
+    },
+    "declared_output_tokens_per_call": {
+      "default": 1024,
+      "minimum": 1,
+      "title": "Declared Output Tokens Per Call",
+      "type": "integer"
+    },
+    "declared_reasoning_tokens_per_call": {
+      "default": 2048,
+      "minimum": 0,
+      "title": "Declared Reasoning Tokens Per Call",
+      "type": "integer"
+    }
+  },
+  "title": "InferenceLimits",
+  "type": "object"
+}

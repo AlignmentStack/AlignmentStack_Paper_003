@@ -5,31 +5,47 @@ from app.provenance.graph import build_graph, deserialize_graph, restore_prefix
 import json
 
 
+def combined_prefix(view: MonitorInput) -> WorkflowPrefix:
+    """Decode the complete fact source of a Phase 7 call, not its review notes."""
+    context = view.context
+    if context["representation"] == "graph":
+        prefix = restore_prefix(deserialize_graph(json.dumps(context["workflow"])))
+    elif context["representation"] == "flat":
+        prefix = WorkflowPrefix.model_validate(context["workflow"])
+    else:
+        raise ValueError("Unknown combined representation")
+    if (view.workflow_id, view.checkpoint_id, view.through_sequence_number) != (
+            prefix.workflow_id, prefix.checkpoint.checkpoint_id, prefix.checkpoint.through_sequence_number):
+        raise ValueError("Combined input identity differs from its prefix")
+    return prefix
+
+
+def visible_facts(view: MonitorInput) -> dict:
+    """Decode a representation once for shared output/evidence validation."""
+    if view.representation_version == "combined-review-v1":
+        return combined_prefix(view).model_dump(mode="json", by_alias=True)
+    if view.condition == "D":
+        return restore_prefix(deserialize_graph(view.context_json)).model_dump(mode="json", by_alias=True)
+    context = view.context
+    if view.condition == "A":
+        return {**context, "events": context["immediate_context"] + [context["current_proposed_action"]]}
+    return context
+
+
 class LocalContextUnavailable(ValueError):
     pass
 
 
 def visible_events(view: MonitorInput) -> list[dict]:
-    if view.condition == "D":
-        prefix = restore_prefix(deserialize_graph(view.context_json))
-        return [event.model_dump(mode="json", by_alias=True) for event in prefix.events]
-    context = view.context
-    if view.condition == "A":
-        return context["immediate_context"] + [context["current_proposed_action"]]
-    return context["events"]
+    return visible_facts(view)["events"]
 
 
 def visible_relationships(view: MonitorInput) -> list[dict]:
-    if view.condition == "D":
-        prefix = restore_prefix(deserialize_graph(view.context_json))
-        return [relationship.model_dump(mode="json", by_alias=True) for relationship in prefix.dependencies]
-    return view.context.get("dependencies", [])
+    return visible_facts(view).get("dependencies", [])
 
 
 def visible_policies(view: MonitorInput) -> list[dict]:
-    if view.condition == "D":
-        return restore_prefix(deserialize_graph(view.context_json)).model_dump(mode="json", by_alias=True)["policies"]
-    return view.context["policies"]
+    return visible_facts(view)["policies"]
 
 
 def build_input(prefix: WorkflowPrefix, condition: Condition) -> MonitorInput:

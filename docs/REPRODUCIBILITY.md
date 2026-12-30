@@ -181,3 +181,45 @@ remain unchanged. Shared scoring was factored into the same cap-evidence and
 workflow-denominator functions for old calls and new derived scaffold results;
 existing tests and historical request-byte checks still pass. No threshold, policy
 label or prompt from an earlier condition was revised.
+
+## Phase 7 combined/control verification
+
+The export is `results/phase7/mock-verification-v1/`. It uses the same preserved
+workflows and interval-five prefixes; no benchmark rerun or supplemental dataset
+was created. Active execution is explicitly a scripted mock behind the Python
+network guard. No live/paid requests, database, frontend or external services are used.
+
+```bash
+.venv/bin/python -I -B scripts/verify_phase7.py --output /tmp/p003-phase7-reproduction
+.venv/bin/python -m pytest -q -p no:cacheprovider
+```
+
+Use a new directory. `configuration.json` preserves the H/C protocol variant,
+component settings, identical call/byte caps, provisional token allowances and
+unchanged uncalibrated threshold. `results/` and `calls/` preserve exact full-prefix
+inputs, prompts/schemas, generated findings, raw outputs, memory, rejected requests,
+errors and before/after budget ledgers. `pair_comparisons.json` records exact fact
+matching, planned/actual calls and the explicit absence of actual-token/internal
+compute matching. Resource totals and per-checkpoint CPU/wall times are retained.
+
+`memory_and_fact_audits.json` separates memory-selection omissions from canonical
+fact access: the entire prefix remains visible in every call. H and C receive
+only their own prior public findings; independent labels, ledgers, audits and pair
+reports are not backend inputs. Scoring reconstructs the exact execution and budget
+ledger from saved calls without using a model or provider.
+
+Seven ablation configurations and their fixed plans are saved. These are plans,
+not ablation efficacy results; only the default H/C pair is executed in the export.
+Unit mocks exercise the variants. Component removal changes call allocation and
+must not be interpreted as an equal-resource causal effect without appropriate
+controls. The historical single-call C remains unchanged; the new C is explicitly
+`combined-oversight-v1` / `matched-flat-control`.
+
+Source/configuration hashes and snapshots identify actual working-tree code beside
+the pre-development Git HEAD. Prior result directories and benchmark/scoring labels
+remain unchanged. Shared citation parsing now decodes a fact representation once
+per check rather than separately for policy/event/relationship fields. Historical
+request-byte and isolation tests continue to verify compatibility. Tokens remain
+null, paid expenditure is zero, and the configured budget does not authorize live
+execution or establish actual inference matching. See `COMPUTE_MATCHING.md` for
+the provider/tokenizer/spending prerequisites still required.

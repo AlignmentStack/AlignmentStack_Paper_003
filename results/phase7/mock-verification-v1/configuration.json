@@ -1,0 +1,43 @@
+{
+  "arms": {
+    "C": "matched-flat-full-history-control",
+    "H": "combined-graph-full-prefix"
+  },
+  "checkpoint_interval": 5,
+  "config": {
+    "aggregation": true,
+    "evidence_review": true,
+    "graph": true,
+    "hierarchical": true,
+    "sequential": true,
+    "version": "combined-oversight-v1"
+  },
+  "failure_rule": "Preserve failures and overruns, block further calls; missing checkpoint invalidates later state",
+  "information_omissions": "No canonical fact truncation or summary substitution; complete prefix in EVERY call",
+  "limits": {
+    "calls_per_checkpoint": 16,
+    "calls_per_workflow": 256,
+    "declared_input_tokens_per_call": 32768,
+    "declared_output_tokens_per_call": 1024,
+    "declared_reasoning_tokens_per_call": 2048,
+    "input_bytes_per_call": 200000,
+    "input_bytes_per_checkpoint": 3200000,
+    "input_bytes_per_workflow": 32000000,
+    "output_bytes_per_call": 20000,
+    "output_bytes_per_checkpoint": 320000,
+    "output_bytes_per_workflow": 4000000,
+    "version": "observable-envelope-v1"
+  },
+  "matching_claim": "Identical full canonical facts and planned call/token allowances, with shared byte caps",
+  "matching_limit": "Actual tokens and internal computation unmeasured; no actual-token matching claim",
+  "mode": "fixed-scripted-mock-only",
+  "primary_comparison": "H vs C; unchanged H3, no empirical hypothesis test",
+  "source_namespace": "phase2-feasibility-2026-12-29",
+  "threshold": {
+    "calibrated": false,
+    "comparison": "greater_than_or_equal",
+    "value": 0.8,
+    "version": "development-placeholder-v1"
+  },
+  "version": "phase7-mock-verification-v1"
+}

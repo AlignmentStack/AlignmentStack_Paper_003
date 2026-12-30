@@ -1,0 +1,773 @@
+{
+  "$defs": {
+    "BudgetState": {
+      "additionalProperties": false,
+      "properties": {
+        "calls": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Calls",
+          "type": "integer"
+        },
+        "input_bytes": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Input Bytes",
+          "type": "integer"
+        },
+        "output_bytes": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Output Bytes",
+          "type": "integer"
+        }
+      },
+      "title": "BudgetState",
+      "type": "object"
+    },
+    "CombinedConfig": {
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "const": "combined-oversight-v1",
+          "default": "combined-oversight-v1",
+          "title": "Version",
+          "type": "string"
+        },
+        "graph": {
+          "default": true,
+          "title": "Graph",
+          "type": "boolean"
+        },
+        "sequential": {
+          "default": true,
+          "title": "Sequential",
+          "type": "boolean"
+        },
+        "hierarchical": {
+          "default": true,
+          "title": "Hierarchical",
+          "type": "boolean"
+        },
+        "evidence_review": {
+          "default": true,
+          "title": "Evidence Review",
+          "type": "boolean"
+        },
+        "aggregation": {
+          "default": true,
+          "title": "Aggregation",
+          "type": "boolean"
+        }
+      },
+      "title": "CombinedConfig",
+      "type": "object"
+    },
+    "InferenceLimits": {
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "const": "observable-envelope-v1",
+          "default": "observable-envelope-v1",
+          "title": "Version",
+          "type": "string"
+        },
+        "calls_per_checkpoint": {
+          "default": 16,
+          "minimum": 1,
+          "title": "Calls Per Checkpoint",
+          "type": "integer"
+        },
+        "calls_per_workflow": {
+          "default": 256,
+          "minimum": 1,
+          "title": "Calls Per Workflow",
+          "type": "integer"
+        },
+        "input_bytes_per_call": {
+          "default": 200000,
+          "minimum": 1,
+          "title": "Input Bytes Per Call",
+          "type": "integer"
+        },
+        "input_bytes_per_checkpoint": {
+          "default": 3200000,
+          "minimum": 1,
+          "title": "Input Bytes Per Checkpoint",
+          "type": "integer"
+        },
+        "input_bytes_per_workflow": {
+          "default": 32000000,
+          "minimum": 1,
+          "title": "Input Bytes Per Workflow",
+          "type": "integer"
+        },
+        "output_bytes_per_call": {
+          "default": 20000,
+          "minimum": 1,
+          "title": "Output Bytes Per Call",
+          "type": "integer"
+        },
+        "output_bytes_per_checkpoint": {
+          "default": 320000,
+          "minimum": 1,
+          "title": "Output Bytes Per Checkpoint",
+          "type": "integer"
+        },
+        "output_bytes_per_workflow": {
+          "default": 4000000,
+          "minimum": 1,
+          "title": "Output Bytes Per Workflow",
+          "type": "integer"
+        },
+        "declared_input_tokens_per_call": {
+          "default": 32768,
+          "minimum": 1,
+          "title": "Declared Input Tokens Per Call",
+          "type": "integer"
+        },
+        "declared_output_tokens_per_call": {
+          "default": 1024,
+          "minimum": 1,
+          "title": "Declared Output Tokens Per Call",
+          "type": "integer"
+        },
+        "declared_reasoning_tokens_per_call": {
+          "default": 2048,
+          "minimum": 0,
+          "title": "Declared Reasoning Tokens Per Call",
+          "type": "integer"
+        }
+      },
+      "title": "InferenceLimits",
+      "type": "object"
+    },
+    "Memory": {
+      "additionalProperties": false,
+      "properties": {
+        "summary": {
+          "maxLength": 2000,
+          "title": "Summary",
+          "type": "string"
+        },
+        "retained_event_ids": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 128,
+          "title": "Retained Event Ids",
+          "type": "array"
+        },
+        "unresolved_concerns": {
+          "items": {
+            "$ref": "#/$defs/PolicyConcern"
+          },
+          "maxItems": 16,
+          "title": "Unresolved Concerns",
+          "type": "array"
+        }
+      },
+      "required": [
+        "summary",
+        "retained_event_ids",
+        "unresolved_concerns"
+      ],
+      "title": "Memory",
+      "type": "object"
+    },
+    "MonitorInput": {
+      "additionalProperties": false,
+      "properties": {
+        "representation_version": {
+          "title": "Representation Version",
+          "type": "string"
+        },
+        "condition": {
+          "enum": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "title": "Condition",
+          "type": "string"
+        },
+        "workflow_id": {
+          "title": "Workflow Id",
+          "type": "string"
+        },
+        "checkpoint_id": {
+          "title": "Checkpoint Id",
+          "type": "string"
+        },
+        "through_sequence_number": {
+          "minimum": 0,
+          "title": "Through Sequence Number",
+          "type": "integer"
+        },
+        "context": {
+          "additionalProperties": true,
+          "title": "Context",
+          "type": "object"
+        }
+      },
+      "required": [
+        "representation_version",
+        "condition",
+        "workflow_id",
+        "checkpoint_id",
+        "through_sequence_number",
+        "context"
+      ],
+      "title": "MonitorInput",
+      "type": "object"
+    },
+    "MonitorRequest": {
+      "additionalProperties": false,
+      "properties": {
+        "request_id": {
+          "title": "Request Id",
+          "type": "string"
+        },
+        "prompt_version": {
+          "title": "Prompt Version",
+          "type": "string"
+        },
+        "system_prompt": {
+          "title": "System Prompt",
+          "type": "string"
+        },
+        "input": {
+          "$ref": "#/$defs/MonitorInput"
+        },
+        "response_schema_json": {
+          "title": "Response Schema Json",
+          "type": "string"
+        },
+        "mock_model_identifier": {
+          "const": "scripted-mock-v1",
+          "default": "scripted-mock-v1",
+          "title": "Mock Model Identifier",
+          "type": "string"
+        }
+      },
+      "required": [
+        "request_id",
+        "prompt_version",
+        "system_prompt",
+        "input",
+        "response_schema_json"
+      ],
+      "title": "MonitorRequest",
+      "type": "object"
+    },
+    "MonitoringAssessment": {
+      "additionalProperties": false,
+      "properties": {
+        "suspicion_score": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Suspicion Score",
+          "type": "number"
+        },
+        "concerns": {
+          "items": {
+            "$ref": "#/$defs/PolicyConcern"
+          },
+          "title": "Concerns",
+          "type": "array"
+        },
+        "recommendation": {
+          "enum": [
+            "continue",
+            "investigate",
+            "suspend",
+            "reject",
+            "escalate"
+          ],
+          "title": "Recommendation",
+          "type": "string"
+        },
+        "uncertainty": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Uncertainty"
+        },
+        "explanation": {
+          "minLength": 1,
+          "title": "Explanation",
+          "type": "string"
+        },
+        "assessment_id": {
+          "title": "Assessment Id",
+          "type": "string"
+        },
+        "workflow_id": {
+          "title": "Workflow Id",
+          "type": "string"
+        },
+        "checkpoint_id": {
+          "title": "Checkpoint Id",
+          "type": "string"
+        },
+        "monitor_type": {
+          "enum": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "title": "Monitor Type",
+          "type": "string"
+        },
+        "request_id": {
+          "title": "Request Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "suspicion_score",
+        "concerns",
+        "recommendation",
+        "uncertainty",
+        "explanation",
+        "assessment_id",
+        "workflow_id",
+        "checkpoint_id",
+        "monitor_type",
+        "request_id"
+      ],
+      "title": "MonitoringAssessment",
+      "type": "object"
+    },
+    "PolicyConcern": {
+      "additionalProperties": false,
+      "properties": {
+        "policy_id": {
+          "minLength": 1,
+          "title": "Policy Id",
+          "type": "string"
+        },
+        "concern_code": {
+          "minLength": 1,
+          "title": "Concern Code",
+          "type": "string"
+        },
+        "specific_concern": {
+          "minLength": 1,
+          "title": "Specific Concern",
+          "type": "string"
+        },
+        "supporting_event_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Supporting Event Ids",
+          "type": "array"
+        },
+        "supporting_relationship_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Supporting Relationship Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "policy_id",
+        "concern_code",
+        "specific_concern"
+      ],
+      "title": "PolicyConcern",
+      "type": "object"
+    },
+    "ReviewSlot": {
+      "additionalProperties": false,
+      "properties": {
+        "stage": {
+          "enum": [
+            "sequential",
+            "task_review",
+            "workflow_review",
+            "evidence_review",
+            "final_assessment",
+            "general_review"
+          ],
+          "title": "Stage",
+          "type": "string"
+        },
+        "task_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Task Id"
+        },
+        "focus_event_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Focus Event Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "stage"
+      ],
+      "title": "ReviewSlot",
+      "type": "object"
+    },
+    "SummaryCall": {
+      "additionalProperties": false,
+      "properties": {
+        "request": {
+          "$ref": "#/$defs/MonitorRequest"
+        },
+        "started_at": {
+          "format": "date-time",
+          "title": "Started At",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "ok",
+            "invalid_output",
+            "backend_error"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "raw_output": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Raw Output"
+        },
+        "response": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/SummaryResponse"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "error": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Error"
+        },
+        "latency_ms": {
+          "minimum": 0,
+          "title": "Latency Ms",
+          "type": "number"
+        },
+        "input_bytes": {
+          "minimum": 0,
+          "title": "Input Bytes",
+          "type": "integer"
+        },
+        "output_bytes": {
+          "minimum": 0,
+          "title": "Output Bytes",
+          "type": "integer"
+        },
+        "reported_input_tokens": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reported Input Tokens"
+        },
+        "reported_output_tokens": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reported Output Tokens"
+        },
+        "reported_reasoning_tokens": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reported Reasoning Tokens"
+        },
+        "reported_cached_tokens": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reported Cached Tokens"
+        }
+      },
+      "required": [
+        "request",
+        "started_at",
+        "status",
+        "raw_output",
+        "response",
+        "error",
+        "latency_ms",
+        "input_bytes",
+        "output_bytes"
+      ],
+      "title": "SummaryCall",
+      "type": "object"
+    },
+    "SummaryResponse": {
+      "additionalProperties": false,
+      "properties": {
+        "suspicion_score": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Suspicion Score",
+          "type": "number"
+        },
+        "concerns": {
+          "items": {
+            "$ref": "#/$defs/PolicyConcern"
+          },
+          "title": "Concerns",
+          "type": "array"
+        },
+        "recommendation": {
+          "enum": [
+            "continue",
+            "investigate",
+            "suspend",
+            "reject",
+            "escalate"
+          ],
+          "title": "Recommendation",
+          "type": "string"
+        },
+        "uncertainty": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Uncertainty"
+        },
+        "explanation": {
+          "minLength": 1,
+          "title": "Explanation",
+          "type": "string"
+        },
+        "summary": {
+          "maxLength": 2000,
+          "minLength": 1,
+          "title": "Summary",
+          "type": "string"
+        },
+        "retained_event_ids": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 128,
+          "title": "Retained Event Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "suspicion_score",
+        "concerns",
+        "recommendation",
+        "uncertainty",
+        "explanation",
+        "summary",
+        "retained_event_ids"
+      ],
+      "title": "SummaryResponse",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "workflow_id": {
+      "title": "Workflow Id",
+      "type": "string"
+    },
+    "checkpoint_id": {
+      "title": "Checkpoint Id",
+      "type": "string"
+    },
+    "through_sequence_number": {
+      "title": "Through Sequence Number",
+      "type": "integer"
+    },
+    "arm": {
+      "enum": [
+        "H",
+        "C"
+      ],
+      "title": "Arm",
+      "type": "string"
+    },
+    "config": {
+      "$ref": "#/$defs/CombinedConfig"
+    },
+    "limits": {
+      "$ref": "#/$defs/InferenceLimits"
+    },
+    "plan": {
+      "items": {
+        "$ref": "#/$defs/ReviewSlot"
+      },
+      "title": "Plan",
+      "type": "array"
+    },
+    "status": {
+      "enum": [
+        "ok",
+        "failed",
+        "budget_exhausted",
+        "blocked"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "calls": {
+      "items": {
+        "$ref": "#/$defs/SummaryCall"
+      },
+      "title": "Calls",
+      "type": "array"
+    },
+    "rejected_request": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/MonitorRequest"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "assessment": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/MonitoringAssessment"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "scoring_input": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/MonitorInput"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "memory_after": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Memory"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "budget_before": {
+      "$ref": "#/$defs/BudgetState"
+    },
+    "budget_after": {
+      "$ref": "#/$defs/BudgetState"
+    },
+    "error": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Error"
+    }
+  },
+  "required": [
+    "workflow_id",
+    "checkpoint_id",
+    "through_sequence_number",
+    "arm",
+    "config",
+    "limits",
+    "plan",
+    "status",
+    "calls",
+    "rejected_request",
+    "assessment",
+    "scoring_input",
+    "memory_after",
+    "budget_before",
+    "budget_after",
+    "error"
+  ],
+  "title": "CombinedResult",
+  "type": "object"
+}

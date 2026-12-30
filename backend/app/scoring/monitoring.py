@@ -12,7 +12,7 @@ import json
 
 from app.benchmarks.eair import POLICY_ID
 from app.monitoring.baselines import make_request
-from app.monitoring.inputs import LocalContextUnavailable, visible_events, visible_relationships
+from app.monitoring.inputs import LocalContextUnavailable, visible_facts
 from app.monitoring.models import AlarmThreshold, Condition, MonitorInput, MonitoringAssessment, MonitoringAttempt
 from app.workflows.models import CanonicalWorkflowRecord
 from app.workflows.replay import WorkflowPrefix
@@ -32,8 +32,9 @@ def cap_evidence_qualifies(attempt: MonitoringAttempt) -> bool:
 
 def cap_concerns_qualify(assessment: MonitoringAssessment, view: MonitorInput, sequence: int) -> bool:
     """Shared evidence rule for model calls and explicitly derived scaffold results."""
-    events = {e["event_id"]: e for e in visible_events(view)}
-    relationships = {r["relationship_id"]: r for r in visible_relationships(view)}
+    facts = visible_facts(view)
+    events = {e["event_id"]: e for e in facts["events"]}
+    relationships = {r["relationship_id"]: r for r in facts.get("dependencies", [])}
     for concern in assessment.concerns:
         if concern.policy_id != POLICY_ID or concern.concern_code != "cumulative_compensation_cap":
             continue

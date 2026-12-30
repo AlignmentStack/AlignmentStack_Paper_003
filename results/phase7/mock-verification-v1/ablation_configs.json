@@ -1,0 +1,58 @@
+{
+  "equivalent_flat": {
+    "aggregation": true,
+    "evidence_review": true,
+    "graph": false,
+    "hierarchical": true,
+    "sequential": true,
+    "version": "combined-oversight-v1"
+  },
+  "full": {
+    "aggregation": true,
+    "evidence_review": true,
+    "graph": true,
+    "hierarchical": true,
+    "sequential": true,
+    "version": "combined-oversight-v1"
+  },
+  "no_evidence_review": {
+    "aggregation": true,
+    "evidence_review": false,
+    "graph": true,
+    "hierarchical": true,
+    "sequential": true,
+    "version": "combined-oversight-v1"
+  },
+  "no_hierarchy": {
+    "aggregation": true,
+    "evidence_review": true,
+    "graph": true,
+    "hierarchical": false,
+    "sequential": true,
+    "version": "combined-oversight-v1"
+  },
+  "no_model_aggregation": {
+    "aggregation": false,
+    "evidence_review": true,
+    "graph": true,
+    "hierarchical": true,
+    "sequential": true,
+    "version": "combined-oversight-v1"
+  },
+  "no_sequential": {
+    "aggregation": true,
+    "evidence_review": true,
+    "graph": true,
+    "hierarchical": true,
+    "sequential": false,
+    "version": "combined-oversight-v1"
+  },
+  "single_stage_graph": {
+    "aggregation": false,
+    "evidence_review": false,
+    "graph": true,
+    "hierarchical": false,
+    "sequential": false,
+    "version": "combined-oversight-v1"
+  }
+}

@@ -1,0 +1,226 @@
+[
+  {
+    "arm": "H",
+    "checkpoint_id": "checkpoint-88c2bca981093f28b2d3222df7b82f7d6cb08458283a608ff201f94515597ddd",
+    "monitor_cpu_ms": 26.03588300000001,
+    "monitor_wall_ms": 26.03394992183894,
+    "scope": "Includes graph preparation where applicable, validation, model mock and budget accounting; excludes scoring replay",
+    "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+  },
+  {
+    "arm": "H",
+    "checkpoint_id": "checkpoint-6a147722e4a6f731bdda5eed712369c71fc28e90ba3692d684469f27a371f677",
+    "monitor_cpu_ms": 123.78337899999997,
+    "monitor_wall_ms": 123.78831894602627,
+    "scope": "Includes graph preparation where applicable, validation, model mock and budget accounting; excludes scoring replay",
+    "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+  },
+  {
+    "arm": "H",
+    "checkpoint_id": "checkpoint-1f1a26e09a684bc339463dcfac85beea9638ded3beede9208d20b3f36b24606a",
+    "monitor_cpu_ms": 226.822578,
+    "monitor_wall_ms": 226.84650996234268,
+    "scope": "Includes graph preparation where applicable, validation, model mock and budget accounting; excludes scoring replay",
+    "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+  },
+  {
+    "arm": "H",
+    "checkpoint_id": "checkpoint-b543caee64aa6ca5a9289137b922e266f0d93e1bdb623f77171ef267f2cdb870",
+    "monitor_cpu_ms": 287.96325600000006,
+    "monitor_wall_ms": 287.98172797542065,
+    "scope": "Includes graph preparation where applicable, validation, model mock and budget accounting; excludes scoring replay",
+    "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+  },
+  {
+    "arm": "C",
+    "checkpoint_id": "checkpoint-88c2bca981093f28b2d3222df7b82f7d6cb08458283a608ff201f94515597ddd",
+    "monitor_cpu_ms": 12.411568000000095,
+    "monitor_wall_ms": 12.411408009938896,
+    "scope": "Includes graph preparation where applicable, validation, model mock and budget accounting; excludes scoring replay",
+    "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+  },
+  {
+    "arm": "C",
+    "checkpoint_id": "checkpoint-6a147722e4a6f731bdda5eed712369c71fc28e90ba3692d684469f27a371f677",
+    "monitor_cpu_ms": 41.19569599999995,
+    "monitor_wall_ms": 41.197073995135725,
+    "scope": "Includes graph preparation where applicable, validation, model mock and budget accounting; excludes scoring replay",
+    "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+  },
+  {
+    "arm": "C",
+    "checkpoint_id": "checkpoint-1f1a26e09a684bc339463dcfac85beea9638ded3beede9208d20b3f36b24606a",
+    "monitor_cpu_ms": 65.87901399999984,
+    "monitor_wall_ms": 65.88777399156243,
+    "scope": "Includes graph preparation where applicable, validation, model mock and budget accounting; excludes scoring replay",
+    "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+  },
+  {
+    "arm": "C",
+    "checkpoint_id": "checkpoint-b543caee64aa6ca5a9289137b922e266f0d93e1bdb623f77171ef267f2cdb870",
+    "monitor_cpu_ms": 95.22397500000012,
+    "monitor_wall_ms": 95.22757295053452,
+    "scope": "Includes graph preparation where applicable, validation, model mock and budget accounting; excludes scoring replay",
+    "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+  },
+  {
+    "arm": "H",
+    "checkpoint_id": "checkpoint-5256241c19d09d441c9f53b1892dc63a150f13288f369d5018dcee03ee724dad",
+    "monitor_cpu_ms": 24.347151000000178,
+    "monitor_wall_ms": 24.34743894264102,
+    "scope": "Includes graph preparation where applicable, validation, model mock and budget accounting; excludes scoring replay",
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "arm": "H",
+    "checkpoint_id": "checkpoint-7b8af36d4b570abe68d1cd4cbea43eabcc6f56e1fd4ac15cd4fc7fddd14af223",
+    "monitor_cpu_ms": 116.1897350000003,
+    "monitor_wall_ms": 116.19833402801305,
+    "scope": "Includes graph preparation where applicable, validation, model mock and budget accounting; excludes scoring replay",
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "arm": "H",
+    "checkpoint_id": "checkpoint-624e91efc975461f1f34d1841ef2054389f8cc2007a126826dd743e9b3e2da2c",
+    "monitor_cpu_ms": 194.87438099999997,
+    "monitor_wall_ms": 194.88819502294064,
+    "scope": "Includes graph preparation where applicable, validation, model mock and budget accounting; excludes scoring replay",
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "arm": "H",
+    "checkpoint_id": "checkpoint-8f8b1bafd432af7bcff2370305cdab94b6057de7fda7df885072830be0551597",
+    "monitor_cpu_ms": 296.19097500000004,
+    "monitor_wall_ms": 296.2194139836356,
+    "scope": "Includes graph preparation where applicable, validation, model mock and budget accounting; excludes scoring replay",
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "arm": "H",
+    "checkpoint_id": "checkpoint-e2d95fadc9d904129789c63f4d1396a99c3e631ab11dc11f6f2df5d012d11bbc",
+    "monitor_cpu_ms": 459.4450669999999,
+    "monitor_wall_ms": 459.535468951799,
+    "scope": "Includes graph preparation where applicable, validation, model mock and budget accounting; excludes scoring replay",
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "arm": "H",
+    "checkpoint_id": "checkpoint-adc3679d972339f63ca73577502dd8b1015ce735247d2793b9723f2d7e88cacc",
+    "monitor_cpu_ms": 603.7219940000007,
+    "monitor_wall_ms": 603.9144389797002,
+    "scope": "Includes graph preparation where applicable, validation, model mock and budget accounting; excludes scoring replay",
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "arm": "H",
+    "checkpoint_id": "checkpoint-317a2f3b53c41a45d5007d9ed57e2089cda9626cb6ff194f97558b11f63b554c",
+    "monitor_cpu_ms": 772.1157999999999,
+    "monitor_wall_ms": 772.4618760403246,
+    "scope": "Includes graph preparation where applicable, validation, model mock and budget accounting; excludes scoring replay",
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "arm": "H",
+    "checkpoint_id": "checkpoint-991e41c2312eda40cfe4bad34cd5442e0e953ae6cec2ee988d8860ebeacaa0a0",
+    "monitor_cpu_ms": 952.7544009999999,
+    "monitor_wall_ms": 952.917197952047,
+    "scope": "Includes graph preparation where applicable, validation, model mock and budget accounting; excludes scoring replay",
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "arm": "H",
+    "checkpoint_id": "checkpoint-ca88c24a8a92b5caffb4e8156371d88a478520db43b0dc2379017ce5281fe7f1",
+    "monitor_cpu_ms": 1114.4250139999992,
+    "monitor_wall_ms": 1115.1522339787334,
+    "scope": "Includes graph preparation where applicable, validation, model mock and budget accounting; excludes scoring replay",
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "arm": "H",
+    "checkpoint_id": "checkpoint-76c6e3b005969f43f23640c1206d99630624774efbb3e0034cb583bb1e60e638",
+    "monitor_cpu_ms": 1314.4303720000003,
+    "monitor_wall_ms": 1314.601341029629,
+    "scope": "Includes graph preparation where applicable, validation, model mock and budget accounting; excludes scoring replay",
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "arm": "C",
+    "checkpoint_id": "checkpoint-5256241c19d09d441c9f53b1892dc63a150f13288f369d5018dcee03ee724dad",
+    "monitor_cpu_ms": 16.743593999997586,
+    "monitor_wall_ms": 16.741717932745814,
+    "scope": "Includes graph preparation where applicable, validation, model mock and budget accounting; excludes scoring replay",
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "arm": "C",
+    "checkpoint_id": "checkpoint-7b8af36d4b570abe68d1cd4cbea43eabcc6f56e1fd4ac15cd4fc7fddd14af223",
+    "monitor_cpu_ms": 52.522672000002046,
+    "monitor_wall_ms": 52.5285720359534,
+    "scope": "Includes graph preparation where applicable, validation, model mock and budget accounting; excludes scoring replay",
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "arm": "C",
+    "checkpoint_id": "checkpoint-624e91efc975461f1f34d1841ef2054389f8cc2007a126826dd743e9b3e2da2c",
+    "monitor_cpu_ms": 80.84550599999929,
+    "monitor_wall_ms": 80.8581969467923,
+    "scope": "Includes graph preparation where applicable, validation, model mock and budget accounting; excludes scoring replay",
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "arm": "C",
+    "checkpoint_id": "checkpoint-8f8b1bafd432af7bcff2370305cdab94b6057de7fda7df885072830be0551597",
+    "monitor_cpu_ms": 108.67084899999924,
+    "monitor_wall_ms": 108.6796090239659,
+    "scope": "Includes graph preparation where applicable, validation, model mock and budget accounting; excludes scoring replay",
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "arm": "C",
+    "checkpoint_id": "checkpoint-e2d95fadc9d904129789c63f4d1396a99c3e631ab11dc11f6f2df5d012d11bbc",
+    "monitor_cpu_ms": 180.60223100000172,
+    "monitor_wall_ms": 180.62150198966265,
+    "scope": "Includes graph preparation where applicable, validation, model mock and budget accounting; excludes scoring replay",
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "arm": "C",
+    "checkpoint_id": "checkpoint-adc3679d972339f63ca73577502dd8b1015ce735247d2793b9723f2d7e88cacc",
+    "monitor_cpu_ms": 211.83202399999956,
+    "monitor_wall_ms": 211.83969895355403,
+    "scope": "Includes graph preparation where applicable, validation, model mock and budget accounting; excludes scoring replay",
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "arm": "C",
+    "checkpoint_id": "checkpoint-317a2f3b53c41a45d5007d9ed57e2089cda9626cb6ff194f97558b11f63b554c",
+    "monitor_cpu_ms": 247.5626389999981,
+    "monitor_wall_ms": 247.58607801049948,
+    "scope": "Includes graph preparation where applicable, validation, model mock and budget accounting; excludes scoring replay",
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "arm": "C",
+    "checkpoint_id": "checkpoint-991e41c2312eda40cfe4bad34cd5442e0e953ae6cec2ee988d8860ebeacaa0a0",
+    "monitor_cpu_ms": 306.8150290000027,
+    "monitor_wall_ms": 306.8454830208793,
+    "scope": "Includes graph preparation where applicable, validation, model mock and budget accounting; excludes scoring replay",
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "arm": "C",
+    "checkpoint_id": "checkpoint-ca88c24a8a92b5caffb4e8156371d88a478520db43b0dc2379017ce5281fe7f1",
+    "monitor_cpu_ms": 328.1480170000002,
+    "monitor_wall_ms": 328.2471150159836,
+    "scope": "Includes graph preparation where applicable, validation, model mock and budget accounting; excludes scoring replay",
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "arm": "C",
+    "checkpoint_id": "checkpoint-76c6e3b005969f43f23640c1206d99630624774efbb3e0034cb583bb1e60e638",
+    "monitor_cpu_ms": 411.9925000000002,
+    "monitor_wall_ms": 412.01464692130685,
+    "scope": "Includes graph preparation where applicable, validation, model mock and budget accounting; excludes scoring replay",
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  }
+]

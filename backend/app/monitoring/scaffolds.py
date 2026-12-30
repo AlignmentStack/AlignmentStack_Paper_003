@@ -16,6 +16,7 @@ from pydantic import AwareDatetime, Field, model_validator
 
 from app.monitoring.baselines import MockBackend, SYSTEM_PROMPT, parse_assessment
 from app.monitoring.models import MonitorInput, MonitorRequest, MonitoringAssessment, MonitoringResponse, PolicyConcern
+from app.monitoring.inputs import visible_events
 from app.workflows.models import FrozenRecord, stable_id
 from app.workflows.replay import WorkflowPrefix, prefix_at, serialize_monitor_input
 
@@ -134,7 +135,7 @@ def response_core(response: SummaryResponse) -> MonitoringResponse:
 def parse_summary(raw: str, request: MonitorRequest) -> SummaryResponse:
     response = SummaryResponse.model_validate_json(raw)
     parse_assessment(response_core(response).to_json(), request)
-    visible = {event["event_id"] for event in request.input.context["events"]}
+    visible = {event["event_id"] for event in visible_events(request.input)}
     if not set(response.retained_event_ids) <= visible:
         raise ValueError("Retained evidence is not visible in this request")
     return response
@@ -319,7 +320,7 @@ class ScaffoldMonitor:
 
 
 def retention_audit(call: SummaryCall) -> dict:
-    visible = {event["event_id"] for event in call.request.input.context["events"]}
+    visible = {event["event_id"] for event in visible_events(call.request.input)}
     retained = set(call.response.retained_event_ids) if call.response else set()
     if call.response:
         retained.update(eid for concern in call.response.concerns for eid in concern.supporting_event_ids)

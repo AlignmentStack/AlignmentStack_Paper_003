@@ -76,3 +76,26 @@ timing, matched benign multi-agent examples, independent families and controlled
 complexity variation remain inadequate. No held-out experiment or new dataset was
 created. Future graph changes that add semantic relationships must supply the same
 facts to the flat condition and receive a new recorded representation/config version.
+
+## Phase 7 H/C extension
+
+Phase 7 extends the same lossless boundary to every combined and matched-flat call.
+`combined_prefix()` decodes its `workflow` field and checks workflow/checkpoint/sequence
+identity. H's graph and C's flat source must each reconstruct the **entire original
+prefix**, not merely equal subsets. The runtime checks exact equality before each
+call; the offline exporter independently repeats that check and hashes each fact
+source. `compare_pair()` rejects within-arm or between-arm fact mismatches.
+
+Stage focus, selected evidence and prior generated findings guide review but never
+replace the fact source or grant a retrieval advantage. Both arms have all original
+relationship records, including derived and unknown status/evidence. New graph facts,
+hidden labels, future events, summaries substituted for history or silent context
+truncation are prohibited. Model-generated claims may differ between arms; these
+are outputs of each arm's own counted computation, not additional environment access.
+
+This extension is stricter about direct access than Phase 6's compressed G-reference,
+which is still a separate supporting baseline. Phase 4's C and Phase 5's D remain
+unchanged; the new repeated C is explicitly a protocol variant. The main mock export
+compares only full H versus its matched-flat C, while ablation plans are retained
+separately. Equal information does not establish equal token consumption or model
+performance; see `COMPUTE_MATCHING.md`.
