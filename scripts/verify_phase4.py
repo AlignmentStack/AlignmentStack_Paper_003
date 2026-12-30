@@ -73,7 +73,7 @@ def verify(output: Path) -> dict:
     save("protected/workflow_scores.json", json.dumps(rows, indent=2, sort_keys=True))
     summary = summarize(rows)
     save("protected/summary.json", json.dumps(summary, indent=2, sort_keys=True))
-    code_files = sorted({str(p.relative_to(ROOT)) for directory in ("monitoring", "scoring", "workflows")
+    code_files = sorted({str(p.relative_to(ROOT)) for directory in ("monitoring", "provenance", "scoring", "workflows")
                          for p in (ROOT / "backend/app" / directory).glob("*.py")} |
                         {"scripts/verify_phase4.py", "backend/app/benchmarks/eair.py", "analysis/phase2_audit.py",
                          "benchmarks/source_lock.json", "requirements-phase2.txt",

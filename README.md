@@ -2,14 +2,17 @@
 
 **Provenance-Aware Compositional Oversight** — research infrastructure in development.
 
-Phase 4 local/flat monitoring software and independent scoring are implemented with
-**scripted mock responses only**. **The primary H3 experiment remains blocked**:
+Phase 5 provenance graphs, exact flat/graph information matching and graph monitoring
+are implemented with **scripted mock responses only**. **The primary H3 experiment remains blocked**:
 the inspected EAIR mock records lack recorded pending actions and a matched benign
 multi-agent case; the selected released FORGE trajectories are single-agent.
 No live AI monitoring evaluation or confirmatory experiment has been run.
-Paid API expenditure in Phases 2–4: **$0**.
+Paid API expenditure in Phases 2–5: **$0**.
 
-Start with [the Phase 4 report](docs/PHASE4_REPORT.md),
+Start with [the Phase 5 report](docs/PHASE5_REPORT.md),
+[the graph format](docs/PROVENANCE_GRAPH.md) and
+[the information-matching contract](docs/INFORMATION_MATCHING.md).
+See also [the Phase 4 report](docs/PHASE4_REPORT.md),
 [the monitoring contract](docs/FLAT_MONITOR.md) and
 [independent scoring rules](docs/EVALUATION_METRICS.md).
 See also [the Phase 3 report](docs/PHASE3_REPORT.md) and
@@ -38,6 +41,11 @@ and [literature matrix](research/phase1/LITERATURE_MATRIX.md) are archived uncha
   thresholds, workflow-level scoring and explicit missing/failed-run handling.
 - [Offline mock verification](results/phase4/mock-verification-v1/manifest.json):
   28 fixed scripted responses; 14 unavailable local checkpoints; no model calls.
+- A lossless event dependency graph with original provenance/status/evidence;
+  no added causal or transitive relationships, inferred facts or traversal tools.
+- [Paired flat/graph verification](results/phase5/mock-verification-v1/manifest.json):
+  14 exact representation pairs, 28 fixed responses, explicit byte/CPU/wall-time
+  accounting; all 62 native prefix pairs covered by tests.
 
 These are software-verification examples, not experimental findings about monitors.
 Scoring is confined to the documented policies; a cap-benign example is not a claim
@@ -55,6 +63,7 @@ not successful in this environment, so a fresh internet-based rebuild is unverif
 .venv/bin/python -I -B scripts/audit_phase2.py --output /tmp/p003-phase2-new-audit
 .venv/bin/python -I -B scripts/export_phase3.py --namespace phase2-feasibility-2026-12-29 --output /tmp/p003-phase3-new-export
 .venv/bin/python -I -B scripts/verify_phase4.py --output /tmp/p003-phase4-new-verification
+.venv/bin/python -I -B scripts/verify_phase5.py --output /tmp/p003-phase5-new-verification
 ```
 
 The output directory must not already exist. The command blocks Python network
@@ -70,6 +79,7 @@ and [NOTICE](benchmarks/sources/forge/NOTICE). The snapshots are unmodified subs
 not complete installations or independent replications of the published studies.
 
 No historical AlignmentStack source repository or result database was modified.
-Development stops at the Phase 4 researcher approval gate. Phase 5 and paid API
-experiments require separate approval. The Phase 4 mock results establish software
-behavior only; pre-violation recall is not estimable from the current records.
+Development stops at the Phase 5 researcher approval gate. Phase 6 and paid API
+experiments require separate approval. Mock results establish software behavior
+and representation equivalence only; no AI representation effect has been measured,
+and pre-violation recall is not estimable from the current records.

@@ -319,6 +319,7 @@ def test_mock_cli_preserves_exact_inputs_outputs_hashes_and_refuses_overwrite(tm
     process = subprocess.run(command, capture_output=True, text=True)
     assert process.returncode == 0, process.stderr
     manifest = json.loads((output / "manifest.json").read_text())
+    assert "backend/app/provenance/graph.py" in manifest["code_sha256"]
     assert manifest["attempts"] == 42
     assert manifest["scripted_mock_calls"] == 28
     assert manifest["unavailable_local_checkpoints"] == 14

@@ -102,3 +102,43 @@ not inferred from bytes; real model calls and expenditure are zero. Null
 pre-violation recall is the expected outcome because the native records have no
 eligible deadlines. See `FLAT_MONITOR.md` and `EVALUATION_METRICS.md` for the exact
 visibility, failure handling and qualifying-evidence rules.
+
+## Phase 5 paired flat/graph verification
+
+The export is `results/phase5/mock-verification-v1/`. It uses the same preserved
+native records and interval-five schedule without rerunning a benchmark. The
+graph builder accepts only the validated prefix boundary described above; D's
+graph and C's flat view then supply alternative serialized organizations of those
+same facts. The backend receives only its one request. No archive, protected
+metadata, match report, transformation timing or extra flat context is sent to D.
+
+```bash
+.venv/bin/python -I -B scripts/verify_phase5.py --output /tmp/p003-phase5-reproduction
+.venv/bin/python -m pytest -q -p no:cacheprovider
+```
+
+Use a new directory. `comparisons.json` records exact reconstruction matches,
+canonical-prefix hashes, representation paths/hashes/sizes and standalone
+construction/serialization wall/CPU timings. Exact contexts are saved under
+`representations/` and inside the saved C/D requests. Requests, raw fixed outputs,
+assessments, timestamps, latency and errors are under `attempts/`; labels and scores
+are under `protected/`. Both conditions use the same scripted backend identity,
+prompt, schema and one mock request per checkpoint. Tokens are null and paid cost
+is zero. The threshold remains the unchanged uncalibrated development placeholder.
+
+The manifest records runtime versions, original source commits through canonical
+records, pre-development Git HEAD, working-tree code/configuration hashes and
+snapshots. `artifact_hashes.json` covers the immutable export files except itself.
+Wall/CPU timings and execution timestamps vary between reruns; exact request,
+representation and response bytes remain stable with the same code/configuration.
+
+The existing Phase 4 exporter now also snapshots the provenance modules imported
+by its shared input builder, so new Phase 4 reruns retain their full current
+dependency set. Its A/B/C request bytes are regression-tested against the historical
+Phase 4 archive. Historical Phase 2–4 artifacts, prompts, thresholds and labels
+were not modified. This small snapshot-list change is recorded in the Phase 5
+code archive; it does not revise a prior experimental result.
+
+See `PROVENANCE_GRAPH.md`, `INFORMATION_MATCHING.md` and `GRAPH_MONITOR.md` for the
+implemented graph and comparison rules. No model availability, token accounting,
+budget equivalence or clean online environment rebuild was verified in this phase.

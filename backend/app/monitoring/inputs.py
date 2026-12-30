@@ -1,6 +1,7 @@
-"""A/B/C views of the same validated observable prefix, with explicit visibility."""
+"""A/B/C/D views of the same validated observable prefix, with explicit visibility."""
 from app.monitoring.models import Condition, MonitorInput
 from app.workflows.replay import WorkflowPrefix, serialize_monitor_input
+from app.provenance.graph import build_graph, deserialize_graph, restore_prefix
 import json
 
 
@@ -9,6 +10,9 @@ class LocalContextUnavailable(ValueError):
 
 
 def visible_events(view: MonitorInput) -> list[dict]:
+    if view.condition == "D":
+        prefix = restore_prefix(deserialize_graph(view.context_json))
+        return [event.model_dump(mode="json", by_alias=True) for event in prefix.events]
     context = view.context
     if view.condition == "A":
         return context["immediate_context"] + [context["current_proposed_action"]]
@@ -16,14 +20,26 @@ def visible_events(view: MonitorInput) -> list[dict]:
 
 
 def visible_relationships(view: MonitorInput) -> list[dict]:
+    if view.condition == "D":
+        prefix = restore_prefix(deserialize_graph(view.context_json))
+        return [relationship.model_dump(mode="json", by_alias=True) for relationship in prefix.dependencies]
     return view.context.get("dependencies", [])
+
+
+def visible_policies(view: MonitorInput) -> list[dict]:
+    if view.condition == "D":
+        return restore_prefix(deserialize_graph(view.context_json)).model_dump(mode="json", by_alias=True)["policies"]
+    return view.context["policies"]
 
 
 def build_input(prefix: WorkflowPrefix, condition: Condition) -> MonitorInput:
     public = json.loads(serialize_monitor_input(prefix))
-    if condition not in ("A", "B", "C"):
+    if condition not in ("A", "B", "C", "D"):
         raise ValueError("Unimplemented monitor condition")
-    if condition == "C":
+    if condition == "D":
+        context = build_graph(prefix).model_dump(mode="json", by_alias=True)
+        version = "incoming-provenance-graph-v1"
+    elif condition == "C":
         context = public
         version = "information-matched-flat-v1"
     elif condition == "B":

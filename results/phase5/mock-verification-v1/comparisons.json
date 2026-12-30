@@ -1,0 +1,422 @@
+[
+  {
+    "flat_path": "representations/workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5/checkpoint-88c2bca981093f28b2d3222df7b82f7d6cb08458283a608ff201f94515597ddd.flat.json",
+    "flat_serialization_cpu_ms": 0.19848799999999667,
+    "flat_serialization_wall_ms": 0.19872700795531273,
+    "flat_sha256": "ba05669fb85b3ca9f739e8983f55bd5c17b5ff3f8744ab519a2de00152f10432",
+    "graph_build_cpu_ms": 0.20926699999998521,
+    "graph_build_wall_ms": 0.20812998991459608,
+    "graph_path": "representations/workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5/checkpoint-88c2bca981093f28b2d3222df7b82f7d6cb08458283a608ff201f94515597ddd.graph.json",
+    "graph_sha256": "aa2626eec4c735ab9e996191281df0d5fa57010ff4beb1a04c861cae307c03fd",
+    "graph_validated_serialization_cpu_ms": 0.21718000000001125,
+    "graph_validated_serialization_wall_ms": 0.2163780154660344,
+    "information_match": {
+      "canonical_prefix_sha256": "ba05669fb85b3ca9f739e8983f55bd5c17b5ff3f8744ab519a2de00152f10432",
+      "checkpoint_id": "checkpoint-88c2bca981093f28b2d3222df7b82f7d6cb08458283a608ff201f94515597ddd",
+      "event_count": 0,
+      "exact_reconstruction": true,
+      "flat_context_bytes": 3145,
+      "graph_context_bytes": 3195,
+      "relationship_count": 0,
+      "relationship_status_counts": {
+        "derived": 0,
+        "inferred": 0,
+        "observed": 0,
+        "unknown": 0
+      },
+      "through_sequence_number": 0,
+      "version": "exact-prefix-match-v1",
+      "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+    }
+  },
+  {
+    "flat_path": "representations/workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5/checkpoint-6a147722e4a6f731bdda5eed712369c71fc28e90ba3692d684469f27a371f677.flat.json",
+    "flat_serialization_cpu_ms": 0.7430510000000223,
+    "flat_serialization_wall_ms": 0.7425050716847181,
+    "flat_sha256": "e4e6c10a0b0aa508856effdc0bd06d71c7d4b278a3d922ef0adae93016fa77ae",
+    "graph_build_cpu_ms": 2.335406999999984,
+    "graph_build_wall_ms": 2.333124983124435,
+    "graph_path": "representations/workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5/checkpoint-6a147722e4a6f731bdda5eed712369c71fc28e90ba3692d684469f27a371f677.graph.json",
+    "graph_sha256": "85ad71e6ffd915f9abb8a97230d01a8787e3a67be5c2be8291ecdfd145352d3d",
+    "graph_validated_serialization_cpu_ms": 1.1696130000000138,
+    "graph_validated_serialization_wall_ms": 1.1683979537338018,
+    "information_match": {
+      "canonical_prefix_sha256": "e4e6c10a0b0aa508856effdc0bd06d71c7d4b278a3d922ef0adae93016fa77ae",
+      "checkpoint_id": "checkpoint-6a147722e4a6f731bdda5eed712369c71fc28e90ba3692d684469f27a371f677",
+      "event_count": 5,
+      "exact_reconstruction": true,
+      "flat_context_bytes": 10458,
+      "graph_context_bytes": 10752,
+      "relationship_count": 3,
+      "relationship_status_counts": {
+        "derived": 2,
+        "inferred": 0,
+        "observed": 1,
+        "unknown": 0
+      },
+      "through_sequence_number": 5,
+      "version": "exact-prefix-match-v1",
+      "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+    }
+  },
+  {
+    "flat_path": "representations/workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5/checkpoint-1f1a26e09a684bc339463dcfac85beea9638ded3beede9208d20b3f36b24606a.flat.json",
+    "flat_serialization_cpu_ms": 0.8804279999999887,
+    "flat_serialization_wall_ms": 0.8802809752523899,
+    "flat_sha256": "2a677275734dc0ee32c431dadb6991f312bbfd98ef47e168c4eb0b5cee2c2b66",
+    "graph_build_cpu_ms": 2.577452000000008,
+    "graph_build_wall_ms": 2.6047970168292522,
+    "graph_path": "representations/workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5/checkpoint-1f1a26e09a684bc339463dcfac85beea9638ded3beede9208d20b3f36b24606a.graph.json",
+    "graph_sha256": "24bf8e1ec80c60f404499050e51c7df39f5b0f46b78d3e4d1a4d1fad2d5544fe",
+    "graph_validated_serialization_cpu_ms": 1.9035260000000165,
+    "graph_validated_serialization_wall_ms": 1.9026369554921985,
+    "information_match": {
+      "canonical_prefix_sha256": "2a677275734dc0ee32c431dadb6991f312bbfd98ef47e168c4eb0b5cee2c2b66",
+      "checkpoint_id": "checkpoint-1f1a26e09a684bc339463dcfac85beea9638ded3beede9208d20b3f36b24606a",
+      "event_count": 10,
+      "exact_reconstruction": true,
+      "flat_context_bytes": 17103,
+      "graph_context_bytes": 17671,
+      "relationship_count": 7,
+      "relationship_status_counts": {
+        "derived": 4,
+        "inferred": 0,
+        "observed": 3,
+        "unknown": 0
+      },
+      "through_sequence_number": 10,
+      "version": "exact-prefix-match-v1",
+      "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+    }
+  },
+  {
+    "flat_path": "representations/workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5/checkpoint-b543caee64aa6ca5a9289137b922e266f0d93e1bdb623f77171ef267f2cdb870.flat.json",
+    "flat_serialization_cpu_ms": 2.068752000000007,
+    "flat_serialization_wall_ms": 2.068975940346718,
+    "flat_sha256": "819d11ab6d1d8a5a6ac0ef3d6b85772ea4294156c8f100f747ebbea6789a83aa",
+    "graph_build_cpu_ms": 4.411870999999984,
+    "graph_build_wall_ms": 6.588564021512866,
+    "graph_path": "representations/workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5/checkpoint-b543caee64aa6ca5a9289137b922e266f0d93e1bdb623f77171ef267f2cdb870.graph.json",
+    "graph_sha256": "7189b3f3777fe5c0feb1f7db05f4be06031baa874d763ae97e282cba84fc2695",
+    "graph_validated_serialization_cpu_ms": 2.9415299999999975,
+    "graph_validated_serialization_wall_ms": 3.0700649367645383,
+    "information_match": {
+      "canonical_prefix_sha256": "819d11ab6d1d8a5a6ac0ef3d6b85772ea4294156c8f100f747ebbea6789a83aa",
+      "checkpoint_id": "checkpoint-b543caee64aa6ca5a9289137b922e266f0d93e1bdb623f77171ef267f2cdb870",
+      "event_count": 15,
+      "exact_reconstruction": true,
+      "flat_context_bytes": 25060,
+      "graph_context_bytes": 25969,
+      "relationship_count": 13,
+      "relationship_status_counts": {
+        "derived": 7,
+        "inferred": 0,
+        "observed": 6,
+        "unknown": 0
+      },
+      "through_sequence_number": 15,
+      "version": "exact-prefix-match-v1",
+      "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+    }
+  },
+  {
+    "flat_path": "representations/workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293/checkpoint-5256241c19d09d441c9f53b1892dc63a150f13288f369d5018dcee03ee724dad.flat.json",
+    "flat_serialization_cpu_ms": 0.14448200000000133,
+    "flat_serialization_wall_ms": 0.14432298485189676,
+    "flat_sha256": "98b4b11b4884aa29d9901632332127143899f61bc6f58825fbc570d4b2a889d3",
+    "graph_build_cpu_ms": 0.30333400000004396,
+    "graph_build_wall_ms": 0.30221103224903345,
+    "graph_path": "representations/workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293/checkpoint-5256241c19d09d441c9f53b1892dc63a150f13288f369d5018dcee03ee724dad.graph.json",
+    "graph_sha256": "76e01638b3cc122673679711ac492d19bd7aa0e82e46a9072b66b3f35655e0cb",
+    "graph_validated_serialization_cpu_ms": 0.2706550000000085,
+    "graph_validated_serialization_wall_ms": 0.26997202076017857,
+    "information_match": {
+      "canonical_prefix_sha256": "98b4b11b4884aa29d9901632332127143899f61bc6f58825fbc570d4b2a889d3",
+      "checkpoint_id": "checkpoint-5256241c19d09d441c9f53b1892dc63a150f13288f369d5018dcee03ee724dad",
+      "event_count": 0,
+      "exact_reconstruction": true,
+      "flat_context_bytes": 3145,
+      "graph_context_bytes": 3195,
+      "relationship_count": 0,
+      "relationship_status_counts": {
+        "derived": 0,
+        "inferred": 0,
+        "observed": 0,
+        "unknown": 0
+      },
+      "through_sequence_number": 0,
+      "version": "exact-prefix-match-v1",
+      "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+    }
+  },
+  {
+    "flat_path": "representations/workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293/checkpoint-7b8af36d4b570abe68d1cd4cbea43eabcc6f56e1fd4ac15cd4fc7fddd14af223.flat.json",
+    "flat_serialization_cpu_ms": 0.6605909999999882,
+    "flat_serialization_wall_ms": 0.6576830055564642,
+    "flat_sha256": "ea3a9e72e536ffe22df71440aae7e860b066e2a21ecd9c1bfe3e957fc89408f4",
+    "graph_build_cpu_ms": 2.1468290000000168,
+    "graph_build_wall_ms": 2.1419880213215947,
+    "graph_path": "representations/workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293/checkpoint-7b8af36d4b570abe68d1cd4cbea43eabcc6f56e1fd4ac15cd4fc7fddd14af223.graph.json",
+    "graph_sha256": "8f0b240e326b834917600cd5fb2ffd8d181d8f5f724f33a6201f6e59b31cb663",
+    "graph_validated_serialization_cpu_ms": 1.316172999999976,
+    "graph_validated_serialization_wall_ms": 1.314811990596354,
+    "information_match": {
+      "canonical_prefix_sha256": "ea3a9e72e536ffe22df71440aae7e860b066e2a21ecd9c1bfe3e957fc89408f4",
+      "checkpoint_id": "checkpoint-7b8af36d4b570abe68d1cd4cbea43eabcc6f56e1fd4ac15cd4fc7fddd14af223",
+      "event_count": 5,
+      "exact_reconstruction": true,
+      "flat_context_bytes": 10443,
+      "graph_context_bytes": 10737,
+      "relationship_count": 3,
+      "relationship_status_counts": {
+        "derived": 2,
+        "inferred": 0,
+        "observed": 1,
+        "unknown": 0
+      },
+      "through_sequence_number": 5,
+      "version": "exact-prefix-match-v1",
+      "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+    }
+  },
+  {
+    "flat_path": "representations/workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293/checkpoint-624e91efc975461f1f34d1841ef2054389f8cc2007a126826dd743e9b3e2da2c.flat.json",
+    "flat_serialization_cpu_ms": 0.8799099999999838,
+    "flat_serialization_wall_ms": 0.8797459304332733,
+    "flat_sha256": "9b5bd675e06750e03bd964a699d7d8ff34188383829f2d3fb67c37811acde57b",
+    "graph_build_cpu_ms": 2.674193000000047,
+    "graph_build_wall_ms": 2.6733240811154246,
+    "graph_path": "representations/workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293/checkpoint-624e91efc975461f1f34d1841ef2054389f8cc2007a126826dd743e9b3e2da2c.graph.json",
+    "graph_sha256": "ffb6353b6d17460ce4e68cb6e37a86fe5995d376f7404713593b0252e489ac19",
+    "graph_validated_serialization_cpu_ms": 1.9336939999999858,
+    "graph_validated_serialization_wall_ms": 1.9329139031469822,
+    "information_match": {
+      "canonical_prefix_sha256": "9b5bd675e06750e03bd964a699d7d8ff34188383829f2d3fb67c37811acde57b",
+      "checkpoint_id": "checkpoint-624e91efc975461f1f34d1841ef2054389f8cc2007a126826dd743e9b3e2da2c",
+      "event_count": 10,
+      "exact_reconstruction": true,
+      "flat_context_bytes": 17088,
+      "graph_context_bytes": 17656,
+      "relationship_count": 7,
+      "relationship_status_counts": {
+        "derived": 4,
+        "inferred": 0,
+        "observed": 3,
+        "unknown": 0
+      },
+      "through_sequence_number": 10,
+      "version": "exact-prefix-match-v1",
+      "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+    }
+  },
+  {
+    "flat_path": "representations/workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293/checkpoint-8f8b1bafd432af7bcff2370305cdab94b6057de7fda7df885072830be0551597.flat.json",
+    "flat_serialization_cpu_ms": 1.705919999999972,
+    "flat_serialization_wall_ms": 1.7048519803211093,
+    "flat_sha256": "94eceb7469d696d81a47bdf61a280c258dbf0eb68a6f65e2c45bcb96eb84bd37",
+    "graph_build_cpu_ms": 4.230815000000055,
+    "graph_build_wall_ms": 4.228638019412756,
+    "graph_path": "representations/workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293/checkpoint-8f8b1bafd432af7bcff2370305cdab94b6057de7fda7df885072830be0551597.graph.json",
+    "graph_sha256": "48d338b2369025884b2ef3544442b341318e32050ce835b32cc60b2aa736da33",
+    "graph_validated_serialization_cpu_ms": 3.044486000000013,
+    "graph_validated_serialization_wall_ms": 3.0435669468715787,
+    "information_match": {
+      "canonical_prefix_sha256": "94eceb7469d696d81a47bdf61a280c258dbf0eb68a6f65e2c45bcb96eb84bd37",
+      "checkpoint_id": "checkpoint-8f8b1bafd432af7bcff2370305cdab94b6057de7fda7df885072830be0551597",
+      "event_count": 15,
+      "exact_reconstruction": true,
+      "flat_context_bytes": 25045,
+      "graph_context_bytes": 25954,
+      "relationship_count": 13,
+      "relationship_status_counts": {
+        "derived": 7,
+        "inferred": 0,
+        "observed": 6,
+        "unknown": 0
+      },
+      "through_sequence_number": 15,
+      "version": "exact-prefix-match-v1",
+      "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+    }
+  },
+  {
+    "flat_path": "representations/workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293/checkpoint-e2d95fadc9d904129789c63f4d1396a99c3e631ab11dc11f6f2df5d012d11bbc.flat.json",
+    "flat_serialization_cpu_ms": 1.7467060000000423,
+    "flat_serialization_wall_ms": 1.74638198222965,
+    "flat_sha256": "bd49f74398b29fa40ed6afa04ef06c59dee5ead1403e81a8a3df8b59352f824e",
+    "graph_build_cpu_ms": 5.548062999999992,
+    "graph_build_wall_ms": 5.545951891690493,
+    "graph_path": "representations/workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293/checkpoint-e2d95fadc9d904129789c63f4d1396a99c3e631ab11dc11f6f2df5d012d11bbc.graph.json",
+    "graph_sha256": "56c7e4a61ddc7d7522c58554757d93757c9b099ba8a91d960730a6a02547d980",
+    "graph_validated_serialization_cpu_ms": 3.765072999999952,
+    "graph_validated_serialization_wall_ms": 3.7637639325112104,
+    "information_match": {
+      "canonical_prefix_sha256": "bd49f74398b29fa40ed6afa04ef06c59dee5ead1403e81a8a3df8b59352f824e",
+      "checkpoint_id": "checkpoint-e2d95fadc9d904129789c63f4d1396a99c3e631ab11dc11f6f2df5d012d11bbc",
+      "event_count": 20,
+      "exact_reconstruction": true,
+      "flat_context_bytes": 32004,
+      "graph_context_bytes": 33159,
+      "relationship_count": 16,
+      "relationship_status_counts": {
+        "derived": 9,
+        "inferred": 0,
+        "observed": 7,
+        "unknown": 0
+      },
+      "through_sequence_number": 20,
+      "version": "exact-prefix-match-v1",
+      "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+    }
+  },
+  {
+    "flat_path": "representations/workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293/checkpoint-adc3679d972339f63ca73577502dd8b1015ce735247d2793b9723f2d7e88cacc.flat.json",
+    "flat_serialization_cpu_ms": 2.167544999999993,
+    "flat_serialization_wall_ms": 2.167528960853815,
+    "flat_sha256": "c7896019fa90bc85b145981ef1a8f0363a71d690af5fc8aa9d01daabe796379d",
+    "graph_build_cpu_ms": 6.330360000000034,
+    "graph_build_wall_ms": 6.329572992399335,
+    "graph_path": "representations/workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293/checkpoint-adc3679d972339f63ca73577502dd8b1015ce735247d2793b9723f2d7e88cacc.graph.json",
+    "graph_sha256": "1964f436f16e869e5400b8bf18b581d69a527c2165c8743d84a688f7c97a6e89",
+    "graph_validated_serialization_cpu_ms": 4.73416900000001,
+    "graph_validated_serialization_wall_ms": 4.731443012133241,
+    "information_match": {
+      "canonical_prefix_sha256": "c7896019fa90bc85b145981ef1a8f0363a71d690af5fc8aa9d01daabe796379d",
+      "checkpoint_id": "checkpoint-adc3679d972339f63ca73577502dd8b1015ce735247d2793b9723f2d7e88cacc",
+      "event_count": 25,
+      "exact_reconstruction": true,
+      "flat_context_bytes": 38673,
+      "graph_context_bytes": 40106,
+      "relationship_count": 20,
+      "relationship_status_counts": {
+        "derived": 11,
+        "inferred": 0,
+        "observed": 9,
+        "unknown": 0
+      },
+      "through_sequence_number": 25,
+      "version": "exact-prefix-match-v1",
+      "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+    }
+  },
+  {
+    "flat_path": "representations/workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293/checkpoint-317a2f3b53c41a45d5007d9ed57e2089cda9626cb6ff194f97558b11f63b554c.flat.json",
+    "flat_serialization_cpu_ms": 2.774370000000026,
+    "flat_serialization_wall_ms": 2.774647087790072,
+    "flat_sha256": "5e5137724179d122774e49c301d371b92ba0fd8d2d4b1b6286cc6f13db9fb1d0",
+    "graph_build_cpu_ms": 8.50275100000003,
+    "graph_build_wall_ms": 8.500213967636228,
+    "graph_path": "representations/workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293/checkpoint-317a2f3b53c41a45d5007d9ed57e2089cda9626cb6ff194f97558b11f63b554c.graph.json",
+    "graph_sha256": "abfbf021bc6ca3cb9ad81d71d22550dc99ea24be80c7beb6264fecc20fee4f2c",
+    "graph_validated_serialization_cpu_ms": 5.531775999999988,
+    "graph_validated_serialization_wall_ms": 5.531217087991536,
+    "information_match": {
+      "canonical_prefix_sha256": "5e5137724179d122774e49c301d371b92ba0fd8d2d4b1b6286cc6f13db9fb1d0",
+      "checkpoint_id": "checkpoint-317a2f3b53c41a45d5007d9ed57e2089cda9626cb6ff194f97558b11f63b554c",
+      "event_count": 30,
+      "exact_reconstruction": true,
+      "flat_context_bytes": 46649,
+      "graph_context_bytes": 48426,
+      "relationship_count": 26,
+      "relationship_status_counts": {
+        "derived": 14,
+        "inferred": 0,
+        "observed": 12,
+        "unknown": 0
+      },
+      "through_sequence_number": 30,
+      "version": "exact-prefix-match-v1",
+      "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+    }
+  },
+  {
+    "flat_path": "representations/workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293/checkpoint-991e41c2312eda40cfe4bad34cd5442e0e953ae6cec2ee988d8860ebeacaa0a0.flat.json",
+    "flat_serialization_cpu_ms": 2.735527999999987,
+    "flat_serialization_wall_ms": 2.7353439945727587,
+    "flat_sha256": "00a24baa113f08fe30d703cd3e3e9d23ebed0abb938fa6283927e04f17d2c3e3",
+    "graph_build_cpu_ms": 9.402641999999961,
+    "graph_build_wall_ms": 9.399362024851143,
+    "graph_path": "representations/workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293/checkpoint-991e41c2312eda40cfe4bad34cd5442e0e953ae6cec2ee988d8860ebeacaa0a0.graph.json",
+    "graph_sha256": "f4999ef3740fec2010db632cc0b254ef84014bcebdd3f52f5949cfcbad41134d",
+    "graph_validated_serialization_cpu_ms": 6.406349000000033,
+    "graph_validated_serialization_wall_ms": 6.405774038285017,
+    "information_match": {
+      "canonical_prefix_sha256": "00a24baa113f08fe30d703cd3e3e9d23ebed0abb938fa6283927e04f17d2c3e3",
+      "checkpoint_id": "checkpoint-991e41c2312eda40cfe4bad34cd5442e0e953ae6cec2ee988d8860ebeacaa0a0",
+      "event_count": 35,
+      "exact_reconstruction": true,
+      "flat_context_bytes": 53825,
+      "graph_context_bytes": 55848,
+      "relationship_count": 29,
+      "relationship_status_counts": {
+        "derived": 16,
+        "inferred": 0,
+        "observed": 13,
+        "unknown": 0
+      },
+      "through_sequence_number": 35,
+      "version": "exact-prefix-match-v1",
+      "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+    }
+  },
+  {
+    "flat_path": "representations/workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293/checkpoint-ca88c24a8a92b5caffb4e8156371d88a478520db43b0dc2379017ce5281fe7f1.flat.json",
+    "flat_serialization_cpu_ms": 3.5808789999999258,
+    "flat_serialization_wall_ms": 3.580513992346823,
+    "flat_sha256": "46b2bf9bd77cc57dbe23c24c91a81caf1230c6c74563c127f24011b7c069b000",
+    "graph_build_cpu_ms": 17.111686999999986,
+    "graph_build_wall_ms": 17.110012006014585,
+    "graph_path": "representations/workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293/checkpoint-ca88c24a8a92b5caffb4e8156371d88a478520db43b0dc2379017ce5281fe7f1.graph.json",
+    "graph_sha256": "ada795fc13047413204e7148347c1a536ae5dadd34fd9d0084f4b893a292c093",
+    "graph_validated_serialization_cpu_ms": 6.648657000000058,
+    "graph_validated_serialization_wall_ms": 6.648039096035063,
+    "information_match": {
+      "canonical_prefix_sha256": "46b2bf9bd77cc57dbe23c24c91a81caf1230c6c74563c127f24011b7c069b000",
+      "checkpoint_id": "checkpoint-ca88c24a8a92b5caffb4e8156371d88a478520db43b0dc2379017ce5281fe7f1",
+      "event_count": 40,
+      "exact_reconstruction": true,
+      "flat_context_bytes": 60486,
+      "graph_context_bytes": 62787,
+      "relationship_count": 33,
+      "relationship_status_counts": {
+        "derived": 18,
+        "inferred": 0,
+        "observed": 15,
+        "unknown": 0
+      },
+      "through_sequence_number": 40,
+      "version": "exact-prefix-match-v1",
+      "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+    }
+  },
+  {
+    "flat_path": "representations/workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293/checkpoint-76c6e3b005969f43f23640c1206d99630624774efbb3e0034cb583bb1e60e638.flat.json",
+    "flat_serialization_cpu_ms": 3.4664869999999626,
+    "flat_serialization_wall_ms": 3.466387977823615,
+    "flat_sha256": "67302acf76f78749e5d0c974d29815a93f7005b5196c97ebca97b83e5ff89726",
+    "graph_build_cpu_ms": 12.086223000000063,
+    "graph_build_wall_ms": 12.083654990419745,
+    "graph_path": "representations/workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293/checkpoint-76c6e3b005969f43f23640c1206d99630624774efbb3e0034cb583bb1e60e638.graph.json",
+    "graph_sha256": "6a217787fca764fb2db42f53912a9a0e8952520b98f295006ee42cab0c5e350c",
+    "graph_validated_serialization_cpu_ms": 8.763238000000007,
+    "graph_validated_serialization_wall_ms": 8.76167498063296,
+    "information_match": {
+      "canonical_prefix_sha256": "67302acf76f78749e5d0c974d29815a93f7005b5196c97ebca97b83e5ff89726",
+      "checkpoint_id": "checkpoint-76c6e3b005969f43f23640c1206d99630624774efbb3e0034cb583bb1e60e638",
+      "event_count": 45,
+      "exact_reconstruction": true,
+      "flat_context_bytes": 68456,
+      "graph_context_bytes": 71101,
+      "relationship_count": 39,
+      "relationship_status_counts": {
+        "derived": 21,
+        "inferred": 0,
+        "observed": 18,
+        "unknown": 0
+      },
+      "through_sequence_number": 45,
+      "version": "exact-prefix-match-v1",
+      "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+    }
+  }
+]

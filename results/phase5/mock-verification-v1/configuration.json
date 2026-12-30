@@ -1,0 +1,24 @@
+{
+  "additional_semantic_relationships": false,
+  "checkpoint_interval": 5,
+  "claim": "Exact observable fact equivalence and software verification only; no AI representation effect measured",
+  "conditions": [
+    "C",
+    "D"
+  ],
+  "failure_handling": "Existing Phase 4 workflow-level scoring rules, no retries or dropped failures",
+  "graph_format": "incoming-provenance-graph-v1",
+  "graph_traversal_tools": false,
+  "information_match": "exact-prefix-match-v1",
+  "mode": "fixed-scripted-mock-only",
+  "source_namespace": "phase2-feasibility-2026-12-29",
+  "threshold": {
+    "calibrated": false,
+    "comparison": "greater_than_or_equal",
+    "value": 0.8,
+    "version": "development-placeholder-v1"
+  },
+  "threshold_status": "Uncalibrated development placeholder",
+  "timing_scope": "Standalone transformation timings; attempt latency separately includes request preparation and output validation",
+  "version": "phase5-mock-verification-v1"
+}

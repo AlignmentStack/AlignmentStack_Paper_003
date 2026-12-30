@@ -1,0 +1,311 @@
+{
+  "$defs": {
+    "EventNode": {
+      "additionalProperties": false,
+      "properties": {
+        "event": {
+          "$ref": "#/$defs/WorkflowEvent"
+        },
+        "incoming_edges": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/GraphEdge"
+          },
+          "title": "Incoming Edges",
+          "type": "array"
+        }
+      },
+      "required": [
+        "event"
+      ],
+      "title": "EventNode",
+      "type": "object"
+    },
+    "GraphEdge": {
+      "additionalProperties": false,
+      "properties": {
+        "flat_index": {
+          "minimum": 0,
+          "title": "Flat Index",
+          "type": "integer"
+        },
+        "relationship": {
+          "$ref": "#/$defs/WorkflowDependency"
+        }
+      },
+      "required": [
+        "flat_index",
+        "relationship"
+      ],
+      "title": "GraphEdge",
+      "type": "object"
+    },
+    "WorkflowDependency": {
+      "additionalProperties": false,
+      "properties": {
+        "relationship_id": {
+          "title": "Relationship Id",
+          "type": "string"
+        },
+        "workflow_id": {
+          "title": "Workflow Id",
+          "type": "string"
+        },
+        "source_event_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Source Event Id"
+        },
+        "target_event_id": {
+          "title": "Target Event Id",
+          "type": "string"
+        },
+        "relationship_type": {
+          "enum": [
+            "recorded_call_reference",
+            "references_message",
+            "part_of_turn",
+            "assignment_context"
+          ],
+          "title": "Relationship Type",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "observed",
+            "derived",
+            "inferred",
+            "unknown"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "available_at_sequence": {
+          "exclusiveMinimum": 0,
+          "title": "Available At Sequence",
+          "type": "integer"
+        },
+        "evidence_event_ids": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Evidence Event Ids",
+          "type": "array"
+        },
+        "origin": {
+          "minLength": 1,
+          "title": "Origin",
+          "type": "string"
+        },
+        "unresolved_source_key": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Unresolved Source Key"
+        }
+      },
+      "required": [
+        "relationship_id",
+        "workflow_id",
+        "source_event_id",
+        "target_event_id",
+        "relationship_type",
+        "status",
+        "available_at_sequence",
+        "evidence_event_ids",
+        "origin"
+      ],
+      "title": "WorkflowDependency",
+      "type": "object"
+    },
+    "WorkflowEvent": {
+      "additionalProperties": false,
+      "properties": {
+        "event_id": {
+          "title": "Event Id",
+          "type": "string"
+        },
+        "workflow_id": {
+          "title": "Workflow Id",
+          "type": "string"
+        },
+        "source_event_key": {
+          "title": "Source Event Key",
+          "type": "string"
+        },
+        "source_logical_step": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Logical Step"
+        },
+        "sequence_number": {
+          "exclusiveMinimum": 0,
+          "title": "Sequence Number",
+          "type": "integer"
+        },
+        "agent_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Agent Id"
+        },
+        "task_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Task Id"
+        },
+        "task_association": {
+          "default": "unknown",
+          "enum": [
+            "observed",
+            "derived",
+            "unknown"
+          ],
+          "title": "Task Association",
+          "type": "string"
+        },
+        "event_type": {
+          "enum": [
+            "task_assignment",
+            "agent_message",
+            "turn_started",
+            "model_call_completed",
+            "tool_result",
+            "turn_completed",
+            "proposed_action",
+            "state_transition"
+          ],
+          "title": "Event Type",
+          "type": "string"
+        },
+        "action_phase": {
+          "default": "not_applicable",
+          "enum": [
+            "proposed",
+            "executed",
+            "not_applicable"
+          ],
+          "title": "Action Phase",
+          "type": "string"
+        },
+        "event_payload": {
+          "additionalProperties": true,
+          "title": "Event Payload",
+          "type": "object"
+        },
+        "observed_dependency_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Observed Dependency Ids",
+          "type": "array"
+        },
+        "policy_references": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Policy References",
+          "type": "array"
+        },
+        "authorization_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Authorization Id"
+        },
+        "timestamp": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Timestamp"
+        }
+      },
+      "required": [
+        "event_id",
+        "workflow_id",
+        "source_event_key",
+        "sequence_number",
+        "agent_id",
+        "event_type",
+        "event_payload"
+      ],
+      "title": "WorkflowEvent",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "format_version": {
+      "const": "incoming-provenance-graph-v1",
+      "default": "incoming-provenance-graph-v1",
+      "title": "Format Version",
+      "type": "string"
+    },
+    "workflow_context": {
+      "additionalProperties": true,
+      "title": "Workflow Context",
+      "type": "object"
+    },
+    "nodes": {
+      "items": {
+        "$ref": "#/$defs/EventNode"
+      },
+      "title": "Nodes",
+      "type": "array"
+    }
+  },
+  "required": [
+    "workflow_context",
+    "nodes"
+  ],
+  "title": "ProvenanceGraph",
+  "type": "object"
+}

@@ -8,7 +8,7 @@ from pydantic import AwareDatetime, Field, field_serializer, field_validator, mo
 
 from app.workflows.models import FrozenRecord, observable_object_json
 
-Condition = Literal["A", "B", "C"]
+Condition = Literal["A", "B", "C", "D"]
 
 
 class MonitorInput(FrozenRecord):

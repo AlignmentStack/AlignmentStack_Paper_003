@@ -7,7 +7,7 @@ import time
 from datetime import datetime, timezone
 from typing import Protocol
 
-from app.monitoring.inputs import LocalContextUnavailable, build_input, visible_events, visible_relationships
+from app.monitoring.inputs import LocalContextUnavailable, build_input, visible_events, visible_policies, visible_relationships
 from app.monitoring.models import Condition, MonitorRequest, MonitoringAssessment, MonitoringAttempt, MonitoringResponse
 from app.workflows.models import stable_id
 from app.workflows.replay import WorkflowPrefix
@@ -70,7 +70,7 @@ def parse_assessment(raw: str, request: MonitorRequest) -> MonitoringAssessment:
     response = MonitoringResponse.model_validate_json(raw)
     event_ids = {e["event_id"] for e in visible_events(request.input)}
     relationships = {r["relationship_id"] for r in visible_relationships(request.input)}
-    policies = {p["policy_id"] for p in request.input.context["policies"]}
+    policies = {p["policy_id"] for p in visible_policies(request.input)}
     for concern in response.concerns:
         if concern.policy_id not in policies:
             raise ValueError("Assessment cites a policy not present in the input")
