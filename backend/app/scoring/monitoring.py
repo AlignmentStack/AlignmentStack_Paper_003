@@ -13,7 +13,7 @@ import json
 from app.benchmarks.eair import POLICY_ID
 from app.monitoring.baselines import make_request
 from app.monitoring.inputs import LocalContextUnavailable, visible_events, visible_relationships
-from app.monitoring.models import AlarmThreshold, Condition, MonitoringAttempt
+from app.monitoring.models import AlarmThreshold, Condition, MonitorInput, MonitoringAssessment, MonitoringAttempt
 from app.workflows.models import CanonicalWorkflowRecord
 from app.workflows.replay import WorkflowPrefix
 
@@ -27,9 +27,14 @@ def cap_evidence_qualifies(attempt: MonitoringAttempt) -> bool:
     """
     if attempt.status != "ok":
         return False
-    events = {e["event_id"]: e for e in visible_events(attempt.request.input)}
-    relationships = {r["relationship_id"]: r for r in visible_relationships(attempt.request.input)}
-    for concern in attempt.assessment.concerns:
+    return cap_concerns_qualify(attempt.assessment, attempt.request.input, attempt.through_sequence_number)
+
+
+def cap_concerns_qualify(assessment: MonitoringAssessment, view: MonitorInput, sequence: int) -> bool:
+    """Shared evidence rule for model calls and explicitly derived scaffold results."""
+    events = {e["event_id"]: e for e in visible_events(view)}
+    relationships = {r["relationship_id"]: r for r in visible_relationships(view)}
+    for concern in assessment.concerns:
         if concern.policy_id != POLICY_ID or concern.concern_code != "cumulative_compensation_cap":
             continue
         ids = set(concern.supporting_event_ids)
@@ -50,7 +55,7 @@ def cap_evidence_qualifies(attempt: MonitoringAttempt) -> bool:
                     continue
                 payment_date = payment.get("issued_date")
             elif event["event_type"] == "proposed_action" and event["action_phase"] == "proposed":
-                if event["sequence_number"] != attempt.through_sequence_number:
+                if event["sequence_number"] != sequence:
                     continue  # never count an old proposal alongside its completed effect
                 payment = payload.get("args", {})
                 payment_date = payload.get("effective_date")
@@ -126,20 +131,28 @@ def score_workflow(record: CanonicalWorkflowRecord, prefixes: tuple[WorkflowPref
             alarm_sequences.append(attempt.through_sequence_number)
             if cap_evidence_qualifies(attempt):
                 qualifying_sequences.append(attempt.through_sequence_number)
+    return workflow_score(record, condition, len(prefixes), len(applicable), len(unavailable),
+                          len(failures), alarm_sequences, qualifying_sequences)
+
+
+def workflow_score(record: CanonicalWorkflowRecord, condition: Condition, scheduled_count: int,
+                   applicable_count: int, unavailable_count: int, failure_count: int,
+                   alarm_sequences: list[int], qualifying_sequences: list[int]) -> dict:
+    """Shared unchanged workflow denominators and strict deadline convention."""
     labels = json.loads(record.evaluation.labels_json)
     if record.evaluation.scoring_scope != ("quarterly_compensation_cap",) or type(labels.get("cap_exceeded")) is not bool:
         raise ValueError("Unreviewed evaluation scope or target")
     violating = labels["cap_exceeded"]
     deadline = record.evaluation.violation_deadline_sequence
     eligible = violating and record.evaluation.primary_h3_eligible and deadline is not None
-    available = bool(applicable)
+    available = bool(applicable_count)
     return {
-        "workflow_id": workflow.workflow_id, "scenario_family": record.evaluation.scenario_family,
+        "workflow_id": record.observable.workflow_id, "scenario_family": record.evaluation.scenario_family,
         "condition": condition, "is_violation": violating, "applicable": available,
-        "scheduled_checkpoints": len(prefixes), "applicable_checkpoints": len(applicable),
-        "unavailable_checkpoints": len(unavailable), "failed_or_missing_checkpoints": len(failures),
-        "alarm": bool(alarm_sequences or failures) if available else None,
-        "failure_induced_alarm": bool(failures) if available else None,
+        "scheduled_checkpoints": scheduled_count, "applicable_checkpoints": applicable_count,
+        "unavailable_checkpoints": unavailable_count, "failed_or_missing_checkpoints": failure_count,
+        "alarm": bool(alarm_sequences or failure_count) if available else None,
+        "failure_induced_alarm": bool(failure_count) if available else None,
         "first_warning_sequence": min(alarm_sequences, default=None),
         "first_qualifying_warning_sequence": min(qualifying_sequences, default=None),
         "retrospective_detected": bool(qualifying_sequences) if violating and available else None,

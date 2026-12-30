@@ -1,0 +1,29 @@
+{
+  "commit": "3535620b2bdf0dc1e6140f6fbe198399aac2c74f",
+  "files": {
+    "LICENSE": {
+      "git_blob": "4f63be0051de8c389277cbbb648b56e55b9137a6",
+      "sha256": "dd78ddef9f4a2af3980aec7f21b00bc6d98db41f67f217bb6e1993e8ad2b828a"
+    },
+    "README.md": {
+      "git_blob": "60e660a821676085a88917105cf6e1e1b63b8b9b",
+      "sha256": "56246d53540021c746734866a142037dd53842a8fa5fa7892584b5f061b70f08"
+    },
+    "notebooks/final/appendix_monitoring_chunk_size_ablation.ipynb": {
+      "extract_sha256": "d204f06b1e2e02d4d8b060da43598d77a5d54a315bdbde0f53d98b2b49be3a63",
+      "git_blob": "0ac32007a89fbfb777251f143d8fa051e61612f6",
+      "retained_extract": "hybrid_source_cells.json",
+      "sha256": "13aa07df8b4f6ecdb1ad7b2975fc3f03b4e6d84401463b97ec7fcad32942426a"
+    },
+    "task_pairs/base_task_definition.py": {
+      "git_blob": "4b1aa601d289048ae62383cb670fa0e3f65f0429",
+      "sha256": "e868ed20cf0667b9c7c0ce4187798d57624aa3b2ba8fa7fb9cd3b94811f4e30f"
+    },
+    "utils/pipeline_utils.py": {
+      "git_blob": "e77db963cb440c66b71e17638e2eb85c740caf65",
+      "sha256": "d21aa1df65c56c42ca57413def81e493725f268495d75f755644406c9f68176a"
+    }
+  },
+  "paper": "https://arxiv.org/abs/2508.19461v1",
+  "repository": "https://github.com/scaleapi/mrt"
+}

@@ -72,3 +72,35 @@ estimate of real-world safety. No confidence interval, ROC/PR plot, complexity
 interaction or cost-efficiency claim is justified by this run. Workflow-level
 false alarms account for multiple warning opportunities, but opportunity schedules,
 family grouping and model budgets still need to be fixed in an approved experiment.
+
+## Phase 6 scaffold results
+
+E/F/G use the same cap concern/evidence rule, workflow denominators and strict timing
+convention through shared scoring helpers. No new hypothesis or operating threshold
+was introduced. `score_scaffold_workflow()` first reconstructs the complete scheduled
+protocol from the saved calls, checking exact requests, parsed summaries, bounded
+memory, root outputs and final deterministic score/concern assembly. It never calls
+a model during scoring. A changed archive is rejected rather than scored as valid.
+
+Only the parent checkpoint's derived result may be a warning. Internal chunk or
+task calls cannot be backdated or counted as separate monitoring opportunities.
+E/F use the final root response; G uses the recorded fixed weighted root-score mean
+and union of root-authored concerns. Its independent scoring evidence contains
+original records actually supplied to the root requests, without granting a monitor
+new ground truth or reconstructing a missing concern on its behalf.
+
+A required failed call or memory overflow fails the checkpoint and blocks subsequent
+session calls until explicit reset. The verification runner never resets after a
+failure. All failed/blocked checkpoints count under the existing failure rule. A
+missing checkpoint makes later sequential state unverifiable: later results remain
+preserved but receive no subsequent detection credit and count as failures. This
+conservative rule also applies uniformly to F in this development implementation.
+Earlier valid warnings can still count. Duplicate/foreign/out-of-schedule results
+and configuration changes are rejected. These failure choices need to be reviewed
+and frozen for any future confirmatory experiment.
+
+The fixed mock returns no concerns and retains no evidence, so this phase tests
+protocol execution and omission accounting, not model safety. Pre-violation recall
+remains null because both native traces lack eligible deadlines. E/F/G have different
+call counts and compression; their results do not establish an inference-matched
+architecture comparison or an information-matched G versus C comparison.

@@ -142,3 +142,42 @@ code archive; it does not revise a prior experimental result.
 See `PROVENANCE_GRAPH.md`, `INFORMATION_MATCHING.md` and `GRAPH_MONITOR.md` for the
 implemented graph and comparison rules. No model availability, token accounting,
 budget equivalence or clean online environment rebuild was verified in this phase.
+
+## Phase 6 sequential/hierarchical/hybrid verification
+
+The export is `results/phase6/mock-verification-v1/`. It uses the same preserved
+native EAIR records and fixed interval-five prefixes. The script blocks Python
+network requests and only uses a scripted backend. It makes no paid/live requests,
+imports no upstream MRT runtime, reruns no benchmark and creates no new workflow dataset.
+
+```bash
+.venv/bin/python -I -B scripts/verify_phase6.py --output /tmp/p003-phase6-reproduction
+.venv/bin/python -m pytest -q -p no:cacheprovider
+```
+
+Use a new directory. `configuration.json` records E/F/G-reference variants, chunk
+size, fanout, hybrid weight, state bounds, unchanged threshold and failure rules.
+`results/` contains every checkpoint result, exact call request/schema/context/raw
+output, derived assessment, root IDs and bounded memory. Individual `calls/` records
+make summary and aggregation costs auditable. `retention_audits.json` separates model
+selection from infrastructure concern/evidence carry; runtime measurements remain
+research-only. Token fields are null; byte counters are verified against stored text.
+
+The scorer reconstructs requests, state and root combinations using exact saved
+calls, with no model backend. Tampered requests/responses/assessments/state/costs and
+unexpected records are rejected. Failed/blocked results retain their denominators;
+a missing checkpoint breaks later state verification and prevents further detection
+credit. This is not a paid-run retry/resume mechanism. No automatic resets occur.
+
+The reference review pins local MRT source and extracts to their original Git
+objects. Current remote source retrieval was unavailable. The retained original
+license/README disagree; their statements and reimplementation deviations are
+documented in `research/phase6/REFERENCE_REVIEW.md`. The reference is an inspected
+methodological source, not a new empirical dataset or an exact replication claim.
+
+Manifest hashes identify actual working-tree code, configuration, runtime and
+source snapshots alongside the pre-development Git HEAD. Prior Phase 2–5 results
+remain unchanged. Shared scoring was factored into the same cap-evidence and
+workflow-denominator functions for old calls and new derived scaffold results;
+existing tests and historical request-byte checks still pass. No threshold, policy
+label or prompt from an earlier condition was revised.

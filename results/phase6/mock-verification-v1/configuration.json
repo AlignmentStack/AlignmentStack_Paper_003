@@ -1,0 +1,32 @@
+{
+  "G_variant": "reference-adaptation-no-explicit-dependency-table",
+  "checkpoint_interval": 5,
+  "claim": "Software protocol and retention verification only; no AI effectiveness or compute-matching claim",
+  "conditions": [
+    "E",
+    "F",
+    "G"
+  ],
+  "config": {
+    "chunk_size": 5,
+    "fanout": 5,
+    "hierarchical_weight": 0.5,
+    "version": "reference-scaffolds-v1"
+  },
+  "failure_rule": "Required failure blocks session until explicit reset; failed/missing workflows remain scored",
+  "memory_limits": {
+    "retained_events": 128,
+    "summary_characters": 2000,
+    "unresolved_concerns": 16
+  },
+  "missing_result_rule": "A missing checkpoint makes later state unverifiable; no subsequent detection credit",
+  "mode": "fixed-scripted-mock-only",
+  "reference_manifest": "research/phase6/reference/source_manifest.json",
+  "threshold": {
+    "calibrated": false,
+    "comparison": "greater_than_or_equal",
+    "value": 0.8,
+    "version": "development-placeholder-v1"
+  },
+  "version": "phase6-mock-verification-v1"
+}

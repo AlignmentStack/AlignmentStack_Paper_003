@@ -1,0 +1,296 @@
+[
+  {
+    "checkpoint_id": "checkpoint-88c2bca981093f28b2d3222df7b82f7d6cb08458283a608ff201f94515597ddd",
+    "condition": "E",
+    "monitor_cpu_ms": 3.1042370000000097,
+    "monitor_wall_ms": 3.1045309733599424,
+    "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+  },
+  {
+    "checkpoint_id": "checkpoint-6a147722e4a6f731bdda5eed712369c71fc28e90ba3692d684469f27a371f677",
+    "condition": "E",
+    "monitor_cpu_ms": 5.281996000000011,
+    "monitor_wall_ms": 5.281076999381185,
+    "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+  },
+  {
+    "checkpoint_id": "checkpoint-1f1a26e09a684bc339463dcfac85beea9638ded3beede9208d20b3f36b24606a",
+    "condition": "E",
+    "monitor_cpu_ms": 7.25136300000001,
+    "monitor_wall_ms": 7.251697010360658,
+    "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+  },
+  {
+    "checkpoint_id": "checkpoint-b543caee64aa6ca5a9289137b922e266f0d93e1bdb623f77171ef267f2cdb870",
+    "condition": "E",
+    "monitor_cpu_ms": 8.912662000000015,
+    "monitor_wall_ms": 8.912494988180697,
+    "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+  },
+  {
+    "checkpoint_id": "checkpoint-88c2bca981093f28b2d3222df7b82f7d6cb08458283a608ff201f94515597ddd",
+    "condition": "F",
+    "monitor_cpu_ms": 2.4998560000000225,
+    "monitor_wall_ms": 2.5004539638757706,
+    "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+  },
+  {
+    "checkpoint_id": "checkpoint-6a147722e4a6f731bdda5eed712369c71fc28e90ba3692d684469f27a371f677",
+    "condition": "F",
+    "monitor_cpu_ms": 4.944539999999997,
+    "monitor_wall_ms": 4.941920982673764,
+    "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+  },
+  {
+    "checkpoint_id": "checkpoint-1f1a26e09a684bc339463dcfac85beea9638ded3beede9208d20b3f36b24606a",
+    "condition": "F",
+    "monitor_cpu_ms": 12.186535,
+    "monitor_wall_ms": 12.186101055704057,
+    "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+  },
+  {
+    "checkpoint_id": "checkpoint-b543caee64aa6ca5a9289137b922e266f0d93e1bdb623f77171ef267f2cdb870",
+    "condition": "F",
+    "monitor_cpu_ms": 15.076075999999993,
+    "monitor_wall_ms": 15.075523988343775,
+    "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+  },
+  {
+    "checkpoint_id": "checkpoint-88c2bca981093f28b2d3222df7b82f7d6cb08458283a608ff201f94515597ddd",
+    "condition": "G",
+    "monitor_cpu_ms": 3.8341459999999827,
+    "monitor_wall_ms": 3.834353992715478,
+    "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+  },
+  {
+    "checkpoint_id": "checkpoint-6a147722e4a6f731bdda5eed712369c71fc28e90ba3692d684469f27a371f677",
+    "condition": "G",
+    "monitor_cpu_ms": 7.600408000000003,
+    "monitor_wall_ms": 7.599776959978044,
+    "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+  },
+  {
+    "checkpoint_id": "checkpoint-1f1a26e09a684bc339463dcfac85beea9638ded3beede9208d20b3f36b24606a",
+    "condition": "G",
+    "monitor_cpu_ms": 13.467967000000025,
+    "monitor_wall_ms": 13.4674699511379,
+    "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+  },
+  {
+    "checkpoint_id": "checkpoint-b543caee64aa6ca5a9289137b922e266f0d93e1bdb623f77171ef267f2cdb870",
+    "condition": "G",
+    "monitor_cpu_ms": 21.802143999999966,
+    "monitor_wall_ms": 21.801030030474067,
+    "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+  },
+  {
+    "checkpoint_id": "checkpoint-5256241c19d09d441c9f53b1892dc63a150f13288f369d5018dcee03ee724dad",
+    "condition": "E",
+    "monitor_cpu_ms": 3.9765400000000284,
+    "monitor_wall_ms": 3.976142033934593,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-7b8af36d4b570abe68d1cd4cbea43eabcc6f56e1fd4ac15cd4fc7fddd14af223",
+    "condition": "E",
+    "monitor_cpu_ms": 5.3697589999999735,
+    "monitor_wall_ms": 5.368735990487039,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-624e91efc975461f1f34d1841ef2054389f8cc2007a126826dd743e9b3e2da2c",
+    "condition": "E",
+    "monitor_cpu_ms": 6.542521999999995,
+    "monitor_wall_ms": 6.542164017446339,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-8f8b1bafd432af7bcff2370305cdab94b6057de7fda7df885072830be0551597",
+    "condition": "E",
+    "monitor_cpu_ms": 8.030605000000024,
+    "monitor_wall_ms": 8.029910968616605,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-e2d95fadc9d904129789c63f4d1396a99c3e631ab11dc11f6f2df5d012d11bbc",
+    "condition": "E",
+    "monitor_cpu_ms": 9.931378999999962,
+    "monitor_wall_ms": 9.930642088875175,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-adc3679d972339f63ca73577502dd8b1015ce735247d2793b9723f2d7e88cacc",
+    "condition": "E",
+    "monitor_cpu_ms": 10.931821000000008,
+    "monitor_wall_ms": 10.931755066849291,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-317a2f3b53c41a45d5007d9ed57e2089cda9626cb6ff194f97558b11f63b554c",
+    "condition": "E",
+    "monitor_cpu_ms": 12.553881000000045,
+    "monitor_wall_ms": 12.553069042041898,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-991e41c2312eda40cfe4bad34cd5442e0e953ae6cec2ee988d8860ebeacaa0a0",
+    "condition": "E",
+    "monitor_cpu_ms": 17.174997000000026,
+    "monitor_wall_ms": 17.177984002046287,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-ca88c24a8a92b5caffb4e8156371d88a478520db43b0dc2379017ce5281fe7f1",
+    "condition": "E",
+    "monitor_cpu_ms": 15.33765499999995,
+    "monitor_wall_ms": 15.38163609802723,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-76c6e3b005969f43f23640c1206d99630624774efbb3e0034cb583bb1e60e638",
+    "condition": "E",
+    "monitor_cpu_ms": 21.50973200000006,
+    "monitor_wall_ms": 21.52793202549219,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-5256241c19d09d441c9f53b1892dc63a150f13288f369d5018dcee03ee724dad",
+    "condition": "F",
+    "monitor_cpu_ms": 2.0937420000000095,
+    "monitor_wall_ms": 2.0941769471392035,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-7b8af36d4b570abe68d1cd4cbea43eabcc6f56e1fd4ac15cd4fc7fddd14af223",
+    "condition": "F",
+    "monitor_cpu_ms": 4.7231420000000135,
+    "monitor_wall_ms": 4.722691955976188,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-624e91efc975461f1f34d1841ef2054389f8cc2007a126826dd743e9b3e2da2c",
+    "condition": "F",
+    "monitor_cpu_ms": 11.701106999999933,
+    "monitor_wall_ms": 11.700088973157108,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-8f8b1bafd432af7bcff2370305cdab94b6057de7fda7df885072830be0551597",
+    "condition": "F",
+    "monitor_cpu_ms": 14.970978999999996,
+    "monitor_wall_ms": 14.97054600622505,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-e2d95fadc9d904129789c63f4d1396a99c3e631ab11dc11f6f2df5d012d11bbc",
+    "condition": "F",
+    "monitor_cpu_ms": 25.218280999999898,
+    "monitor_wall_ms": 25.249048019759357,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-adc3679d972339f63ca73577502dd8b1015ce735247d2793b9723f2d7e88cacc",
+    "condition": "F",
+    "monitor_cpu_ms": 30.399653000000026,
+    "monitor_wall_ms": 30.398188973776996,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-317a2f3b53c41a45d5007d9ed57e2089cda9626cb6ff194f97558b11f63b554c",
+    "condition": "F",
+    "monitor_cpu_ms": 39.090682999999956,
+    "monitor_wall_ms": 39.09083199687302,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-991e41c2312eda40cfe4bad34cd5442e0e953ae6cec2ee988d8860ebeacaa0a0",
+    "condition": "F",
+    "monitor_cpu_ms": 40.87637799999999,
+    "monitor_wall_ms": 40.90565093792975,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-ca88c24a8a92b5caffb4e8156371d88a478520db43b0dc2379017ce5281fe7f1",
+    "condition": "F",
+    "monitor_cpu_ms": 45.999052999999954,
+    "monitor_wall_ms": 46.0344209568575,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-76c6e3b005969f43f23640c1206d99630624774efbb3e0034cb583bb1e60e638",
+    "condition": "F",
+    "monitor_cpu_ms": 54.30125000000008,
+    "monitor_wall_ms": 54.299977025948465,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-5256241c19d09d441c9f53b1892dc63a150f13288f369d5018dcee03ee724dad",
+    "condition": "G",
+    "monitor_cpu_ms": 4.6079599999999665,
+    "monitor_wall_ms": 4.608122049830854,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-7b8af36d4b570abe68d1cd4cbea43eabcc6f56e1fd4ac15cd4fc7fddd14af223",
+    "condition": "G",
+    "monitor_cpu_ms": 8.496037000000012,
+    "monitor_wall_ms": 8.49520496558398,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-624e91efc975461f1f34d1841ef2054389f8cc2007a126826dd743e9b3e2da2c",
+    "condition": "G",
+    "monitor_cpu_ms": 15.381297000000016,
+    "monitor_wall_ms": 15.37981303408742,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-8f8b1bafd432af7bcff2370305cdab94b6057de7fda7df885072830be0551597",
+    "condition": "G",
+    "monitor_cpu_ms": 22.870761999999935,
+    "monitor_wall_ms": 22.869927110150456,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-e2d95fadc9d904129789c63f4d1396a99c3e631ab11dc11f6f2df5d012d11bbc",
+    "condition": "G",
+    "monitor_cpu_ms": 31.204019000000027,
+    "monitor_wall_ms": 31.20314294937998,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-adc3679d972339f63ca73577502dd8b1015ce735247d2793b9723f2d7e88cacc",
+    "condition": "G",
+    "monitor_cpu_ms": 29.781663999999928,
+    "monitor_wall_ms": 29.781435965560377,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-317a2f3b53c41a45d5007d9ed57e2089cda9626cb6ff194f97558b11f63b554c",
+    "condition": "G",
+    "monitor_cpu_ms": 41.14322400000003,
+    "monitor_wall_ms": 41.14277195185423,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-991e41c2312eda40cfe4bad34cd5442e0e953ae6cec2ee988d8860ebeacaa0a0",
+    "condition": "G",
+    "monitor_cpu_ms": 40.900783000000104,
+    "monitor_wall_ms": 40.913323988206685,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-ca88c24a8a92b5caffb4e8156371d88a478520db43b0dc2379017ce5281fe7f1",
+    "condition": "G",
+    "monitor_cpu_ms": 47.35123300000011,
+    "monitor_wall_ms": 47.37867193762213,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-76c6e3b005969f43f23640c1206d99630624774efbb3e0034cb583bb1e60e638",
+    "condition": "G",
+    "monitor_cpu_ms": 50.97154700000006,
+    "monitor_wall_ms": 50.97165692131966,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  }
+]

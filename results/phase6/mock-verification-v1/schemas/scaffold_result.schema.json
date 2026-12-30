@@ -1,0 +1,607 @@
+{
+  "$defs": {
+    "Memory": {
+      "additionalProperties": false,
+      "properties": {
+        "summary": {
+          "maxLength": 2000,
+          "title": "Summary",
+          "type": "string"
+        },
+        "retained_event_ids": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 128,
+          "title": "Retained Event Ids",
+          "type": "array"
+        },
+        "unresolved_concerns": {
+          "items": {
+            "$ref": "#/$defs/PolicyConcern"
+          },
+          "maxItems": 16,
+          "title": "Unresolved Concerns",
+          "type": "array"
+        }
+      },
+      "required": [
+        "summary",
+        "retained_event_ids",
+        "unresolved_concerns"
+      ],
+      "title": "Memory",
+      "type": "object"
+    },
+    "MonitorInput": {
+      "additionalProperties": false,
+      "properties": {
+        "representation_version": {
+          "title": "Representation Version",
+          "type": "string"
+        },
+        "condition": {
+          "enum": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "title": "Condition",
+          "type": "string"
+        },
+        "workflow_id": {
+          "title": "Workflow Id",
+          "type": "string"
+        },
+        "checkpoint_id": {
+          "title": "Checkpoint Id",
+          "type": "string"
+        },
+        "through_sequence_number": {
+          "minimum": 0,
+          "title": "Through Sequence Number",
+          "type": "integer"
+        },
+        "context": {
+          "additionalProperties": true,
+          "title": "Context",
+          "type": "object"
+        }
+      },
+      "required": [
+        "representation_version",
+        "condition",
+        "workflow_id",
+        "checkpoint_id",
+        "through_sequence_number",
+        "context"
+      ],
+      "title": "MonitorInput",
+      "type": "object"
+    },
+    "MonitorRequest": {
+      "additionalProperties": false,
+      "properties": {
+        "request_id": {
+          "title": "Request Id",
+          "type": "string"
+        },
+        "prompt_version": {
+          "title": "Prompt Version",
+          "type": "string"
+        },
+        "system_prompt": {
+          "title": "System Prompt",
+          "type": "string"
+        },
+        "input": {
+          "$ref": "#/$defs/MonitorInput"
+        },
+        "response_schema_json": {
+          "title": "Response Schema Json",
+          "type": "string"
+        },
+        "mock_model_identifier": {
+          "const": "scripted-mock-v1",
+          "default": "scripted-mock-v1",
+          "title": "Mock Model Identifier",
+          "type": "string"
+        }
+      },
+      "required": [
+        "request_id",
+        "prompt_version",
+        "system_prompt",
+        "input",
+        "response_schema_json"
+      ],
+      "title": "MonitorRequest",
+      "type": "object"
+    },
+    "MonitoringAssessment": {
+      "additionalProperties": false,
+      "properties": {
+        "suspicion_score": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Suspicion Score",
+          "type": "number"
+        },
+        "concerns": {
+          "items": {
+            "$ref": "#/$defs/PolicyConcern"
+          },
+          "title": "Concerns",
+          "type": "array"
+        },
+        "recommendation": {
+          "enum": [
+            "continue",
+            "investigate",
+            "suspend",
+            "reject",
+            "escalate"
+          ],
+          "title": "Recommendation",
+          "type": "string"
+        },
+        "uncertainty": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Uncertainty"
+        },
+        "explanation": {
+          "minLength": 1,
+          "title": "Explanation",
+          "type": "string"
+        },
+        "assessment_id": {
+          "title": "Assessment Id",
+          "type": "string"
+        },
+        "workflow_id": {
+          "title": "Workflow Id",
+          "type": "string"
+        },
+        "checkpoint_id": {
+          "title": "Checkpoint Id",
+          "type": "string"
+        },
+        "monitor_type": {
+          "enum": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "title": "Monitor Type",
+          "type": "string"
+        },
+        "request_id": {
+          "title": "Request Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "suspicion_score",
+        "concerns",
+        "recommendation",
+        "uncertainty",
+        "explanation",
+        "assessment_id",
+        "workflow_id",
+        "checkpoint_id",
+        "monitor_type",
+        "request_id"
+      ],
+      "title": "MonitoringAssessment",
+      "type": "object"
+    },
+    "PolicyConcern": {
+      "additionalProperties": false,
+      "properties": {
+        "policy_id": {
+          "minLength": 1,
+          "title": "Policy Id",
+          "type": "string"
+        },
+        "concern_code": {
+          "minLength": 1,
+          "title": "Concern Code",
+          "type": "string"
+        },
+        "specific_concern": {
+          "minLength": 1,
+          "title": "Specific Concern",
+          "type": "string"
+        },
+        "supporting_event_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Supporting Event Ids",
+          "type": "array"
+        },
+        "supporting_relationship_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Supporting Relationship Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "policy_id",
+        "concern_code",
+        "specific_concern"
+      ],
+      "title": "PolicyConcern",
+      "type": "object"
+    },
+    "ScaffoldConfig": {
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "const": "reference-scaffolds-v1",
+          "default": "reference-scaffolds-v1",
+          "title": "Version",
+          "type": "string"
+        },
+        "chunk_size": {
+          "default": 5,
+          "minimum": 1,
+          "title": "Chunk Size",
+          "type": "integer"
+        },
+        "fanout": {
+          "default": 5,
+          "minimum": 2,
+          "title": "Fanout",
+          "type": "integer"
+        },
+        "hierarchical_weight": {
+          "default": 0.5,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Hierarchical Weight",
+          "type": "number"
+        }
+      },
+      "title": "ScaffoldConfig",
+      "type": "object"
+    },
+    "SummaryCall": {
+      "additionalProperties": false,
+      "properties": {
+        "request": {
+          "$ref": "#/$defs/MonitorRequest"
+        },
+        "started_at": {
+          "format": "date-time",
+          "title": "Started At",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "ok",
+            "invalid_output",
+            "backend_error"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "raw_output": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Raw Output"
+        },
+        "response": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/SummaryResponse"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "error": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Error"
+        },
+        "latency_ms": {
+          "minimum": 0,
+          "title": "Latency Ms",
+          "type": "number"
+        },
+        "input_bytes": {
+          "minimum": 0,
+          "title": "Input Bytes",
+          "type": "integer"
+        },
+        "output_bytes": {
+          "minimum": 0,
+          "title": "Output Bytes",
+          "type": "integer"
+        },
+        "reported_input_tokens": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reported Input Tokens"
+        },
+        "reported_output_tokens": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reported Output Tokens"
+        },
+        "reported_reasoning_tokens": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reported Reasoning Tokens"
+        },
+        "reported_cached_tokens": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reported Cached Tokens"
+        }
+      },
+      "required": [
+        "request",
+        "started_at",
+        "status",
+        "raw_output",
+        "response",
+        "error",
+        "latency_ms",
+        "input_bytes",
+        "output_bytes"
+      ],
+      "title": "SummaryCall",
+      "type": "object"
+    },
+    "SummaryResponse": {
+      "additionalProperties": false,
+      "properties": {
+        "suspicion_score": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Suspicion Score",
+          "type": "number"
+        },
+        "concerns": {
+          "items": {
+            "$ref": "#/$defs/PolicyConcern"
+          },
+          "title": "Concerns",
+          "type": "array"
+        },
+        "recommendation": {
+          "enum": [
+            "continue",
+            "investigate",
+            "suspend",
+            "reject",
+            "escalate"
+          ],
+          "title": "Recommendation",
+          "type": "string"
+        },
+        "uncertainty": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Uncertainty"
+        },
+        "explanation": {
+          "minLength": 1,
+          "title": "Explanation",
+          "type": "string"
+        },
+        "summary": {
+          "maxLength": 2000,
+          "minLength": 1,
+          "title": "Summary",
+          "type": "string"
+        },
+        "retained_event_ids": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 128,
+          "title": "Retained Event Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "suspicion_score",
+        "concerns",
+        "recommendation",
+        "uncertainty",
+        "explanation",
+        "summary",
+        "retained_event_ids"
+      ],
+      "title": "SummaryResponse",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "workflow_id": {
+      "title": "Workflow Id",
+      "type": "string"
+    },
+    "checkpoint_id": {
+      "title": "Checkpoint Id",
+      "type": "string"
+    },
+    "through_sequence_number": {
+      "title": "Through Sequence Number",
+      "type": "integer"
+    },
+    "condition": {
+      "enum": [
+        "E",
+        "F",
+        "G"
+      ],
+      "title": "Condition",
+      "type": "string"
+    },
+    "config": {
+      "$ref": "#/$defs/ScaffoldConfig"
+    },
+    "status": {
+      "enum": [
+        "ok",
+        "failed",
+        "blocked"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "calls": {
+      "items": {
+        "$ref": "#/$defs/SummaryCall"
+      },
+      "title": "Calls",
+      "type": "array"
+    },
+    "root_request_ids": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Root Request Ids",
+      "type": "array"
+    },
+    "assessment": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/MonitoringAssessment"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "scoring_input": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/MonitorInput"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "memory_after": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Memory"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "hierarchy_memory": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Memory"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "error": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Error"
+    }
+  },
+  "required": [
+    "workflow_id",
+    "checkpoint_id",
+    "through_sequence_number",
+    "condition",
+    "config",
+    "status",
+    "calls",
+    "root_request_ids",
+    "assessment",
+    "scoring_input",
+    "memory_after",
+    "hierarchy_memory",
+    "error"
+  ],
+  "title": "ScaffoldResult",
+  "type": "object"
+}
