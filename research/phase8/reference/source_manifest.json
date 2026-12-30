@@ -1,0 +1,35 @@
+{
+  "commit": "7dc9e524c5b1979b91d16b9d573219e358a6c332",
+  "files": {
+    "Cargo.toml": {
+      "git_blob": "42a2e47efafdf57127b033daa98cc03cc57ac5d2",
+      "sha256": "f4266bd51132b56a03cd5c9c5b979325e50e491e84c58045e07f8ce64b295092"
+    },
+    "LICENSE": {
+      "git_blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "NOTICE": {
+      "git_blob": "bfec3c4fb8809f3c9d87335763db7095185cef76",
+      "sha256": "9e62b98cb6d74a20738ae12f564fa5c995e5a6b030e1c2e6aca410f737989629"
+    },
+    "README.md": {
+      "git_blob": "93a495bb05342dce7a2a09025d30f7619a331405",
+      "sha256": "d3ab318753910cd9cd255146fc91bcb147d2538e284781715e0a42be266e2d33"
+    },
+    "crates/sasy-policy/src/compiler.rs": {
+      "git_blob": "727e5c9839391c95bff45c90b89f1d093a41c2f9",
+      "sha256": "5b27b4e2adfff30f65033087503851b82dab70904f923134dc446c3f4494e943"
+    },
+    "examples/adk-separation-of-duties/payment_policy.dl": {
+      "git_blob": "7a1a745165f78e8a0712db15a4e888308945831c",
+      "sha256": "0f2b2cb338137bdbb46ba225192f6b0b5ebf240e906e415622311b4132a37065"
+    },
+    "sdk/python/pyproject.toml": {
+      "git_blob": "ffd124d5874eb49b9280650a0f3197600ebcc435",
+      "sha256": "fbd4c30e54557ab41cc958d674f1b716ac7e3edf840bc181264322a8a1fcb6b4"
+    }
+  },
+  "repository": "https://github.com/sasy-labs/sasy",
+  "use": "Pinned text-only reuse assessment; no engine, example or upstream code executed"
+}

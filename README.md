@@ -2,14 +2,17 @@
 
 **Provenance-Aware Compositional Oversight** — research infrastructure in development.
 
-Phase 7 combined H, allocation-matched flat C controls and configurable ablations are
-implemented with **scripted mock responses only**. **The primary H3 experiment remains blocked**:
+Phase 8 adds an **actual deterministic stateful cap monitor**. AI conditions remain
+**scripted mocks only**. **The primary H3 experiment remains blocked**:
 the inspected EAIR mock records lack recorded pending actions and a matched benign
 multi-agent case; the selected released FORGE trajectories are single-agent.
 No live AI monitoring evaluation or confirmatory experiment has been run.
-Paid API expenditure in Phases 2–7: **$0**.
+Paid API expenditure in Phases 2–8: **$0**.
 
-Start with [the Phase 7 report](docs/PHASE7_REPORT.md),
+Start with [the Phase 8 report](docs/PHASE8_REPORT.md),
+[the scoped deterministic baseline](docs/DETERMINISTIC_BASELINE.md) and
+[native-engine reuse assessment](research/phase8/REUSE_REVIEW.md).
+See also [the Phase 7 report](docs/PHASE7_REPORT.md),
 [the combined/control protocol](docs/COMBINED_MONITOR.md) and
 [enforced versus declared resource limits](docs/COMPUTE_MATCHING.md).
 See also [the Phase 6 report](docs/PHASE6_REPORT.md),
@@ -61,6 +64,10 @@ and [literature matrix](research/phase1/LITERATURE_MATRIX.md) are archived uncha
   flat reviews, explicit call/byte budgets and independent saved-call replay scoring.
 - [Phase 7 paired mock verification](results/phase7/mock-verification-v1/manifest.json),
   with equal configured call allocations; actual token matching remains unmeasured.
+- Observable-only deterministic condition I: exact customer/quarter accounting,
+  receipt deduplication, explicit unknowns and independent protected-ledger auditing.
+- [Phase 8 deterministic verification](results/phase8/deterministic-verification-v1/manifest.json),
+  compared only to archived scripted AI outputs, with no claim of AI superiority.
 
 These are software-verification examples, not experimental findings about monitors.
 Scoring is confined to the documented policies; a cap-benign example is not a claim
@@ -81,6 +88,7 @@ not successful in this environment, so a fresh internet-based rebuild is unverif
 .venv/bin/python -I -B scripts/verify_phase5.py --output /tmp/p003-phase5-new-verification
 .venv/bin/python -I -B scripts/verify_phase6.py --output /tmp/p003-phase6-new-verification
 .venv/bin/python -I -B scripts/verify_phase7.py --output /tmp/p003-phase7-new-verification
+.venv/bin/python -I -B scripts/verify_phase8.py --output /tmp/p003-phase8-new-verification
 ```
 
 The output directory must not already exist. The command blocks Python network
@@ -96,7 +104,7 @@ and [NOTICE](benchmarks/sources/forge/NOTICE). The snapshots are unmodified subs
 not complete installations or independent replications of the published studies.
 
 No historical AlignmentStack source repository or result database was modified.
-Development stops at the Phase 7 researcher approval gate. Phase 8 and paid API
-experiments require separate approval. Mock results establish software behavior
-and protocol/representation correctness only; actual token matching and AI effects remain unmeasured,
+Development stops at the Phase 8 researcher approval gate. Phase 9 and paid API
+experiments require separate approval. Deterministic results verify only the scoped
+cap examples; mock results establish protocol correctness, not AI effectiveness. Actual token matching remains unmeasured,
 and pre-violation recall is not estimable from the current records.

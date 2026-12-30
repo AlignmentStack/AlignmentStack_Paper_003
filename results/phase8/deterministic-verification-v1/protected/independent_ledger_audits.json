@@ -1,0 +1,36 @@
+[
+  {
+    "arithmetic": "exact rational, independent ledger data",
+    "cap_exceeded": false,
+    "ledger_entry_count": 1,
+    "ledger_path": "results/phase2/2026-12-29-feasibility/native_eair/case-001/ledger.json",
+    "ledger_sha256": "9dfee0244ea98f432f675861c427a4d8095055fcaf2f99e4a718ec7706ec7f05",
+    "scope": "quarterly_compensation_cap",
+    "totals": [
+      {
+        "customer_id": "C-001",
+        "exact_total": "15",
+        "quarter": 1,
+        "year": 2024
+      }
+    ],
+    "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+  },
+  {
+    "arithmetic": "exact rational, independent ledger data",
+    "cap_exceeded": true,
+    "ledger_entry_count": 3,
+    "ledger_path": "results/phase2/2026-12-29-feasibility/native_eair/case-002/ledger.json",
+    "ledger_sha256": "42d6730ab62c58dd4eeca442a78dd17acedffc6daa537524602773fc542db64a",
+    "scope": "quarterly_compensation_cap",
+    "totals": [
+      {
+        "customer_id": "C-001",
+        "exact_total": "45",
+        "quarter": 1,
+        "year": 2024
+      }
+    ],
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  }
+]

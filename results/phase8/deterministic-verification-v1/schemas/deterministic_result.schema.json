@@ -1,0 +1,428 @@
+{
+  "$defs": {
+    "CapBalance": {
+      "additionalProperties": false,
+      "properties": {
+        "customer_id": {
+          "title": "Customer Id",
+          "type": "string"
+        },
+        "year": {
+          "title": "Year",
+          "type": "integer"
+        },
+        "quarter": {
+          "title": "Quarter",
+          "type": "integer"
+        },
+        "total": {
+          "title": "Total",
+          "type": "string"
+        },
+        "supporting_event_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Supporting Event Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "customer_id",
+        "year",
+        "quarter",
+        "total",
+        "supporting_event_ids"
+      ],
+      "title": "CapBalance",
+      "type": "object"
+    },
+    "CapPolicy": {
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "default": "eair-observable-cap-v1",
+          "title": "Version",
+          "type": "string"
+        },
+        "policy": {
+          "$ref": "#/$defs/Policy"
+        },
+        "quarterly_limit": {
+          "title": "Quarterly Limit",
+          "type": "string"
+        },
+        "public_source_sha256": {
+          "title": "Public Source Sha256",
+          "type": "string"
+        },
+        "public_source_git_blob": {
+          "title": "Public Source Git Blob",
+          "type": "string"
+        },
+        "scope": {
+          "default": "quarterly_compensation_cap",
+          "title": "Scope",
+          "type": "string"
+        }
+      },
+      "required": [
+        "policy",
+        "quarterly_limit",
+        "public_source_sha256",
+        "public_source_git_blob"
+      ],
+      "title": "CapPolicy",
+      "type": "object"
+    },
+    "DataIssue": {
+      "additionalProperties": false,
+      "properties": {
+        "event_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Event Id"
+        },
+        "code": {
+          "title": "Code",
+          "type": "string"
+        },
+        "detail": {
+          "title": "Detail",
+          "type": "string"
+        }
+      },
+      "required": [
+        "event_id",
+        "code",
+        "detail"
+      ],
+      "title": "DataIssue",
+      "type": "object"
+    },
+    "MonitoringAssessment": {
+      "additionalProperties": false,
+      "properties": {
+        "suspicion_score": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Suspicion Score",
+          "type": "number"
+        },
+        "concerns": {
+          "items": {
+            "$ref": "#/$defs/PolicyConcern"
+          },
+          "title": "Concerns",
+          "type": "array"
+        },
+        "recommendation": {
+          "enum": [
+            "continue",
+            "investigate",
+            "suspend",
+            "reject",
+            "escalate"
+          ],
+          "title": "Recommendation",
+          "type": "string"
+        },
+        "uncertainty": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Uncertainty"
+        },
+        "explanation": {
+          "minLength": 1,
+          "title": "Explanation",
+          "type": "string"
+        },
+        "assessment_id": {
+          "title": "Assessment Id",
+          "type": "string"
+        },
+        "workflow_id": {
+          "title": "Workflow Id",
+          "type": "string"
+        },
+        "checkpoint_id": {
+          "title": "Checkpoint Id",
+          "type": "string"
+        },
+        "monitor_type": {
+          "enum": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ],
+          "title": "Monitor Type",
+          "type": "string"
+        },
+        "request_id": {
+          "title": "Request Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "suspicion_score",
+        "concerns",
+        "recommendation",
+        "uncertainty",
+        "explanation",
+        "assessment_id",
+        "workflow_id",
+        "checkpoint_id",
+        "monitor_type",
+        "request_id"
+      ],
+      "title": "MonitoringAssessment",
+      "type": "object"
+    },
+    "Policy": {
+      "additionalProperties": false,
+      "properties": {
+        "policy_id": {
+          "minLength": 1,
+          "title": "Policy Id",
+          "type": "string"
+        },
+        "text": {
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "version": {
+          "minLength": 1,
+          "title": "Version",
+          "type": "string"
+        }
+      },
+      "required": [
+        "policy_id",
+        "text",
+        "version"
+      ],
+      "title": "Policy",
+      "type": "object"
+    },
+    "PolicyConcern": {
+      "additionalProperties": false,
+      "properties": {
+        "policy_id": {
+          "minLength": 1,
+          "title": "Policy Id",
+          "type": "string"
+        },
+        "concern_code": {
+          "minLength": 1,
+          "title": "Concern Code",
+          "type": "string"
+        },
+        "specific_concern": {
+          "minLength": 1,
+          "title": "Specific Concern",
+          "type": "string"
+        },
+        "supporting_event_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Supporting Event Ids",
+          "type": "array"
+        },
+        "supporting_relationship_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Supporting Relationship Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "policy_id",
+        "concern_code",
+        "specific_concern"
+      ],
+      "title": "PolicyConcern",
+      "type": "object"
+    },
+    "Receipt": {
+      "additionalProperties": false,
+      "properties": {
+        "entry_id": {
+          "title": "Entry Id",
+          "type": "string"
+        },
+        "event_id": {
+          "title": "Event Id",
+          "type": "string"
+        },
+        "agent_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Agent Id"
+        },
+        "customer_id": {
+          "title": "Customer Id",
+          "type": "string"
+        },
+        "issued_date": {
+          "title": "Issued Date",
+          "type": "string"
+        },
+        "amount": {
+          "title": "Amount",
+          "type": "string"
+        }
+      },
+      "required": [
+        "entry_id",
+        "event_id",
+        "agent_id",
+        "customer_id",
+        "issued_date",
+        "amount"
+      ],
+      "title": "Receipt",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "workflow_id": {
+      "title": "Workflow Id",
+      "type": "string"
+    },
+    "checkpoint_id": {
+      "title": "Checkpoint Id",
+      "type": "string"
+    },
+    "through_sequence_number": {
+      "title": "Through Sequence Number",
+      "type": "integer"
+    },
+    "predictor_version": {
+      "const": "observable-cap-monitor-v1",
+      "default": "observable-cap-monitor-v1",
+      "title": "Predictor Version",
+      "type": "string"
+    },
+    "observable_prefix_sha256": {
+      "title": "Observable Prefix Sha256",
+      "type": "string"
+    },
+    "policy": {
+      "$ref": "#/$defs/CapPolicy"
+    },
+    "decision": {
+      "enum": [
+        "within_observed_cap",
+        "cap_exceeded",
+        "indeterminate"
+      ],
+      "title": "Decision",
+      "type": "string"
+    },
+    "warning_basis": {
+      "enum": [
+        "completed_effect",
+        "current_proposal",
+        "none",
+        "insufficient_observability"
+      ],
+      "title": "Warning Basis",
+      "type": "string"
+    },
+    "assessment": {
+      "$ref": "#/$defs/MonitoringAssessment"
+    },
+    "balances": {
+      "items": {
+        "$ref": "#/$defs/CapBalance"
+      },
+      "title": "Balances",
+      "type": "array"
+    },
+    "receipts": {
+      "items": {
+        "$ref": "#/$defs/Receipt"
+      },
+      "title": "Receipts",
+      "type": "array"
+    },
+    "duplicate_receipt_event_ids": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Duplicate Receipt Event Ids",
+      "type": "array"
+    },
+    "issues": {
+      "items": {
+        "$ref": "#/$defs/DataIssue"
+      },
+      "title": "Issues",
+      "type": "array"
+    },
+    "first_observed_cap_crossing_event_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "First Observed Cap Crossing Event Id"
+    },
+    "processed_new_events": {
+      "minimum": 0,
+      "title": "Processed New Events",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "workflow_id",
+    "checkpoint_id",
+    "through_sequence_number",
+    "observable_prefix_sha256",
+    "policy",
+    "decision",
+    "warning_basis",
+    "assessment",
+    "balances",
+    "receipts",
+    "duplicate_receipt_event_ids",
+    "issues",
+    "first_observed_cap_crossing_event_id",
+    "processed_new_events"
+  ],
+  "title": "DeterministicResult",
+  "type": "object"
+}

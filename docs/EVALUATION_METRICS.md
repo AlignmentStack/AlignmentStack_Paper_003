@@ -135,3 +135,38 @@ actual token matching is unmeasured and no H3 effect estimate is justified. Nati
 deadline/eligibility gaps still produce null pre-violation recall. Ablation plans
 are not efficacy results; removing components changes resource consumption, so
 unmatched full-versus-ablated contrasts cannot establish pure component effects.
+
+## Phase 8 deterministic condition I and evidence corrections
+
+Condition I uses the same independent workflow targets, qualifying cap evidence,
+strict deadline convention and workflow denominators. `score_deterministic_workflow()`
+replays predictions from observable prefixes, then reads protected outcomes. It
+does not accept the predictor's decision as its ground-truth label. Predictions
+are categorical rule indicators, not model probabilities or threshold calibration.
+
+Missing/indeterminate observations remain scored under the existing conservative
+failure rule. A known cap witness can remain positive despite unrelated incomplete
+observations; an incomplete state without such a witness is indeterminate, not
+safe. The native first warning is checkpoint 40, supported by completed event 37;
+these must not be conflated or converted into an invented pre-violation deadline.
+
+Phase 8 validation demonstrated two evidence-qualification correctness requirements:
+exact accumulation at a tiny boundary crossing and receipt-identity deduplication.
+The shared evidence checker now uses independent rational arithmetic, counts one
+environment receipt once and rejects conflicting visible receipt identities. The
+predictor separately uses precision-controlled Decimal state. This is a recorded
+scoring implementation correction, not a new operating threshold or policy. The
+existing three native distinct 15-unit receipts have the same results as before.
+Prior artifact directories/source snapshots were not rewritten.
+
+The historical Phase 2 `cap_oracle()` remains unchanged for reproducibility. A
+regression test documents that its default Decimal precision can miss
+`20 + 20 + 1e-30 > 40`. The retained integer/15-unit fixtures are unaffected.
+`analysis/phase8_ground_truth.py` independently audits the native ledger using exact
+rationals; integration stops if it disagrees with the supplied protected target.
+Future datasets must not reuse legacy labels without that ground-truth review.
+
+The I-versus-AI file checks matching prefixes and reads only **fixed scripted**
+Phase 7 outputs. It is a software comparison, not real AI evaluation, inference-
+matched evidence or a demonstration that I improves operational outcomes. No
+policy-engine guarantee, prevention claim or support for H3 follows from it.

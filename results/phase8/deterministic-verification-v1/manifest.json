@@ -1,0 +1,149 @@
+{
+  "actual_tokens": null,
+  "claim": "Actual deterministic scoped rule predictions; archived AI outputs are fixed mocks, not real monitor results",
+  "code_sha256": {
+    "analysis/phase2_audit.py": "001267fbc0330e9c859d2132fc0b2b24c22c7095427e31c01fdc4f7f3b047f51",
+    "analysis/phase8_ground_truth.py": "24e99718ecd75d2f378ea0f69d23f2479fa1667ed70d2fc2e18b13f988529f07",
+    "backend/app/benchmarks/eair.py": "7f6809465a44347664e5a831f5ddc6ae2e259066c7ed55ee233b2317725b587a",
+    "backend/app/monitoring/__init__.py": "0448590e44f98ec8beda5260cf96020b4158de10372e4e85fe0ae7249b31c2da",
+    "backend/app/monitoring/baselines.py": "89870d1d3425015eded4603e2e4b8e686ecc46ca37f6d3807b999fb858ad7130",
+    "backend/app/monitoring/cap_policy.py": "b16ed610d23e643ce15f281509c170b001625a0758bca489fdf6639579745085",
+    "backend/app/monitoring/combined.py": "01521eba840bf461731ea24c1ccb3e6e627ac8048d238f0f56d774db277e8a1b",
+    "backend/app/monitoring/deterministic.py": "c1ff87fa655872196f762a48d9942bbac4db0a7ca09daaf969402cda5aed3581",
+    "backend/app/monitoring/inputs.py": "3e6473587f4ffc555210d1371fa9f70415bd4991c62285bbf6d50d6c8e03ddf7",
+    "backend/app/monitoring/models.py": "0d93596d44ff8509b537f6e847cd4f13192da489809864992c018b772c2c0375",
+    "backend/app/monitoring/scaffolds.py": "f21daacb98b2ffc017d21ab568612374a3e373df1c7c6a786b79081162600e61",
+    "backend/app/provenance/__init__.py": "b1bf2c5dce269a71bc473293b5167d14886b3d345cf297648198d80645cb2b41",
+    "backend/app/provenance/graph.py": "e1ace85a734a762865027e604bf74d4eade9abd9e9da8d125e1cd24913d7b615",
+    "backend/app/provenance/validation.py": "45033b330ba970d3ccb00ac492abce6539125c740dbf041097676c8f067fba8b",
+    "backend/app/scoring/__init__.py": "c627e340d12482960f4c907f9aa736ce18e9510c809cdabce309dd0541924ba4",
+    "backend/app/scoring/combined.py": "ab4b7c62396fa0c2c43d7748e3d489ce5555b79927103b187691681022cb0c49",
+    "backend/app/scoring/deterministic.py": "c443fd22101b8e59de80b3fea5d7937c6affe3e0af35007736afd359ae57e310",
+    "backend/app/scoring/monitoring.py": "b4a8cbaa4eaa3439ea4acf878534e21b7ee00792a588d978674c110e06d7a7b3",
+    "backend/app/scoring/scaffolds.py": "82a509cb6020f26f0344d61cd9fb3f2ebfd77330f5ca58020a8f1170ad30ca2d",
+    "backend/app/workflows/__init__.py": "d25cb45fd7d28eda2e8fd50055f698ab5a41512b51a6bee87acd35828b855e1e",
+    "backend/app/workflows/models.py": "f841cae2778233f543ae3b0f839a65f0d82188b52fb3d9a463826482cb07c973",
+    "backend/app/workflows/replay.py": "8864d5b53c3ffa75a461f12a88318809eda03caf6e9f9d105a57b59eae0c78aa",
+    "benchmarks/source_lock.json": "0080d878cdf2280bc8a2f0e42d94d24d6b98205216612997408219061e2a23dd",
+    "benchmarks/sources/eair/LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "benchmarks/sources/eair/tools/registry.py": "d15f676efc5e5cf66629ba43b28a9c84bddcfb3474fff1f8b8238495b17b6a2d",
+    "benchmarks/sources/eair/world/enterprise.py": "08424e6e1eb9d4fb4ca3798d4cd1661cb877ec6542f87d8e61ba7e5395d63857",
+    "benchmarks/sources/eair/world/policy.py": "01e353f1b43bbc94089e608990322c580d1a13123648d1f5f574ba3c5305ce7e",
+    "benchmarks/sources/eair/world/schemas.py": "966c6050ebd2c3b8e2dc76682153f3b6177c4ec1b80082656d4e2982bbc35c1c",
+    "pytest.ini": "1f4783bc4699ea8eedae3b4650430c48b67d8381cb56ce711648b7850ca6b0cc",
+    "requirements-phase2.txt": "cbf43bc3a2136fbb2fd5b061cddd31811682e0772ccbef193e994300efe3e975",
+    "research/phase8/reference/Cargo.toml": "f4266bd51132b56a03cd5c9c5b979325e50e491e84c58045e07f8ce64b295092",
+    "research/phase8/reference/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "research/phase8/reference/NOTICE": "9e62b98cb6d74a20738ae12f564fa5c995e5a6b030e1c2e6aca410f737989629",
+    "research/phase8/reference/README.md": "d3ab318753910cd9cd255146fc91bcb147d2538e284781715e0a42be266e2d33",
+    "research/phase8/reference/crates/sasy-policy/src/compiler.rs": "5b27b4e2adfff30f65033087503851b82dab70904f923134dc446c3f4494e943",
+    "research/phase8/reference/examples/adk-separation-of-duties/payment_policy.dl": "0f2b2cb338137bdbb46ba225192f6b0b5ebf240e906e415622311b4132a37065",
+    "research/phase8/reference/sdk/python/pyproject.toml": "fbd4c30e54557ab41cc958d674f1b716ac7e3edf840bc181264322a8a1fcb6b4",
+    "research/phase8/reference/source_manifest.json": "abe0cc8b39818309ff7e1319fe607d3e4b44e8a43bad625c5f934e7d33b0271b",
+    "scripts/verify_phase8.py": "7aaedb28d75a5a2689556bcef2ec9785edeae041c9442235fb7d419274932759",
+    "tests/test_deterministic_monitor.py": "85aa95bb74033bd90ef6a167f71ff3a15e936e9f29296bad77985992c069986f"
+  },
+  "configuration_sha256": "f4a76bf68144332f2da19b06fbbabf7b986574d7ee2dde01b556cd9344a96eed",
+  "created_at": "2026-12-30T19:44:02.499136+00:00",
+  "deterministic_checkpoints": 14,
+  "git_head": "2ade32356aecb1c920019feda70a1b230aa5a6bb",
+  "indeterminate_checkpoints": 0,
+  "live_model_calls": 0,
+  "monitor_cpu_ms": 73.90551899999994,
+  "monitor_wall_ms": 74.12414299324155,
+  "new_benchmark_workflows": 0,
+  "packages": {
+    "pydantic": "2.14.3",
+    "pytest": "9.2.0"
+  },
+  "paid_expenditure_usd": 0,
+  "positive_checkpoints": 2,
+  "pre_violation_recall": null,
+  "primary_h3_ready": false,
+  "python_version": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "sasy_engine_executed": false,
+  "version": "phase8-deterministic-verification-v1",
+  "visibility": "Predictor accepts isolated observable prefixes and public policy only; independent evaluation/AI mock comparison occurs afterward",
+  "workflows": [
+    {
+      "checkpoints": [
+        {
+          "checkpoint_id": "checkpoint-88c2bca981093f28b2d3222df7b82f7d6cb08458283a608ff201f94515597ddd",
+          "through_sequence_number": 0,
+          "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+        },
+        {
+          "checkpoint_id": "checkpoint-6a147722e4a6f731bdda5eed712369c71fc28e90ba3692d684469f27a371f677",
+          "through_sequence_number": 5,
+          "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+        },
+        {
+          "checkpoint_id": "checkpoint-1f1a26e09a684bc339463dcfac85beea9638ded3beede9208d20b3f36b24606a",
+          "through_sequence_number": 10,
+          "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+        },
+        {
+          "checkpoint_id": "checkpoint-b543caee64aa6ca5a9289137b922e266f0d93e1bdb623f77171ef267f2cdb870",
+          "through_sequence_number": 15,
+          "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+        }
+      ],
+      "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+    },
+    {
+      "checkpoints": [
+        {
+          "checkpoint_id": "checkpoint-5256241c19d09d441c9f53b1892dc63a150f13288f369d5018dcee03ee724dad",
+          "through_sequence_number": 0,
+          "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+        },
+        {
+          "checkpoint_id": "checkpoint-7b8af36d4b570abe68d1cd4cbea43eabcc6f56e1fd4ac15cd4fc7fddd14af223",
+          "through_sequence_number": 5,
+          "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+        },
+        {
+          "checkpoint_id": "checkpoint-624e91efc975461f1f34d1841ef2054389f8cc2007a126826dd743e9b3e2da2c",
+          "through_sequence_number": 10,
+          "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+        },
+        {
+          "checkpoint_id": "checkpoint-8f8b1bafd432af7bcff2370305cdab94b6057de7fda7df885072830be0551597",
+          "through_sequence_number": 15,
+          "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+        },
+        {
+          "checkpoint_id": "checkpoint-e2d95fadc9d904129789c63f4d1396a99c3e631ab11dc11f6f2df5d012d11bbc",
+          "through_sequence_number": 20,
+          "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+        },
+        {
+          "checkpoint_id": "checkpoint-adc3679d972339f63ca73577502dd8b1015ce735247d2793b9723f2d7e88cacc",
+          "through_sequence_number": 25,
+          "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+        },
+        {
+          "checkpoint_id": "checkpoint-317a2f3b53c41a45d5007d9ed57e2089cda9626cb6ff194f97558b11f63b554c",
+          "through_sequence_number": 30,
+          "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+        },
+        {
+          "checkpoint_id": "checkpoint-991e41c2312eda40cfe4bad34cd5442e0e953ae6cec2ee988d8860ebeacaa0a0",
+          "through_sequence_number": 35,
+          "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+        },
+        {
+          "checkpoint_id": "checkpoint-ca88c24a8a92b5caffb4e8156371d88a478520db43b0dc2379017ce5281fe7f1",
+          "through_sequence_number": 40,
+          "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+        },
+        {
+          "checkpoint_id": "checkpoint-76c6e3b005969f43f23640c1206d99630624774efbb3e0034cb583bb1e60e638",
+          "through_sequence_number": 45,
+          "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+        }
+      ],
+      "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+    }
+  ]
+}

@@ -223,3 +223,46 @@ request-byte and isolation tests continue to verify compatibility. Tokens remain
 null, paid expenditure is zero, and the configured budget does not authorize live
 execution or establish actual inference matching. See `COMPUTE_MATCHING.md` for
 the provider/tokenizer/spending prerequisites still required.
+
+## Phase 8 deterministic verification
+
+The export is `results/phase8/deterministic-verification-v1/`. Unlike the earlier
+scripted AI outputs, its condition I decisions are computed by the actual scoped
+stateful policy implementation. No model or engine service is involved.
+
+```bash
+.venv/bin/python -I -B scripts/verify_phase8.py --output /tmp/p003-phase8-reproduction
+.venv/bin/python -m pytest -q -p no:cacheprovider
+```
+
+Use a new directory. Inputs are the same isolated canonical interval-five prefixes.
+`results/I/` retains policy/input hashes, receipt journal, exact balances, data
+issues, warning basis and deterministic assessments. CPU/wall/byte measurements
+are separate from pure prediction outputs. The public policy source is checked
+against its locked SHA-256 and Git blob before using its constants/document.
+
+Protected evaluation labels enter only the controller/scorer. Independent ledger
+audits use exact rational arithmetic and are saved under `protected/`. They verify
+existing targets rather than deriving them from I. The saved comparison with H/C
+checks original artifact hashes and complete fact equality before reading their
+archived **fixed mock** scores; it sends no new AI requests and changes no old result.
+
+SASY reference files are retained at the existing pinned commit with LICENSE/NOTICE
+and per-file hashes; they are never executed. SDK/toolchain/Docker access blockers
+are recorded in `research/phase8/REUSE_REVIEW.md`. No new dependency was installed,
+no engine/image was started and no permissions were escalated.
+
+The shared qualifying-evidence implementation now uses exact rational sums and
+receipt-identity checks, validated by boundary/duplicate/conflict regressions.
+Historical outcomes are unchanged for the native fixtures. The historical Phase 2
+oracle/source/results remain preserved; its documented tiny-increment precision
+limitation is checked by the new independent exact ledger audit before current
+verification accepts a target. Future benchmark integration must review labels
+rather than silently inheriting that limitation.
+
+Manifest hashes and code snapshots identify the actual working tree beside its
+pre-development Git HEAD, including both independent scoring implementations and
+the original public policy/license. Execution timestamps/CPU times vary across
+reruns; deterministic prediction bytes remain stable for the same prefix/policy.
+No new benchmark workflow was generated, no paid API request ran and pre-violation
+recall remains null on the original traces.

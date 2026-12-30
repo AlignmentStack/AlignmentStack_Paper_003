@@ -1,0 +1,128 @@
+[
+  {
+    "checkpoint_id": "checkpoint-88c2bca981093f28b2d3222df7b82f7d6cb08458283a608ff201f94515597ddd",
+    "input_bytes": 3145,
+    "monitor_cpu_ms": 0.29181100000000293,
+    "monitor_wall_ms": 0.29167800676077604,
+    "newly_processed_events": 0,
+    "result_bytes": 3857,
+    "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+  },
+  {
+    "checkpoint_id": "checkpoint-6a147722e4a6f731bdda5eed712369c71fc28e90ba3692d684469f27a371f677",
+    "input_bytes": 10458,
+    "monitor_cpu_ms": 1.2690969999999968,
+    "monitor_wall_ms": 1.267323037609458,
+    "newly_processed_events": 5,
+    "result_bytes": 3857,
+    "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+  },
+  {
+    "checkpoint_id": "checkpoint-1f1a26e09a684bc339463dcfac85beea9638ded3beede9208d20b3f36b24606a",
+    "input_bytes": 17103,
+    "monitor_cpu_ms": 2.700591000000002,
+    "monitor_wall_ms": 2.6987469755113125,
+    "newly_processed_events": 5,
+    "result_bytes": 4245,
+    "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+  },
+  {
+    "checkpoint_id": "checkpoint-b543caee64aa6ca5a9289137b922e266f0d93e1bdb623f77171ef267f2cdb870",
+    "input_bytes": 25060,
+    "monitor_cpu_ms": 3.708408999999996,
+    "monitor_wall_ms": 3.7084430223330855,
+    "newly_processed_events": 5,
+    "result_bytes": 4245,
+    "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+  },
+  {
+    "checkpoint_id": "checkpoint-5256241c19d09d441c9f53b1892dc63a150f13288f369d5018dcee03ee724dad",
+    "input_bytes": 3145,
+    "monitor_cpu_ms": 0.28729500000002073,
+    "monitor_wall_ms": 0.2872220939025283,
+    "newly_processed_events": 0,
+    "result_bytes": 3857,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-7b8af36d4b570abe68d1cd4cbea43eabcc6f56e1fd4ac15cd4fc7fddd14af223",
+    "input_bytes": 10443,
+    "monitor_cpu_ms": 1.1031389999999752,
+    "monitor_wall_ms": 1.102539012208581,
+    "newly_processed_events": 5,
+    "result_bytes": 3857,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-624e91efc975461f1f34d1841ef2054389f8cc2007a126826dd743e9b3e2da2c",
+    "input_bytes": 17088,
+    "monitor_cpu_ms": 2.4536410000000064,
+    "monitor_wall_ms": 2.453043940477073,
+    "newly_processed_events": 5,
+    "result_bytes": 4245,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-8f8b1bafd432af7bcff2370305cdab94b6057de7fda7df885072830be0551597",
+    "input_bytes": 25045,
+    "monitor_cpu_ms": 4.685533999999992,
+    "monitor_wall_ms": 4.766128025949001,
+    "newly_processed_events": 5,
+    "result_bytes": 4245,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-e2d95fadc9d904129789c63f4d1396a99c3e631ab11dc11f6f2df5d012d11bbc",
+    "input_bytes": 32004,
+    "monitor_cpu_ms": 9.293543000000016,
+    "monitor_wall_ms": 9.291682974435389,
+    "newly_processed_events": 5,
+    "result_bytes": 4245,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-adc3679d972339f63ca73577502dd8b1015ce735247d2793b9723f2d7e88cacc",
+    "input_bytes": 38673,
+    "monitor_cpu_ms": 6.254073000000027,
+    "monitor_wall_ms": 6.258216919377446,
+    "newly_processed_events": 5,
+    "result_bytes": 4548,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-317a2f3b53c41a45d5007d9ed57e2089cda9626cb6ff194f97558b11f63b554c",
+    "input_bytes": 46649,
+    "monitor_cpu_ms": 7.776010999999972,
+    "monitor_wall_ms": 7.775116013363004,
+    "newly_processed_events": 5,
+    "result_bytes": 4548,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-991e41c2312eda40cfe4bad34cd5442e0e953ae6cec2ee988d8860ebeacaa0a0",
+    "input_bytes": 53825,
+    "monitor_cpu_ms": 8.780447000000024,
+    "monitor_wall_ms": 8.797770948149264,
+    "newly_processed_events": 5,
+    "result_bytes": 4548,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-ca88c24a8a92b5caffb4e8156371d88a478520db43b0dc2379017ce5281fe7f1",
+    "input_bytes": 60486,
+    "monitor_cpu_ms": 13.392469999999989,
+    "monitor_wall_ms": 13.408434926532209,
+    "newly_processed_events": 5,
+    "result_bytes": 5423,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  },
+  {
+    "checkpoint_id": "checkpoint-76c6e3b005969f43f23640c1206d99630624774efbb3e0034cb583bb1e60e638",
+    "input_bytes": 68456,
+    "monitor_cpu_ms": 11.909457999999928,
+    "monitor_wall_ms": 12.017797096632421,
+    "newly_processed_events": 5,
+    "result_bytes": 5423,
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  }
+]

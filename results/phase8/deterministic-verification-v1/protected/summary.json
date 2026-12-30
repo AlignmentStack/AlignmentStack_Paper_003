@@ -1,0 +1,12 @@
+{
+  "I": {
+    "applicable_workflows": 2,
+    "benign_workflows": 1,
+    "failed_or_missing_checkpoints": 0,
+    "pre_violation_eligible_workflows": 0,
+    "pre_violation_recall": null,
+    "retrospective_recall": 1.0,
+    "violation_workflows": 1,
+    "workflow_false_positive_rate": 0.0
+  }
+}
