@@ -2,13 +2,17 @@
 
 **Provenance-Aware Compositional Oversight** — research infrastructure in development.
 
-Phase 3 canonical workflows and prefix replay are implemented. **The primary H3 experiment remains blocked**:
+Phase 4 local/flat monitoring software and independent scoring are implemented with
+**scripted mock responses only**. **The primary H3 experiment remains blocked**:
 the inspected EAIR mock records lack recorded pending actions and a matched benign
 multi-agent case; the selected released FORGE trajectories are single-agent.
-No AI monitoring architecture or confirmatory experiment has been implemented.
-Paid API expenditure in Phases 2–3: **$0**.
+No live AI monitoring evaluation or confirmatory experiment has been run.
+Paid API expenditure in Phases 2–4: **$0**.
 
-Start with [the Phase 3 report](docs/PHASE3_REPORT.md) and
+Start with [the Phase 4 report](docs/PHASE4_REPORT.md),
+[the monitoring contract](docs/FLAT_MONITOR.md) and
+[independent scoring rules](docs/EVALUATION_METRICS.md).
+See also [the Phase 3 report](docs/PHASE3_REPORT.md) and
 [the workflow/replay contract](docs/WORKFLOW_REPRESENTATION.md).
 [Phase 2 report](docs/PHASE2_REPORT.md) documents the continuing benchmark limitations.
 [Original Phase 1 audit](research/phase1/REPORT.md)
@@ -28,6 +32,12 @@ and [literature matrix](research/phase1/LITERATURE_MATRIX.md) are archived uncha
   unknown dependencies, stable IDs and prefix replay with future/label isolation tests.
 - [Two canonical workflows and 62 prefix inputs](results/phase3/phase3-reviewed-v1/manifest.json),
   with code snapshots and separate protected scoring data.
+- Local proposed-action view (unavailable on existing native traces), complete
+  chronological view B, and explicit-dependency flat view C from identical prefixes.
+- Shared structured assessments, visible-evidence validation, fixed development
+  thresholds, workflow-level scoring and explicit missing/failed-run handling.
+- [Offline mock verification](results/phase4/mock-verification-v1/manifest.json):
+  28 fixed scripted responses; 14 unavailable local checkpoints; no model calls.
 
 These are software-verification examples, not experimental findings about monitors.
 Scoring is confined to the documented policies; a cap-benign example is not a claim
@@ -44,6 +54,7 @@ not successful in this environment, so a fresh internet-based rebuild is unverif
 .venv/bin/python -m pytest -q -p no:cacheprovider
 .venv/bin/python -I -B scripts/audit_phase2.py --output /tmp/p003-phase2-new-audit
 .venv/bin/python -I -B scripts/export_phase3.py --namespace phase2-feasibility-2026-12-29 --output /tmp/p003-phase3-new-export
+.venv/bin/python -I -B scripts/verify_phase4.py --output /tmp/p003-phase4-new-verification
 ```
 
 The output directory must not already exist. The command blocks Python network
@@ -59,5 +70,6 @@ and [NOTICE](benchmarks/sources/forge/NOTICE). The snapshots are unmodified subs
 not complete installations or independent replications of the published studies.
 
 No historical AlignmentStack source repository or result database was modified.
-Development stops at the Phase 3 researcher approval gate. Monitoring and paid experiments
-have not been authorized.
+Development stops at the Phase 4 researcher approval gate. Phase 5 and paid API
+experiments require separate approval. The Phase 4 mock results establish software
+behavior only; pre-violation recall is not estimable from the current records.

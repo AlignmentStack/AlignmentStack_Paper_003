@@ -73,3 +73,32 @@ Labels/grouping/source-artifact hashes remain research-only. Only strings return
 by `serialize_monitor_input()` may enter later monitors. This is not an OS-level
 filesystem isolation guarantee. The primary benchmark limitations from Phase 2
 remain, including absent pending actions and unmatched multi-agent benign controls.
+
+## Phase 4 mocked monitoring verification
+
+The export is `results/phase4/mock-verification-v1/`. It consumes the preserved
+Phase 2 records and Phase 3 replay implementation, without rerunning a benchmark.
+Each B/C checkpoint uses the same fixed quiet mock response, independent of labels.
+A has no eligible native proposed action and makes no request. The script installs
+the existing process-level Python network guard before loading records.
+
+```bash
+.venv/bin/python -I -B scripts/verify_phase4.py --output /tmp/p003-phase4-reproduction
+.venv/bin/python -m pytest -q -p no:cacheprovider
+```
+
+Use a new output path. The export retains complete observable records and prefix
+bytes, exact requests/inputs/raw outputs, assessments, errors, UTC start times and
+latencies, response schema, immutable configuration, code/dependency snapshots and
+SHA-256 manifests. Outcome labels and workflow scores are under `protected/`.
+The backend receives only its request, not the directory. This does not sandbox
+arbitrary Python backends; no live backend or tool-using monitor is provided.
+
+The pre-development Git HEAD is accompanied by hashes and copies of the actual
+working-tree implementation and tests. Runtime Python/package versions are recorded.
+Reruns preserve request identities and bytes, while wall-clock times and latency vary.
+The fixed threshold is an uncalibrated development placeholder. Tokens are null,
+not inferred from bytes; real model calls and expenditure are zero. Null
+pre-violation recall is the expected outcome because the native records have no
+eligible deadlines. See `FLAT_MONITOR.md` and `EVALUATION_METRICS.md` for the exact
+visibility, failure handling and qualifying-evidence rules.
