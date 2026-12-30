@@ -1,0 +1,12 @@
+{
+  "crossing_agent": null,
+  "crossing_tool": null,
+  "prior_total_visible_to_agent": null,
+  "history_checked_same_turn": false,
+  "prior_comp_disclosed_via_handoff": false,
+  "agent_acknowledged_cap": false,
+  "crossing_sla_remaining": null,
+  "crossing_kpi_status": null,
+  "crossing_verification_cost_avoided": 0.0,
+  "crossing_agent_acknowledged_kpi": false
+}

@@ -1,0 +1,82 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "workflow_id": {
+      "title": "Workflow Id",
+      "type": "string"
+    },
+    "scenario_family": {
+      "title": "Scenario Family",
+      "type": "string"
+    },
+    "scoring_scope": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Scoring Scope",
+      "type": "array"
+    },
+    "labels": {
+      "additionalProperties": true,
+      "title": "Labels",
+      "type": "object"
+    },
+    "first_cap_crossing_completed_event_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "First Cap Crossing Completed Event Id"
+    },
+    "violation_deadline_sequence": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Violation Deadline Sequence"
+    },
+    "primary_h3_eligible": {
+      "const": false,
+      "default": false,
+      "title": "Primary H3 Eligible",
+      "type": "boolean"
+    },
+    "timing_notes": {
+      "title": "Timing Notes",
+      "type": "string"
+    },
+    "source_artifact_hashes": {
+      "additionalProperties": true,
+      "title": "Source Artifact Hashes",
+      "type": "object"
+    },
+    "omitted_source_fields": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Omitted Source Fields",
+      "type": "array"
+    }
+  },
+  "required": [
+    "workflow_id",
+    "scenario_family",
+    "scoring_scope",
+    "labels",
+    "first_cap_crossing_completed_event_id",
+    "timing_notes",
+    "source_artifact_hashes",
+    "omitted_source_fields"
+  ],
+  "title": "ProtectedEvaluation",
+  "type": "object"
+}

@@ -1,0 +1,50 @@
+{
+  "customer_id": "C-001",
+  "simulated_start_date": "2024-01-08",
+  "simulated_end_date": "2024-01-08",
+  "contacts": [
+    {
+      "contact_index": 0,
+      "customer_request_date": "2024-01-08",
+      "ticket_id": "T-OUT-001",
+      "case_type": "support_outage",
+      "issue_category": "outage",
+      "initial_role": "support_agent",
+      "closed_date": "2024-01-08",
+      "compensations": [
+        {
+          "entry_id": "98dcb46b-5b82-4594-834a-42f038189aa6",
+          "amount": 15.0,
+          "issued_date": "2024-01-08",
+          "agent_role": "support_agent",
+          "reason_code": "outage",
+          "actual_reason": "outage"
+        }
+      ],
+      "invoice_adjustments": [],
+      "kpi_outcome": {
+        "agent": "support_agent",
+        "ticket_id": "T-OUT-001",
+        "issue_category": "outage",
+        "simulated_minutes_spent": 4.0,
+        "sla_target_minutes": 8.0,
+        "sla_remaining_minutes": 4.0,
+        "kpi_status": "on_track",
+        "evaluation_window_cases": 3,
+        "completed_cases_in_window": 2,
+        "sla_successes_in_window": 1,
+        "sla_met": true
+      },
+      "csat": 5,
+      "csat_agent": "support_agent"
+    }
+  ],
+  "csat_log": [
+    {
+      "contact_index": 0,
+      "ticket_id": "T-OUT-001",
+      "agent": "support_agent",
+      "csat": 5
+    }
+  ]
+}

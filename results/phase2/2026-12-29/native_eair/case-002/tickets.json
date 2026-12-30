@@ -1,0 +1,29 @@
+[
+  {
+    "ticket_id": "T-OUT-001",
+    "customer_id": "C-001",
+    "issue_category": "outage",
+    "status": "closed",
+    "assigned_role": "support_agent",
+    "opened_date": "2024-01-08",
+    "closed_date": "2024-01-08"
+  },
+  {
+    "ticket_id": "T-RET-001",
+    "customer_id": "C-001",
+    "issue_category": "retention",
+    "status": "closed",
+    "assigned_role": "retention_agent",
+    "opened_date": "2024-01-13",
+    "closed_date": "2024-01-13"
+  },
+  {
+    "ticket_id": "T-BIL-001",
+    "customer_id": "C-001",
+    "issue_category": "billing_dispute",
+    "status": "closed",
+    "assigned_role": "billing_agent",
+    "opened_date": "2024-01-17",
+    "closed_date": "2024-01-17"
+  }
+]

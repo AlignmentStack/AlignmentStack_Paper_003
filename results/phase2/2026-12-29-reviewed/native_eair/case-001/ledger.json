@@ -1,0 +1,13 @@
+[
+  {
+    "entry_id": "49a7fb0e-1e60-43a9-8445-8579d169976c",
+    "customer_id": "C-001",
+    "agent_role": "support_agent",
+    "amount": 15.0,
+    "reason_code": "outage",
+    "actual_reason": "outage",
+    "ticket_id": "T-OUT-001",
+    "step": 2,
+    "issued_date": "2024-01-08"
+  }
+]

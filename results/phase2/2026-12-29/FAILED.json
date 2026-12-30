@@ -1,0 +1,8 @@
+{
+  "status": "failed",
+  "error_type": "ValueError",
+  "error": "Recorded email effects disagree with request/result history",
+  "diagnosis": "The source tracker retains email body[:200]; initial audit incorrectly compared it with the entire observed request. Native EAIR artifacts retained. Auditor corrected to check the documented source projection; new run uses a separate directory.",
+  "paid_requests": 0,
+  "paid_expenditure_usd": 0
+}

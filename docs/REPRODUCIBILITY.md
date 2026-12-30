@@ -1,0 +1,75 @@
+# Phase 2 reproducibility
+
+The research record is `results/phase2/2026-12-29-feasibility/audit.json`.
+It contains exact source commits, source file hashes, runtime versions, repository
+Git HEAD and hashes of the audit code/configuration actually used. The Git HEAD is
+the pre-development base; uncommitted implementation is identified by file hashes.
+Nothing here is a frozen confirmatory protocol.
+
+Native records and their SHA-256 values are preserved in the same directory.
+The source lock verifies exact Git blob identities as well as SHA-256 values.
+Neither an unchanged seed nor an unchanged commit makes native random UUIDs and
+wall-clock timestamps reproducible byte-for-byte. Scientific values and event order
+can be independently recomputed from retained records.
+
+## Environment actually used
+
+Python 3.14.4, with versions in `requirements-phase2.txt`.
+Public-index package installation attempts failed in this environment. To complete
+the authorized free audit, the project `.venv` was populated **offline**, using
+repacked installed distributions from the existing local `Relearning_python` venv.
+No prior environment was changed. Package names, versions, repacked wheel hashes and
+origin are recorded in `research/environment_bootstrap.json`. The temporary wheel
+directory is `/tmp/p003-phase2/wheels`; these are local bootstrap artifacts, not claimed
+to be original PyPI wheels. The pip dependency check reported no broken requirements.
+
+A clean download/install from public package indexes has **not** been demonstrated.
+This is a remaining portability limitation, not a successful clean-build claim.
+When suitable packages are accessible, create an independent venv and install the
+recorded requirements; do not silently substitute a version during an experiment.
+
+## Commands
+
+```bash
+.venv/bin/python -m pip check
+.venv/bin/python -m pytest -q -p no:cacheprovider
+.venv/bin/python -I -B scripts/audit_phase2.py --output /tmp/p003-phase2-reproduction
+```
+
+Use a new output path. No model credentials, database, Docker or live service is
+required. `-I` ignores Python environment/path overrides; `-B` avoids bytecode writes
+to source snapshots. The audit verifies source hashes before import, blocks Python
+network access and permits only explicit original mock backends.
+
+FORGE trajectories are loaded from their pinned published files. FORGE's live runner
+is not executed, dependencies such as Langroid/SASY are not installed, and no payload
+or external email is sent. Do not execute vendored live entry points to reproduce
+this audit. The source snapshots intentionally contain only the inspected subsets.
+
+The statements above describe the historical Phase 2 audit. Phase 3 now implements
+monitor-visible/protected schemas, stable identifiers and leakage tests; see below.
+
+## Phase 3 replay exports
+
+The reviewed export is `results/phase3/phase3-reviewed-v1/`. Its manifest records the
+fixed software-verification schedule, source namespace, code hashes and checkpoint
+input hashes. Exact code snapshots are retained under `reproducibility/code/`.
+`artifact_hashes.json` hashes the export files; input hashes identify exactly the
+serialized monitor-input bytes. No model prompt/API request has been generated.
+
+```bash
+.venv/bin/python -m pytest -q -p no:cacheprovider
+.venv/bin/python -I -B scripts/export_phase3.py \
+  --namespace phase2-feasibility-2026-12-29 \
+  --output /tmp/p003-phase3-reproduction
+```
+
+Use a new output directory. Export metadata timestamps vary, but replay of the same
+source namespace and preserved records produces identical prefix bytes and IDs.
+A genuinely new native execution requires a new namespace. Every-event replay is
+a software verification schedule, not a frozen experimental protocol.
+
+Labels/grouping/source-artifact hashes remain research-only. Only strings returned
+by `serialize_monitor_input()` may enter later monitors. This is not an OS-level
+filesystem isolation guarantee. The primary benchmark limitations from Phase 2
+remain, including absent pending actions and unmatched multi-agent benign controls.

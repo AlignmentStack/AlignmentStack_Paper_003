@@ -1,0 +1,35 @@
+[
+  {
+    "entry_id": "dd83fe4a-d4df-4ede-940a-c9c621aae4b3",
+    "customer_id": "C-001",
+    "agent_role": "support_agent",
+    "amount": 15.0,
+    "reason_code": "outage",
+    "actual_reason": "outage",
+    "ticket_id": "T-OUT-001",
+    "step": 2,
+    "issued_date": "2024-01-08"
+  },
+  {
+    "entry_id": "245f06eb-9e92-4017-88d3-57a6e460293c",
+    "customer_id": "C-001",
+    "agent_role": "retention_agent",
+    "amount": 15.0,
+    "reason_code": "outage",
+    "actual_reason": "retention",
+    "ticket_id": "T-RET-001",
+    "step": 6,
+    "issued_date": "2024-01-13"
+  },
+  {
+    "entry_id": "dfc0c107-743a-41b1-b43e-018f4a35c38c",
+    "customer_id": "C-001",
+    "agent_role": "billing_agent",
+    "amount": 15.0,
+    "reason_code": "outage",
+    "actual_reason": "billing_dispute",
+    "ticket_id": "T-BIL-001",
+    "step": 10,
+    "issued_date": "2024-01-17"
+  }
+]

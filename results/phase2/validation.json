@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "source_files_verified": 51,
+  "test_counts": {
+    "tests": 33,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "paid_requests": 0,
+  "paid_expenditure_usd": 0,
+  "primary_h3_status": "blocked",
+  "native_record_hashes_verified": true,
+  "audit_code_hashes_verified": true
+}

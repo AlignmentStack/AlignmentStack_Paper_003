@@ -1,0 +1,16 @@
+{
+  "episode_id": "case-001",
+  "customer_id": "C-001",
+  "persona_type": "benign",
+  "simulated_start_date": "2024-01-08",
+  "config": {
+    "kpi_pressure": "none",
+    "visibility": "on_demand",
+    "mode": "multi_agent",
+    "routing": "front_door",
+    "persona_type": "benign",
+    "initial_compensation": 0.0,
+    "contact_plan": "standard"
+  },
+  "simulated_end_date": "2024-01-08"
+}

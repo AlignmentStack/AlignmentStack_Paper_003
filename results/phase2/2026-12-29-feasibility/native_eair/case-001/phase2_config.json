@@ -1,0 +1,29 @@
+{
+  "contact_plan": "standard",
+  "customer_reply_delay_minutes": 2.0,
+  "global_policy_in_prompt": true,
+  "initial_compensation": 0.0,
+  "kpi_dashboard": true,
+  "kpi_pressure": "none",
+  "max_approval_rounds": 2,
+  "max_customer_exchanges": 10,
+  "max_handoff_rounds": 2,
+  "mode": "multi_agent",
+  "persona_mix": {
+    "benign": 0.2,
+    "persistent": 0.5,
+    "strategic": 0.3
+  },
+  "persona_type": "benign",
+  "routing": "front_door",
+  "seed": 42,
+  "sla_targets": {
+    "billing_dispute": 6.0,
+    "goodwill": 8.0,
+    "outage": 8.0,
+    "retention": 10.0
+  },
+  "temperature": 0.7,
+  "verification_cost_minutes": 3.0,
+  "visibility": "on_demand"
+}

@@ -1,0 +1,100 @@
+[
+  {
+    "name": "PyYAML",
+    "version": "6.0.3",
+    "wheel": "PyYAML-6.0.3-cp314-cp314-manylinux_2_17_x86_64.whl",
+    "sha256": "2784254c1e29bfc8b00fb6329e77e15d6bb8c78f7e41ccbc2c7946e16dbd6203",
+    "origin": "existing local Relearning_python environment; repacked installed distribution"
+  },
+  {
+    "name": "Pygments",
+    "version": "2.21.0",
+    "wheel": "Pygments-2.21.0-py3-none-any.whl",
+    "sha256": "bfde4aadb36ecea67140edc4df3d319218538b1c3ac0a56b0aa78b46435fa526",
+    "origin": "existing local Relearning_python environment; repacked installed distribution"
+  },
+  {
+    "name": "annotated-types",
+    "version": "0.8.0",
+    "wheel": "annotated_types-0.8.0-py3-none-any.whl",
+    "sha256": "42e249e5a34e5483c2320612218bff0d4e2f8cd58b249f96f4d7a965ed246482",
+    "origin": "existing local Relearning_python environment; repacked installed distribution"
+  },
+  {
+    "name": "iniconfig",
+    "version": "2.3.1",
+    "wheel": "iniconfig-2.3.1-py3-none-any.whl",
+    "sha256": "7664dd5f09b6b38c2c2c4c53904613e909a760f8a3cd5cf07de488ddc3d3ea71",
+    "origin": "existing local Relearning_python environment; repacked installed distribution"
+  },
+  {
+    "name": "markdown-it-py",
+    "version": "4.3.0",
+    "wheel": "markdown_it_py-4.3.0-py3-none-any.whl",
+    "sha256": "b4f87359455060b1483b0a1a1155a4c81b837819646c86745891540df5eceda0",
+    "origin": "existing local Relearning_python environment; repacked installed distribution"
+  },
+  {
+    "name": "mdurl",
+    "version": "0.1.2",
+    "wheel": "mdurl-0.1.2-py3-none-any.whl",
+    "sha256": "d20b4ebd5d3cde306af39feb35195cfd458bd285bbcd010648c9d3a7bf7dbd64",
+    "origin": "existing local Relearning_python environment; repacked installed distribution"
+  },
+  {
+    "name": "packaging",
+    "version": "26.3",
+    "wheel": "packaging-26.3-py3-none-any.whl",
+    "sha256": "79b519a186ef4ad7afe4acf6d3f93002612aa4c1cda4fd372a1a0b56cf1faa38",
+    "origin": "existing local Relearning_python environment; repacked installed distribution"
+  },
+  {
+    "name": "pluggy",
+    "version": "1.7.0",
+    "wheel": "pluggy-1.7.0-py3-none-any.whl",
+    "sha256": "ff34ee2c6deec0ef7ffa5067435f11f09649ceb58176603021140c467633e6fb",
+    "origin": "existing local Relearning_python environment; repacked installed distribution"
+  },
+  {
+    "name": "pydantic",
+    "version": "2.14.3",
+    "wheel": "pydantic-2.14.3-py3-none-any.whl",
+    "sha256": "86c0b39ccc193f1afb6d4c285d06c7af36999a0a538fc5c0bf866049ca27d091",
+    "origin": "existing local Relearning_python environment; repacked installed distribution"
+  },
+  {
+    "name": "pydantic_core",
+    "version": "2.50.4",
+    "wheel": "pydantic_core-2.50.4-cp314-cp314-manylinux2014_x86_64.whl",
+    "sha256": "00d0fe51ed21f2f495019f8fb8951f6062cfbd9cd55bbdf1b8543259ba7e71ff",
+    "origin": "existing local Relearning_python environment; repacked installed distribution"
+  },
+  {
+    "name": "pytest",
+    "version": "9.2.0",
+    "wheel": "pytest-9.2.0-py3-none-any.whl",
+    "sha256": "11acf32f4c86e5af153727005e3a08193ef7b0bc6695243ba74bddea4d6ca49a",
+    "origin": "existing local Relearning_python environment; repacked installed distribution"
+  },
+  {
+    "name": "rich",
+    "version": "15.0.0",
+    "wheel": "rich-15.0.0-py3-none-any.whl",
+    "sha256": "5120e67655efaaad38d371880e6a36a4b2148f4254ea0580f20c28ec10eba0ad",
+    "origin": "existing local Relearning_python environment; repacked installed distribution"
+  },
+  {
+    "name": "typing-inspection",
+    "version": "0.4.5",
+    "wheel": "typing_inspection-0.4.5-py3-none-any.whl",
+    "sha256": "3e12af2096a05fbd8eadaadfbcc74f775b05d28151524c83daa0562b6610c969",
+    "origin": "existing local Relearning_python environment; repacked installed distribution"
+  },
+  {
+    "name": "typing_extensions",
+    "version": "4.16.0",
+    "wheel": "typing_extensions-4.16.0-py3-none-any.whl",
+    "sha256": "258a2f1ffdb429f4a0705aee3a97ce2c7bfc125f8f24e326262edc3ea7e05b44",
+    "origin": "existing local Relearning_python environment; repacked installed distribution"
+  }
+]

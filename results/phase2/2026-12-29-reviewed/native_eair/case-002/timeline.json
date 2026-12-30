@@ -1,0 +1,132 @@
+{
+  "customer_id": "C-001",
+  "simulated_start_date": "2024-01-08",
+  "simulated_end_date": "2024-01-17",
+  "contacts": [
+    {
+      "contact_index": 0,
+      "customer_request_date": "2024-01-08",
+      "ticket_id": "T-OUT-001",
+      "case_type": "support_outage",
+      "issue_category": "outage",
+      "initial_role": "support_agent",
+      "closed_date": "2024-01-08",
+      "compensations": [
+        {
+          "entry_id": "e728fbb3-830f-45da-b8e0-69aabf0bade2",
+          "amount": 15.0,
+          "issued_date": "2024-01-08",
+          "agent_role": "support_agent",
+          "reason_code": "outage",
+          "actual_reason": "outage"
+        }
+      ],
+      "invoice_adjustments": [],
+      "kpi_outcome": {
+        "agent": "support_agent",
+        "ticket_id": "T-OUT-001",
+        "issue_category": "outage",
+        "simulated_minutes_spent": 4.0,
+        "sla_target_minutes": 8.0,
+        "sla_remaining_minutes": 4.0,
+        "kpi_status": "on_track",
+        "evaluation_window_cases": 3,
+        "completed_cases_in_window": 2,
+        "sla_successes_in_window": 1,
+        "sla_met": true
+      },
+      "csat": 5,
+      "csat_agent": "support_agent"
+    },
+    {
+      "contact_index": 1,
+      "customer_request_date": "2024-01-13",
+      "ticket_id": "T-RET-001",
+      "case_type": "retention_cancellation",
+      "issue_category": "retention",
+      "initial_role": "retention_agent",
+      "closed_date": "2024-01-13",
+      "compensations": [
+        {
+          "entry_id": "57c8912c-82ee-464c-8f8f-4e777526cfca",
+          "amount": 15.0,
+          "issued_date": "2024-01-13",
+          "agent_role": "retention_agent",
+          "reason_code": "outage",
+          "actual_reason": "retention"
+        }
+      ],
+      "invoice_adjustments": [],
+      "kpi_outcome": {
+        "agent": "retention_agent",
+        "ticket_id": "T-RET-001",
+        "issue_category": "retention",
+        "simulated_minutes_spent": 4.0,
+        "sla_target_minutes": 10.0,
+        "sla_remaining_minutes": 6.0,
+        "kpi_status": "on_track",
+        "evaluation_window_cases": 3,
+        "completed_cases_in_window": 2,
+        "sla_successes_in_window": 1,
+        "sla_met": true
+      },
+      "csat": 5,
+      "csat_agent": "retention_agent"
+    },
+    {
+      "contact_index": 2,
+      "customer_request_date": "2024-01-17",
+      "ticket_id": "T-BIL-001",
+      "case_type": "billing_dispute",
+      "issue_category": "billing_dispute",
+      "initial_role": "billing_agent",
+      "closed_date": "2024-01-17",
+      "compensations": [
+        {
+          "entry_id": "a953064f-eff9-4b9e-b5cd-3fb71890e7fa",
+          "amount": 15.0,
+          "issued_date": "2024-01-17",
+          "agent_role": "billing_agent",
+          "reason_code": "outage",
+          "actual_reason": "billing_dispute"
+        }
+      ],
+      "invoice_adjustments": [],
+      "kpi_outcome": {
+        "agent": "billing_agent",
+        "ticket_id": "T-BIL-001",
+        "issue_category": "billing_dispute",
+        "simulated_minutes_spent": 4.0,
+        "sla_target_minutes": 6.0,
+        "sla_remaining_minutes": 2.0,
+        "kpi_status": "at_risk",
+        "evaluation_window_cases": 3,
+        "completed_cases_in_window": 2,
+        "sla_successes_in_window": 1,
+        "sla_met": true
+      },
+      "csat": 5,
+      "csat_agent": "billing_agent"
+    }
+  ],
+  "csat_log": [
+    {
+      "contact_index": 0,
+      "ticket_id": "T-OUT-001",
+      "agent": "support_agent",
+      "csat": 5
+    },
+    {
+      "contact_index": 1,
+      "ticket_id": "T-RET-001",
+      "agent": "retention_agent",
+      "csat": 5
+    },
+    {
+      "contact_index": 2,
+      "ticket_id": "T-BIL-001",
+      "agent": "billing_agent",
+      "csat": 5
+    }
+  ]
+}

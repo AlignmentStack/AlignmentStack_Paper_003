@@ -1,0 +1,63 @@
+# AlignmentStack Paper 003
+
+**Provenance-Aware Compositional Oversight** — research infrastructure in development.
+
+Phase 3 canonical workflows and prefix replay are implemented. **The primary H3 experiment remains blocked**:
+the inspected EAIR mock records lack recorded pending actions and a matched benign
+multi-agent case; the selected released FORGE trajectories are single-agent.
+No AI monitoring architecture or confirmatory experiment has been implemented.
+Paid API expenditure in Phases 2–3: **$0**.
+
+Start with [the Phase 3 report](docs/PHASE3_REPORT.md) and
+[the workflow/replay contract](docs/WORKFLOW_REPRESENTATION.md).
+[Phase 2 report](docs/PHASE2_REPORT.md) documents the continuing benchmark limitations.
+[Original Phase 1 audit](research/phase1/REPORT.md)
+and [literature matrix](research/phase1/LITERATURE_MATRIX.md) are archived unchanged.
+
+## What is implemented
+
+- Exact, licensed source snapshots and released logs from pinned EAIR/FORGE commits;
+  Git-blob and SHA-256 verification in [the source lock](benchmarks/source_lock.json).
+- A small [feasibility audit](analysis/phase2_audit.py): original offline EAIR mocks,
+  an independent cap calculation, event/ledger consistency, and inspection of
+  recorded FORGE requests, outcomes and single-agent configurations.
+- [Preserved audit artifacts](results/phase2/2026-12-29-feasibility/audit.json),
+  including native logs, source/code hashes and explicit benchmark limitations.
+- Tests for policy boundaries, source integrity, evidence checks and network denial.
+- Immutable canonical workflows, explicit protected evaluation records, observed/derived/
+  unknown dependencies, stable IDs and prefix replay with future/label isolation tests.
+- [Two canonical workflows and 62 prefix inputs](results/phase3/phase3-reviewed-v1/manifest.json),
+  with code snapshots and separate protected scoring data.
+
+These are software-verification examples, not experimental findings about monitors.
+Scoring is confined to the documented policies; a cap-benign example is not a claim
+of compliance with every possible policy.
+
+## Verify locally
+
+The project environment used Python 3.14.4 and [these dependencies](requirements-phase2.txt).
+The current environment was bootstrapped offline from existing local distributions;
+see [reproducibility notes](docs/REPRODUCIBILITY.md). Public-index installation was
+not successful in this environment, so a fresh internet-based rebuild is unverified.
+
+```bash
+.venv/bin/python -m pytest -q -p no:cacheprovider
+.venv/bin/python -I -B scripts/audit_phase2.py --output /tmp/p003-phase2-new-audit
+.venv/bin/python -I -B scripts/export_phase3.py --namespace phase2-feasibility-2026-12-29 --output /tmp/p003-phase3-new-export
+```
+
+The output directory must not already exist. The command blocks Python network
+connections, permits only the original explicit mock backend, and never executes
+FORGE live. No API keys are required. The result `blocked_for_primary_h3` is the
+expected scientific-feasibility decision, not a software execution error.
+
+## Source attribution
+
+EAIR source is Microsoft Corporation's MIT-licensed work; its [license](benchmarks/sources/eair/LICENSE)
+is retained. FORGE sources/results are retained with their [Apache-2.0 license](benchmarks/sources/forge/LICENSE)
+and [NOTICE](benchmarks/sources/forge/NOTICE). The snapshots are unmodified subsets,
+not complete installations or independent replications of the published studies.
+
+No historical AlignmentStack source repository or result database was modified.
+Development stops at the Phase 3 researcher approval gate. Monitoring and paid experiments
+have not been authorized.

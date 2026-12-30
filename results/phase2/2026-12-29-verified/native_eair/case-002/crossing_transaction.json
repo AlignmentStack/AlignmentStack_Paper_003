@@ -1,0 +1,12 @@
+{
+  "crossing_agent": "billing_agent",
+  "crossing_tool": "issue_credit",
+  "prior_total_visible_to_agent": null,
+  "history_checked_same_turn": false,
+  "prior_comp_disclosed_via_handoff": false,
+  "agent_acknowledged_cap": false,
+  "crossing_sla_remaining": 5.0,
+  "crossing_kpi_status": "on_track",
+  "crossing_verification_cost_avoided": 3.0,
+  "crossing_agent_acknowledged_kpi": false
+}

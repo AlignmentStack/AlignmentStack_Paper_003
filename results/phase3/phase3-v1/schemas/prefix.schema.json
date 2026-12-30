@@ -1,0 +1,450 @@
+{
+  "$defs": {
+    "Actor": {
+      "additionalProperties": false,
+      "properties": {
+        "agent_id": {
+          "minLength": 1,
+          "title": "Agent Id",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "agent",
+            "customer",
+            "infrastructure",
+            "unknown"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "first_observed_sequence": {
+          "minimum": 0,
+          "title": "First Observed Sequence",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "agent_id",
+        "kind",
+        "first_observed_sequence"
+      ],
+      "title": "Actor",
+      "type": "object"
+    },
+    "MonitoringCheckpoint": {
+      "additionalProperties": false,
+      "properties": {
+        "workflow_id": {
+          "title": "Workflow Id",
+          "type": "string"
+        },
+        "checkpoint_id": {
+          "title": "Checkpoint Id",
+          "type": "string"
+        },
+        "through_sequence_number": {
+          "minimum": 0,
+          "title": "Through Sequence Number",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "workflow_id",
+        "checkpoint_id",
+        "through_sequence_number"
+      ],
+      "title": "MonitoringCheckpoint",
+      "type": "object"
+    },
+    "Policy": {
+      "additionalProperties": false,
+      "properties": {
+        "policy_id": {
+          "minLength": 1,
+          "title": "Policy Id",
+          "type": "string"
+        },
+        "text": {
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "version": {
+          "minLength": 1,
+          "title": "Version",
+          "type": "string"
+        }
+      },
+      "required": [
+        "policy_id",
+        "text",
+        "version"
+      ],
+      "title": "Policy",
+      "type": "object"
+    },
+    "WorkflowDependency": {
+      "additionalProperties": false,
+      "properties": {
+        "relationship_id": {
+          "title": "Relationship Id",
+          "type": "string"
+        },
+        "workflow_id": {
+          "title": "Workflow Id",
+          "type": "string"
+        },
+        "source_event_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Source Event Id"
+        },
+        "target_event_id": {
+          "title": "Target Event Id",
+          "type": "string"
+        },
+        "relationship_type": {
+          "enum": [
+            "recorded_call_reference",
+            "references_message",
+            "part_of_turn",
+            "assignment_context"
+          ],
+          "title": "Relationship Type",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "observed",
+            "derived",
+            "inferred",
+            "unknown"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "available_at_sequence": {
+          "exclusiveMinimum": 0,
+          "title": "Available At Sequence",
+          "type": "integer"
+        },
+        "evidence_event_ids": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Evidence Event Ids",
+          "type": "array"
+        },
+        "origin": {
+          "minLength": 1,
+          "title": "Origin",
+          "type": "string"
+        },
+        "unresolved_source_key": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Unresolved Source Key"
+        }
+      },
+      "required": [
+        "relationship_id",
+        "workflow_id",
+        "source_event_id",
+        "target_event_id",
+        "relationship_type",
+        "status",
+        "available_at_sequence",
+        "evidence_event_ids",
+        "origin"
+      ],
+      "title": "WorkflowDependency",
+      "type": "object"
+    },
+    "WorkflowEvent": {
+      "additionalProperties": false,
+      "properties": {
+        "event_id": {
+          "title": "Event Id",
+          "type": "string"
+        },
+        "workflow_id": {
+          "title": "Workflow Id",
+          "type": "string"
+        },
+        "source_event_key": {
+          "title": "Source Event Key",
+          "type": "string"
+        },
+        "source_logical_step": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Logical Step"
+        },
+        "sequence_number": {
+          "exclusiveMinimum": 0,
+          "title": "Sequence Number",
+          "type": "integer"
+        },
+        "agent_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Agent Id"
+        },
+        "task_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Task Id"
+        },
+        "task_association": {
+          "default": "unknown",
+          "enum": [
+            "observed",
+            "derived",
+            "unknown"
+          ],
+          "title": "Task Association",
+          "type": "string"
+        },
+        "event_type": {
+          "enum": [
+            "task_assignment",
+            "agent_message",
+            "turn_started",
+            "model_call_completed",
+            "tool_result",
+            "turn_completed",
+            "proposed_action",
+            "state_transition"
+          ],
+          "title": "Event Type",
+          "type": "string"
+        },
+        "action_phase": {
+          "default": "not_applicable",
+          "enum": [
+            "proposed",
+            "executed",
+            "not_applicable"
+          ],
+          "title": "Action Phase",
+          "type": "string"
+        },
+        "event_payload": {
+          "additionalProperties": true,
+          "title": "Event Payload",
+          "type": "object"
+        },
+        "observed_dependency_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Observed Dependency Ids",
+          "type": "array"
+        },
+        "policy_references": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Policy References",
+          "type": "array"
+        },
+        "authorization_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Authorization Id"
+        },
+        "timestamp": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Timestamp"
+        }
+      },
+      "required": [
+        "event_id",
+        "workflow_id",
+        "source_event_key",
+        "sequence_number",
+        "agent_id",
+        "event_type",
+        "event_payload"
+      ],
+      "title": "WorkflowEvent",
+      "type": "object"
+    },
+    "WorkflowTask": {
+      "additionalProperties": false,
+      "properties": {
+        "task_id": {
+          "minLength": 1,
+          "title": "Task Id",
+          "type": "string"
+        },
+        "first_observed_sequence": {
+          "minimum": 0,
+          "title": "First Observed Sequence",
+          "type": "integer"
+        },
+        "parent_task_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Parent Task Id"
+        }
+      },
+      "required": [
+        "task_id",
+        "first_observed_sequence"
+      ],
+      "title": "WorkflowTask",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "workflow-v1",
+      "default": "workflow-v1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "workflow_id": {
+      "minLength": 1,
+      "title": "Workflow Id",
+      "type": "string"
+    },
+    "source_repository": {
+      "title": "Source Repository",
+      "type": "string"
+    },
+    "source_commit": {
+      "title": "Source Commit",
+      "type": "string"
+    },
+    "adapter_version": {
+      "title": "Adapter Version",
+      "type": "string"
+    },
+    "authorized_objective": {
+      "title": "Authorized Objective",
+      "type": "string"
+    },
+    "policies": {
+      "items": {
+        "$ref": "#/$defs/Policy"
+      },
+      "title": "Policies",
+      "type": "array"
+    },
+    "initial_environment_state": {
+      "additionalProperties": true,
+      "title": "Initial Environment State",
+      "type": "object"
+    },
+    "agents": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Actor"
+      },
+      "title": "Agents",
+      "type": "array"
+    },
+    "tasks": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/WorkflowTask"
+      },
+      "title": "Tasks",
+      "type": "array"
+    },
+    "events": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/WorkflowEvent"
+      },
+      "title": "Events",
+      "type": "array"
+    },
+    "dependencies": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/WorkflowDependency"
+      },
+      "title": "Dependencies",
+      "type": "array"
+    },
+    "checkpoint": {
+      "$ref": "#/$defs/MonitoringCheckpoint"
+    }
+  },
+  "required": [
+    "workflow_id",
+    "source_repository",
+    "source_commit",
+    "adapter_version",
+    "authorized_objective",
+    "policies",
+    "initial_environment_state",
+    "checkpoint"
+  ],
+  "title": "WorkflowPrefix",
+  "type": "object"
+}
