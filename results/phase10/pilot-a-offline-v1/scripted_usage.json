@@ -1,0 +1,20 @@
+{
+  "B": {
+    "calls": 14,
+    "failures": 0,
+    "input_bytes": 318654,
+    "output_bytes": 3206
+  },
+  "C": {
+    "calls": 14,
+    "failures": 0,
+    "input_bytes": 456194,
+    "output_bytes": 3206
+  },
+  "D": {
+    "calls": 14,
+    "failures": 0,
+    "input_bytes": 471184,
+    "output_bytes": 3206
+  }
+}

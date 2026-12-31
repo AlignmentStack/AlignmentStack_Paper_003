@@ -289,3 +289,33 @@ measurements, diagnostics, protected inventory, scores, bins and contrast
 blockers across runs. Timestamps, Git head and their dependent hashes may vary.
 The entire directory is research-only, including profiles computed without
 labels. Never expose full-record measurements or archive paths to monitors.
+
+## Phase 10 reduced Pilot A
+
+Run from the repository root with a fresh destination.
+
+```bash
+.venv/bin/python -I -B scripts/verify_phase10.py --output /tmp/p003-phase10-review
+```
+
+The runner requires the pinned Phase 2 archive, Phase 9 inventory and hash
+list, benchmark source lock and snapshots. Planning also reads pinned Phase 6
+and 7 usage summaries. The command accepts only an output path. It installs
+the existing Python network guard, uses fixed scripted responses and performs
+no benchmark-agent execution. There is no provider or Batch submission path.
+
+Review configuration, source hashes in run_context.json and the saved schedule
+before examining results. Each checkpoint directory contains the canonical prefix
+and exact B/C/D attempts including their requests and raw outputs, plus the
+deterministic prediction I. All result directories are research-only. Protected
+metadata, audited labels and scores stay outside the prediction inputs.
+Compare the request hashes against canonical serialization of the nested request,
+using sorted keys, compact separators, UTF-8 and literal non-ASCII characters.
+
+Replays must agree on checkpoint identities, request hashes, non-timing fields
+of the checks, byte counts and scores. Creation times, CPU and wall times,
+attempt timing and dependent hashes may vary. The manifest records the base
+commit and source copies capture uncommitted code. The output hash list covers
+all files except itself. Keep a failed directory and its FAILED.json if the
+runner raises. Use a fresh path for another verification. No automated retry
+or resume of paid work exists. See the [Pilot A report](PHASE10_REPORT.md).

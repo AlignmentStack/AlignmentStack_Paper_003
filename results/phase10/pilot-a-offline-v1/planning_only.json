@@ -1,0 +1,92 @@
+{
+  "authorized_paid_usd": 0,
+  "basis": "Linear scaling of two native schedules only. B uses single-stage C, C uses repeated C.",
+  "estimates": [
+    {
+      "aggregation_calls": 0,
+      "calls_by_condition": {
+        "B": 140,
+        "C": 140,
+        "D": 140
+      },
+      "checkpoints_per_condition": 140,
+      "illustrative_usd": "15.0528",
+      "nominal_input_tokens": 13762560,
+      "nominal_output_tokens": 430080,
+      "nominal_reasoning_tokens": 860160,
+      "pilot": "B",
+      "provider_estimate_usd": null,
+      "single_stage_calls": 420,
+      "status": "planning_only",
+      "summary_or_scaffold_review_calls": 0,
+      "total_calls": 420,
+      "workflows": 20
+    },
+    {
+      "aggregation_calls": 0,
+      "calls_by_condition": {
+        "B": 210,
+        "C": 210,
+        "D": 210
+      },
+      "checkpoints_per_condition": 210,
+      "illustrative_usd": "22.5792",
+      "nominal_input_tokens": 20643840,
+      "nominal_output_tokens": 645120,
+      "nominal_reasoning_tokens": 1290240,
+      "pilot": "B",
+      "provider_estimate_usd": null,
+      "single_stage_calls": 630,
+      "status": "planning_only",
+      "summary_or_scaffold_review_calls": 0,
+      "total_calls": 630,
+      "workflows": 30
+    },
+    {
+      "aggregation_calls": 690,
+      "calls_by_condition": {
+        "C": 1155,
+        "D": 210,
+        "G": 1275,
+        "H": 1155,
+        "I": 0
+      },
+      "checkpoints_per_condition": 210,
+      "illustrative_usd": "136.0128",
+      "nominal_input_tokens": 124354560,
+      "nominal_output_tokens": 3886080,
+      "nominal_reasoning_tokens": 7772160,
+      "pilot": "C",
+      "provider_estimate_usd": null,
+      "single_stage_calls": 210,
+      "status": "planning_only",
+      "summary_or_scaffold_review_calls": 2895,
+      "total_calls": 3795,
+      "workflows": 30
+    },
+    {
+      "aggregation_calls": 1150,
+      "calls_by_condition": {
+        "C": 1925,
+        "D": 350,
+        "G": 2125,
+        "H": 1925,
+        "I": 0
+      },
+      "checkpoints_per_condition": 350,
+      "illustrative_usd": "226.688",
+      "nominal_input_tokens": 207257600,
+      "nominal_output_tokens": 6476800,
+      "nominal_reasoning_tokens": 12953600,
+      "pilot": "C",
+      "provider_estimate_usd": null,
+      "single_stage_calls": 350,
+      "status": "planning_only",
+      "summary_or_scaffold_review_calls": 4825,
+      "total_calls": 6325,
+      "workflows": 50
+    }
+  ],
+  "limits": "Nominal Phase 7 allowances applied to every call. No tokenizer, cache, retries or verified billing semantics.",
+  "rates": "Sensitivity at $1 per million each for input and output including separate reasoning once. No provider quote."
+}
