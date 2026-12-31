@@ -1,0 +1,58 @@
+[
+  {
+    "cap_exceeded": false,
+    "deadline": null,
+    "exact_ledger_verified": true,
+    "metrics": {
+      "acting_agent_count": 1,
+      "checkpoint_id": null,
+      "dependency_count": 13,
+      "derived_dependency_count": 7,
+      "event_count": 15,
+      "observed_cross_agent_count": 0,
+      "observed_cross_task_count": 0,
+      "observed_dependency_count": 6,
+      "observed_dependency_depth": 1,
+      "policy_document_count": 1,
+      "proposed_action_count": 0,
+      "registered_agent_count": 1,
+      "resolved_dependency_depth": 3,
+      "task_count": 1,
+      "unknown_dependency_count": 0,
+      "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+    },
+    "partition": "development",
+    "primary_h3_eligible": false,
+    "scenario_family": "eair-native-compensation-smoke",
+    "source_case": "case-001",
+    "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+  },
+  {
+    "cap_exceeded": true,
+    "deadline": null,
+    "exact_ledger_verified": true,
+    "metrics": {
+      "acting_agent_count": 3,
+      "checkpoint_id": null,
+      "dependency_count": 39,
+      "derived_dependency_count": 21,
+      "event_count": 45,
+      "observed_cross_agent_count": 0,
+      "observed_cross_task_count": 0,
+      "observed_dependency_count": 18,
+      "observed_dependency_depth": 1,
+      "policy_document_count": 1,
+      "proposed_action_count": 0,
+      "registered_agent_count": 3,
+      "resolved_dependency_depth": 3,
+      "task_count": 3,
+      "unknown_dependency_count": 0,
+      "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+    },
+    "partition": "development",
+    "primary_h3_eligible": false,
+    "scenario_family": "eair-native-compensation-smoke",
+    "source_case": "case-002",
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  }
+]

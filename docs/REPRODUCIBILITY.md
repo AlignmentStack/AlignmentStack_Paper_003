@@ -319,3 +319,31 @@ commit and source copies capture uncommitted code. The output hash list covers
 all files except itself. Keep a failed directory and its FAILED.json if the
 runner raises. Use a fresh path for another verification. No automated retry
 or resume of paid work exists. See the [Pilot A report](PHASE10_REPORT.md).
+
+## Phase 11 review package
+
+The [candidate protocol](../research/preregistration/PROTOCOL-v1.md) and
+[decision record](../research/preregistration/candidate-v1.json) are pinned
+together. The verifier reads pinned Phase 7, 9 and 10 artifacts, verifies the
+development prompt and serialized schema against the archived H/C requests
+and checks shared code against Pilot A source hashes. Use the matching
+working tree and retained archives. The package includes index hashes and
+selected evidence. The original request archives remain necessary for replay.
+
+```bash
+.venv/bin/python -I -B scripts/verify_phase11.py --check results/phase11/candidate-v1
+.venv/bin/python -I -B scripts/verify_phase11.py --output /tmp/p003-phase11-review
+.venv/bin/python -I -B scripts/verify_phase11.py --check /tmp/p003-phase11-review --require-ready
+```
+
+The first two commands should report a verified digest and a blocked candidate.
+Use a fresh output directory. The last command deliberately exits 2 because no
+confirmatory release exists. The verifier has no approval or execution option.
+
+The review digest hashes a sorted, indented JSON path-to-SHA-256 mapping,
+including the final newline. Timestamps, Git HEAD and environment metadata
+are in the separately hashed manifest. A reproducible digest identifies content.
+It provides neither an authenticated signature nor an external time stamp.
+Review against an independently retained digest and commit. Preserve this
+candidate and record amendments as a successor with rationale, source hashes
+and a new review. Never change status by editing a saved report.

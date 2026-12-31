@@ -1,0 +1,40 @@
+{
+  "approved_for_execution": false,
+  "authorized_expenditure_usd": 0,
+  "development_eair_commit": "0da66049f35c1fc1dec02c2d932f884887b0897e",
+  "development_only_families": [
+    "eair-native-compensation-smoke"
+  ],
+  "development_only_workflows": [
+    "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293",
+    "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+  ],
+  "eligible_pilot_violations": 0,
+  "frozen_for_confirmation": false,
+  "live_model_calls": 0,
+  "pilot_B": "planning_only",
+  "pilot_C": "planning_only",
+  "reason": "Development evidence only. No eligible timed pilot, calibration, power analysis or human sign-off.",
+  "reference_model_mode": "fixed-scripted-mock-only",
+  "reference_prompt_schema_checks": 154,
+  "status": "draft_blocked",
+  "unresolved": [
+    "approved_analysis_and_failure_rules",
+    "approved_operating_point_tolerances_and_effect",
+    "benchmark_release_and_license",
+    "calibration_manifest_and_thresholds_H_C",
+    "confirmatory_run_authorization",
+    "family_disjoint_split_manifest",
+    "maximum_confirmatory_expenditure_usd",
+    "power_precision_and_sample_size",
+    "price_and_spend_reservation_plan",
+    "protected_eligibility_and_deadline_audit",
+    "provider_model_revision_and_execution_mode",
+    "representation_and_architecture_pilot_evidence",
+    "researcher_protocol_approval",
+    "validated_complexity_manipulation",
+    "validated_prompt_schema_and_aggregation",
+    "verified_context_and_inference_limits"
+  ],
+  "version": "paper003-preregistration-candidate-v1"
+}

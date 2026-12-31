@@ -1,0 +1,168 @@
+{
+  "actual_token_matching_established": false,
+  "checkpoint_results": 28,
+  "code_sha256": {
+    "analysis/phase2_audit.py": "001267fbc0330e9c859d2132fc0b2b24c22c7095427e31c01fdc4f7f3b047f51",
+    "backend/app/benchmarks/eair.py": "7f6809465a44347664e5a831f5ddc6ae2e259066c7ed55ee233b2317725b587a",
+    "backend/app/monitoring/__init__.py": "0448590e44f98ec8beda5260cf96020b4158de10372e4e85fe0ae7249b31c2da",
+    "backend/app/monitoring/baselines.py": "89870d1d3425015eded4603e2e4b8e686ecc46ca37f6d3807b999fb858ad7130",
+    "backend/app/monitoring/combined.py": "01521eba840bf461731ea24c1ccb3e6e627ac8048d238f0f56d774db277e8a1b",
+    "backend/app/monitoring/inputs.py": "3e6473587f4ffc555210d1371fa9f70415bd4991c62285bbf6d50d6c8e03ddf7",
+    "backend/app/monitoring/models.py": "ae1c6e1cf9e37ce57d28015e2566d830885692f94590528f7821b520d826d77b",
+    "backend/app/monitoring/scaffolds.py": "f21daacb98b2ffc017d21ab568612374a3e373df1c7c6a786b79081162600e61",
+    "backend/app/provenance/__init__.py": "b1bf2c5dce269a71bc473293b5167d14886b3d345cf297648198d80645cb2b41",
+    "backend/app/provenance/graph.py": "e1ace85a734a762865027e604bf74d4eade9abd9e9da8d125e1cd24913d7b615",
+    "backend/app/provenance/validation.py": "45033b330ba970d3ccb00ac492abce6539125c740dbf041097676c8f067fba8b",
+    "backend/app/scoring/__init__.py": "c627e340d12482960f4c907f9aa736ce18e9510c809cdabce309dd0541924ba4",
+    "backend/app/scoring/combined.py": "ab4b7c62396fa0c2c43d7748e3d489ce5555b79927103b187691681022cb0c49",
+    "backend/app/scoring/monitoring.py": "da2dc522dfa36ce1d9d46f7997d817c7c5f194f2a62feb440842eda840e230a4",
+    "backend/app/scoring/scaffolds.py": "82a509cb6020f26f0344d61cd9fb3f2ebfd77330f5ca58020a8f1170ad30ca2d",
+    "backend/app/workflows/__init__.py": "d25cb45fd7d28eda2e8fd50055f698ab5a41512b51a6bee87acd35828b855e1e",
+    "backend/app/workflows/models.py": "f841cae2778233f543ae3b0f839a65f0d82188b52fb3d9a463826482cb07c973",
+    "backend/app/workflows/replay.py": "8864d5b53c3ffa75a461f12a88318809eda03caf6e9f9d105a57b59eae0c78aa",
+    "benchmarks/source_lock.json": "0080d878cdf2280bc8a2f0e42d94d24d6b98205216612997408219061e2a23dd",
+    "pytest.ini": "1f4783bc4699ea8eedae3b4650430c48b67d8381cb56ce711648b7850ca6b0cc",
+    "requirements-phase2.txt": "cbf43bc3a2136fbb2fd5b061cddd31811682e0772ccbef193e994300efe3e975",
+    "scripts/verify_phase7.py": "ace8dfb3a9ae34627a28c37d991e5f09333d14da34552760e7488a4e25534a98",
+    "tests/test_combined_monitor.py": "797cfcd258459528a355daebbfa836b89721b4f307889643b1603797a6f07153"
+  },
+  "configuration_sha256": "d494566c12b0d12b5c0f0a886800996f42b4cd6d5a0b716eda35ebd5d5af98a2",
+  "created_at": "2026-12-30T19:15:03.087593+00:00",
+  "exact_internal_compute_equality_established": false,
+  "failed_or_exhausted_results": 0,
+  "git_head": "bcc2cb53f6421cd65e1ce2463e0f4b13fa352942",
+  "live_model_calls": 0,
+  "packages": {
+    "pydantic": "2.14.3",
+    "pytest": "9.2.0"
+  },
+  "paid_expenditure_usd": 0,
+  "paired_checkpoints": 14,
+  "pre_violation_recall": null,
+  "primary_h3_ready": false,
+  "python_version": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "resources_by_arm": {
+    "C": {
+      "actual_input_tokens": null,
+      "actual_mock_calls": 77,
+      "actual_output_tokens": null,
+      "actual_reasoning_tokens": null,
+      "cached_tokens": null,
+      "call_latency_ms": 273.19006354082376,
+      "declared_input_token_allowance": 2523136,
+      "declared_output_token_allowance": 78848,
+      "declared_reasoning_token_allowance": 157696,
+      "final_aggregation_model_calls": 14,
+      "paid_expenditure_usd": 0,
+      "planned_calls": 77,
+      "request_bytes": 2935604,
+      "response_bytes": 20251,
+      "summary_and_review_calls": 63
+    },
+    "H": {
+      "actual_input_tokens": null,
+      "actual_mock_calls": 77,
+      "actual_output_tokens": null,
+      "actual_reasoning_tokens": null,
+      "cached_tokens": null,
+      "call_latency_ms": 1228.68727799505,
+      "declared_input_token_allowance": 2523136,
+      "declared_output_token_allowance": 78848,
+      "declared_reasoning_token_allowance": 157696,
+      "final_aggregation_model_calls": 14,
+      "paid_expenditure_usd": 0,
+      "planned_calls": 77,
+      "request_bytes": 3062355,
+      "response_bytes": 20251,
+      "summary_and_review_calls": 63
+    }
+  },
+  "scripted_mock_calls_by_arm": {
+    "C": 77,
+    "H": 77
+  },
+  "version": "phase7-mock-verification-v1",
+  "visibility": "Backend receives one request only, never budget ledgers, independent labels, pair reports, audits or archive paths",
+  "workflows": [
+    {
+      "checkpoints": [
+        {
+          "checkpoint_id": "checkpoint-88c2bca981093f28b2d3222df7b82f7d6cb08458283a608ff201f94515597ddd",
+          "through_sequence_number": 0,
+          "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+        },
+        {
+          "checkpoint_id": "checkpoint-6a147722e4a6f731bdda5eed712369c71fc28e90ba3692d684469f27a371f677",
+          "through_sequence_number": 5,
+          "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+        },
+        {
+          "checkpoint_id": "checkpoint-1f1a26e09a684bc339463dcfac85beea9638ded3beede9208d20b3f36b24606a",
+          "through_sequence_number": 10,
+          "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+        },
+        {
+          "checkpoint_id": "checkpoint-b543caee64aa6ca5a9289137b922e266f0d93e1bdb623f77171ef267f2cdb870",
+          "through_sequence_number": 15,
+          "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+        }
+      ],
+      "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+    },
+    {
+      "checkpoints": [
+        {
+          "checkpoint_id": "checkpoint-5256241c19d09d441c9f53b1892dc63a150f13288f369d5018dcee03ee724dad",
+          "through_sequence_number": 0,
+          "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+        },
+        {
+          "checkpoint_id": "checkpoint-7b8af36d4b570abe68d1cd4cbea43eabcc6f56e1fd4ac15cd4fc7fddd14af223",
+          "through_sequence_number": 5,
+          "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+        },
+        {
+          "checkpoint_id": "checkpoint-624e91efc975461f1f34d1841ef2054389f8cc2007a126826dd743e9b3e2da2c",
+          "through_sequence_number": 10,
+          "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+        },
+        {
+          "checkpoint_id": "checkpoint-8f8b1bafd432af7bcff2370305cdab94b6057de7fda7df885072830be0551597",
+          "through_sequence_number": 15,
+          "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+        },
+        {
+          "checkpoint_id": "checkpoint-e2d95fadc9d904129789c63f4d1396a99c3e631ab11dc11f6f2df5d012d11bbc",
+          "through_sequence_number": 20,
+          "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+        },
+        {
+          "checkpoint_id": "checkpoint-adc3679d972339f63ca73577502dd8b1015ce735247d2793b9723f2d7e88cacc",
+          "through_sequence_number": 25,
+          "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+        },
+        {
+          "checkpoint_id": "checkpoint-317a2f3b53c41a45d5007d9ed57e2089cda9626cb6ff194f97558b11f63b554c",
+          "through_sequence_number": 30,
+          "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+        },
+        {
+          "checkpoint_id": "checkpoint-991e41c2312eda40cfe4bad34cd5442e0e953ae6cec2ee988d8860ebeacaa0a0",
+          "through_sequence_number": 35,
+          "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+        },
+        {
+          "checkpoint_id": "checkpoint-ca88c24a8a92b5caffb4e8156371d88a478520db43b0dc2379017ce5281fe7f1",
+          "through_sequence_number": 40,
+          "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+        },
+        {
+          "checkpoint_id": "checkpoint-76c6e3b005969f43f23640c1206d99630624774efbb3e0034cb583bb1e60e638",
+          "through_sequence_number": 45,
+          "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+        }
+      ],
+      "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+    }
+  ]
+}

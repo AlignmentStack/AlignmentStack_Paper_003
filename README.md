@@ -2,6 +2,9 @@
 
 **Provenance-Aware Compositional Oversight** — research infrastructure in development.
 
+**Phase 11 produced a preregistration draft for review.** The study remains
+blocked. No confirmatory configuration has been frozen or authorized.
+
 Phase 10 completed a reduced offline infrastructure pilot on both available
 EAIR records. All 14 scheduled graph inputs reconstructed the exact flat facts.
 The two workflows belong to one family. Length and agent count change with
@@ -11,9 +14,12 @@ Condition I is a deterministic stateful cap monitor. AI conditions remain
 the inspected EAIR mock records lack recorded pending actions and a matched benign
 multi-agent case; the selected released FORGE trajectories are single-agent.
 No live AI monitoring evaluation or confirmatory experiment has been run.
-Paid API expenditure in Phases 2–10: **$0**.
+Paid API expenditure in Phases 2–11: **$0**.
 
-Start with [the Phase 10 report](docs/PHASE10_REPORT.md) and
+Start with [the Phase 11 report](docs/PHASE11_REPORT.md),
+[the proposed protocol](research/preregistration/PROTOCOL-v1.md) and
+[the open decisions](results/phase11/candidate-v1/readiness.json).
+See also [the Phase 10 report](docs/PHASE10_REPORT.md) and
 [the offline pilot manifest](results/phase10/pilot-a-offline-v1/manifest.json).
 See also [the Phase 9 report](docs/PHASE9_REPORT.md),
 [measurement definitions](docs/WORKFLOW_COMPLEXITY.md) and
@@ -83,6 +89,9 @@ and [literature matrix](research/phase1/LITERATURE_MATRIX.md) are archived uncha
 - [Reduced Pilot A](results/phase10/pilot-a-offline-v1/checks.json) with
   native-prefix reconstruction, 42 scripted requests, 14 deterministic decisions
   and [separate planning arithmetic](results/phase10/pilot-a-offline-v1/planning_only.json).
+- [Phase 11 review package](results/phase11/candidate-v1/manifest.json)
+  with versioned candidate decisions, the exact development prompt and schema,
+  checks against all 154 archived H/C calls and a blocked readiness report.
 
 These are software-verification examples, not experimental findings about monitors.
 Scoring is confined to the documented policies; a cap-benign example is not a claim
@@ -106,6 +115,7 @@ not successful in this environment, so a fresh internet-based rebuild is unverif
 .venv/bin/python -I -B scripts/verify_phase8.py --output /tmp/p003-phase8-new-verification
 .venv/bin/python -I -B scripts/verify_phase9.py --output /tmp/p003-phase9-new-verification
 .venv/bin/python -I -B scripts/verify_phase10.py --output /tmp/p003-phase10-new-verification
+.venv/bin/python -I -B scripts/verify_phase11.py --check results/phase11/candidate-v1
 ```
 
 The output directory must not already exist. The command blocks Python network
@@ -121,7 +131,8 @@ and [NOTICE](benchmarks/sources/forge/NOTICE). The snapshots are unmodified subs
 not complete installations or independent replications of the published studies.
 
 No historical AlignmentStack source repository or result database was modified.
-Development stops after reduced Pilot A. Any supplemental dataset, further
-pilot or paid request requires separate approval. The deterministic results
+Development stops at the Phase 11 draft. Supplemental data, further pilots,
+paid requests, final protocol approval and execution require separate
+researcher decisions. The deterministic results
 cover only the scoped cap examples. AI effectiveness, actual token matching
 and pre-violation recall remain unmeasured.
