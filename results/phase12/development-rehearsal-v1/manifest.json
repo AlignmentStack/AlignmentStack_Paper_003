@@ -1,0 +1,17 @@
+{
+  "actual_provider_tokens": null,
+  "admission": "blocked",
+  "archived_calls": 154,
+  "base_commit": "678aeeae462231e27831469170ed63f6f1a94a94",
+  "confirmatory_workflows": 0,
+  "incomplete_pairs": 0,
+  "interpretation": "Historical scripted outputs only",
+  "journal_head": "80f22983e509ca9d7afe35c926974b6e18b2d63e30b8443c824f24712d2eec1d",
+  "mode": "development-archive-only",
+  "new_model_calls": 0,
+  "paid_expenditure_usd": 0,
+  "paired_checkpoints": 14,
+  "primary_h3_tested": false,
+  "run_id": "43aeb90f61e8401529468bfeb0d7eeb318599aa872e3b0ee64f33d092a981356",
+  "workflow_scores": 4
+}

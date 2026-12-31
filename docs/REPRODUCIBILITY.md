@@ -347,3 +347,37 @@ It provides neither an authenticated signature nor an external time stamp.
 Review against an independently retained digest and commit. Preserve this
 candidate and record amendments as a successor with rationale, source hashes
 and a new review. Never change status by editing a saved report.
+
+## Phase 12 admission and offline recovery
+
+Use the [Phase 12 instructions](PHASE12_REPORT.md) from the repository root.
+The preflight exits 2 with a verified, blocked draft. It only reads the existing
+review and development materials. An integrity error raises an exception.
+The separate rehearsal reads the pinned Phase 2 and 7 archives and requires
+the full Phase 11 verification inputs. None of these commands dispatch a model.
+
+Each rehearsal binds to the original base commit and the exact local source
+hashes listed in binding.json. Keep the original archive files, Python and
+Pydantic versions. Rehearsal input identity is deterministic. Independent
+rehearsals can have the same binding. Timestamps and journal chain hashes
+normally differ. Compare request IDs, evidence hashes, checkpoint pairs and
+workflow scores across reproductions. A completed directory can be checked with
+the resume command without modifying it. Starting a new directory deliberately
+starts another local replay.
+
+The journal uses local POSIX file locking, append writes and fsync. Each row
+references the SHA-256 of the previous serialized line including its newline.
+The final manifest contains the last line's digest. Receipt paths resolve
+relative to results/phase7/mock-verification-v1. The original archived call
+contains the exact input, raw output, timing, usage fields and errors. The
+checkpoint result contains its plan, state, aggregation and budget deltas.
+Preserve both. These files and the protected scores are research-only.
+
+A truncated line, missing journal, mismatched source, unexpected slot or
+changed final artifact stops recovery. Preserve the directory for diagnosis.
+Do not delete the last row, edit a receipt or assume a pending request failed.
+Hashes and advisory locks help detect accidental edits and competing local
+writers. They do not authenticate records against a writer who can replace
+the files, protect against filesystem rollback or coordinate distributed jobs.
+Any real provider would require durable submission IDs, provider-side status
+reconciliation, verified billing and independent authorization before use.

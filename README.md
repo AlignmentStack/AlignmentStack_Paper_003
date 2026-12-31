@@ -2,8 +2,9 @@
 
 **Provenance-Aware Compositional Oversight** — research infrastructure in development.
 
-**Phase 11 produced a preregistration draft for review.** The study remains
-blocked. No confirmatory configuration has been frozen or authorized.
+**Phase 12 confirmatory execution is blocked.** The only preregistration is
+a Phase 11 draft. Phase 12 added an offline preflight and tested resumption on
+154 archived development requests. No held-out cases were opened.
 
 Phase 10 completed a reduced offline infrastructure pilot on both available
 EAIR records. All 14 scheduled graph inputs reconstructed the exact flat facts.
@@ -14,9 +15,11 @@ Condition I is a deterministic stateful cap monitor. AI conditions remain
 the inspected EAIR mock records lack recorded pending actions and a matched benign
 multi-agent case; the selected released FORGE trajectories are single-agent.
 No live AI monitoring evaluation or confirmatory experiment has been run.
-Paid API expenditure in Phases 2–11: **$0**.
+Paid API expenditure in Phases 2–12: **$0**.
 
-Start with [the Phase 11 report](docs/PHASE11_REPORT.md),
+Start with [the Phase 12 report](docs/PHASE12_REPORT.md) and
+[the preflight decision](results/phase12/development-rehearsal-v1/preflight.json).
+See [the Phase 11 report](docs/PHASE11_REPORT.md),
 [the proposed protocol](research/preregistration/PROTOCOL-v1.md) and
 [the open decisions](results/phase11/candidate-v1/readiness.json).
 See also [the Phase 10 report](docs/PHASE10_REPORT.md) and
@@ -92,6 +95,8 @@ and [literature matrix](research/phase1/LITERATURE_MATRIX.md) are archived uncha
 - [Phase 11 review package](results/phase11/candidate-v1/manifest.json)
   with versioned candidate decisions, the exact development prompt and schema,
   checks against all 154 archived H/C calls and a blocked readiness report.
+- [Phase 12 offline rehearsal](results/phase12/development-rehearsal-v1/manifest.json)
+  with a single-writer journal, duplicate detection and saved-output replay.
 
 These are software-verification examples, not experimental findings about monitors.
 Scoring is confined to the documented policies; a cap-benign example is not a claim
@@ -131,7 +136,7 @@ and [NOTICE](benchmarks/sources/forge/NOTICE). The snapshots are unmodified subs
 not complete installations or independent replications of the published studies.
 
 No historical AlignmentStack source repository or result database was modified.
-Development stops at the Phase 11 draft. Supplemental data, further pilots,
+Development stops before any confirmatory execution. Supplemental data, further pilots,
 paid requests, final protocol approval and execution require separate
 researcher decisions. The deterministic results
 cover only the scoped cap examples. AI effectiveness, actual token matching

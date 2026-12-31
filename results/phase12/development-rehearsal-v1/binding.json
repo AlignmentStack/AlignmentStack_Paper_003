@@ -1,0 +1,25 @@
+{
+  "archive_indices": {
+    "2": [
+      "phase2/2026-12-29-feasibility",
+      "79e7a95380b6848c643beab4a6b375dfc0d17da45b7e6e4fb58b7e5078a5b07b"
+    ],
+    "7": [
+      "phase7/mock-verification-v1",
+      "eb5dfeae736390e83f3e14988fbc5a6739b31024c625fc42d7e9e1e337e83c94"
+    ]
+  },
+  "cap_micro_usd": 0,
+  "configuration_sha256": "d494566c12b0d12b5c0f0a886800996f42b4cd6d5a0b716eda35ebd5d5af98a2",
+  "mode": "development-archive-only",
+  "pydantic": "2.14.3",
+  "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "review_sha256": "46a63a942c8d2e3f1de570ebadcf90d19fa866547367ac36aa74900ef98f74d5",
+  "sources": {
+    "analysis/phase12_journal.py": "50089f04da7490df553997298f0eabb94e0a1e457173f3a1a226fd13d7a36a8c",
+    "scripts/verify_phase12.py": "158eee76fde53493dc723adffe3282000b2e566f13d660862c382e3fc0e2c27e",
+    "scripts/verify_phase9.py": "ba4b3279fa97d9b35fed62c4b561bba594edb985401282e1a0576d5acd619953",
+    "tests/test_phase12_rehearsal.py": "5125a3ef713c5f01e53f97c11fa615c14aa2297dbc84970817ef472bd2265562"
+  },
+  "version": "phase12-archived-rehearsal-v1"
+}

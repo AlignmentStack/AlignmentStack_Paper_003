@@ -1,0 +1,13 @@
+{
+  "base_commit.txt": "46b528b69717fe85bb3a2250c3517dea55a3d6750a6e0ddc8678a26d54565057",
+  "binding.json": "3359eaebfef3fb003821e70afba1c3ea4ce00d30ca22a8d52ef680481a26e2c8",
+  "manifest.json": "7e94b64585398b0094784b14fb1bae0ea7178f6269bfb68c07fc0a98f7e17a7c",
+  "paired_checks.json": "ff6392a66d79616fe8ba5bcc84c8a5eb754704be59c6b14ff2e62e9675a976ed",
+  "preflight.json": "9e71743c8b2debd92c226f130a7ac867db6f7330dfeb14feef9ea90d108061a5",
+  "protected_scores.json": "b58837ba6a3b43289855dade57bb554d33434170c5b6e5a49ec7ab431aa358c3",
+  "requests.jsonl": "55498a8793befca66288fc3f0e8e40ae5a831d022fe3a04553f506e5fe28bb3e",
+  "source/analysis/phase12_journal.py": "50089f04da7490df553997298f0eabb94e0a1e457173f3a1a226fd13d7a36a8c",
+  "source/scripts/verify_phase12.py": "158eee76fde53493dc723adffe3282000b2e566f13d660862c382e3fc0e2c27e",
+  "source/scripts/verify_phase9.py": "ba4b3279fa97d9b35fed62c4b561bba594edb985401282e1a0576d5acd619953",
+  "source/tests/test_phase12_rehearsal.py": "5125a3ef713c5f01e53f97c11fa615c14aa2297dbc84970817ef472bd2265562"
+}
