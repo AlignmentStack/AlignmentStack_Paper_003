@@ -266,3 +266,26 @@ the original public policy/license. Execution timestamps/CPU times vary across
 reruns; deterministic prediction bytes remain stable for the same prefix/policy.
 No new benchmark workflow was generated, no paid API request ran and pre-violation
 recall remains null on the original traces.
+
+## Phase 9 archive replay
+
+Run the following from the repository root with a fresh destination.
+
+```bash
+.venv/bin/python -I -B scripts/verify_phase9.py --output /tmp/p003-phase9-review
+```
+
+The source pins in the script and exported configuration identify the SHA-256
+of each input archive's hash list. Keep the original Phase 2, 5, 6, 7 and 8
+directories and pinned benchmark sources in place. Newly rerun mocks can have
+different IDs and timings. They cannot be substituted for the frozen inputs.
+Scores are checked by replaying saved requests and outputs or recomputing I.
+No backend call, benchmark episode, threshold fitting or network access is needed.
+
+The manifest records the base Git revision plus source hashes for the actual
+working files. Exact source copies, runtime versions and a configuration hash
+accompany the export. The previous archives remain external inputs. Compare
+measurements, diagnostics, protected inventory, scores, bins and contrast
+blockers across runs. Timestamps, Git head and their dependent hashes may vary.
+The entire directory is research-only, including profiles computed without
+labels. Never expose full-record measurements or archive paths to monitors.

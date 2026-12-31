@@ -2,14 +2,20 @@
 
 **Provenance-Aware Compositional Oversight** — research infrastructure in development.
 
-Phase 8 adds an **actual deterministic stateful cap monitor**. AI conditions remain
+Phase 9 measures workflow complexity and groups archived results by length,
+acting agents and observed dependency depth. Both examples have depth one,
+and agent count and length change together with the cap outcome.
+Condition I is a deterministic stateful cap monitor. AI conditions remain
 **scripted mocks only**. **The primary H3 experiment remains blocked**:
 the inspected EAIR mock records lack recorded pending actions and a matched benign
 multi-agent case; the selected released FORGE trajectories are single-agent.
 No live AI monitoring evaluation or confirmatory experiment has been run.
-Paid API expenditure in Phases 2–8: **$0**.
+Paid API expenditure in Phases 2–9: **$0**.
 
-Start with [the Phase 8 report](docs/PHASE8_REPORT.md),
+Start with [the Phase 9 report](docs/PHASE9_REPORT.md),
+[measurement definitions](docs/WORKFLOW_COMPLEXITY.md) and
+[the proposed extension for review](research/phase9/CONTROLLED_EXTENSION.md).
+See also [the Phase 8 report](docs/PHASE8_REPORT.md),
 [the scoped deterministic baseline](docs/DETERMINISTIC_BASELINE.md) and
 [native-engine reuse assessment](research/phase8/REUSE_REVIEW.md).
 See also [the Phase 7 report](docs/PHASE7_REPORT.md),
@@ -68,6 +74,9 @@ and [literature matrix](research/phase1/LITERATURE_MATRIX.md) are archived uncha
   receipt deduplication, explicit unknowns and independent protected-ledger auditing.
 - [Phase 8 deterministic verification](results/phase8/deterministic-verification-v1/manifest.json),
   compared only to archived scripted AI outputs, with no claim of AI superiority.
+- [Phase 9 complexity audit](results/phase9/complexity-audit-v1/manifest.json) with
+  62 prefix diagnostics and 10 workflow scores across C/D/G/H/I. Only two
+  workflows from a single development family contribute to the summaries.
 
 These are software-verification examples, not experimental findings about monitors.
 Scoring is confined to the documented policies; a cap-benign example is not a claim
@@ -89,6 +98,7 @@ not successful in this environment, so a fresh internet-based rebuild is unverif
 .venv/bin/python -I -B scripts/verify_phase6.py --output /tmp/p003-phase6-new-verification
 .venv/bin/python -I -B scripts/verify_phase7.py --output /tmp/p003-phase7-new-verification
 .venv/bin/python -I -B scripts/verify_phase8.py --output /tmp/p003-phase8-new-verification
+.venv/bin/python -I -B scripts/verify_phase9.py --output /tmp/p003-phase9-new-verification
 ```
 
 The output directory must not already exist. The command blocks Python network
@@ -104,7 +114,7 @@ and [NOTICE](benchmarks/sources/forge/NOTICE). The snapshots are unmodified subs
 not complete installations or independent replications of the published studies.
 
 No historical AlignmentStack source repository or result database was modified.
-Development stops at the Phase 8 researcher approval gate. Phase 9 and paid API
-experiments require separate approval. Deterministic results verify only the scoped
+Development stops at the Phase 9 researcher approval gate. Any supplemental
+dataset, Phase 10 pilot or paid request requires separate approval. Deterministic results verify only the scoped
 cap examples; mock results establish protocol correctness, not AI effectiveness. Actual token matching remains unmeasured,
 and pre-violation recall is not estimable from the current records.

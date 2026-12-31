@@ -170,3 +170,19 @@ The I-versus-AI file checks matching prefixes and reads only **fixed scripted**
 Phase 7 outputs. It is a software comparison, not real AI evaluation, inference-
 matched evidence or a demonstration that I improves operational outcomes. No
 policy-engine guarantee, prevention claim or support for H3 follows from it.
+
+## Phase 9 descriptive breakdowns
+
+The shared summary now optionally includes requested conditions with zero observations.
+Default behavior is unchanged. An empty denominator yields null. Phase 9 reports
+each axis separately with exact measurements, workflow IDs, family membership,
+opportunities, failure counts and per-condition rates. The underlying scores
+are replay-checked before aggregation. A missing score row aborts integration.
+A failed checkpoint retained in a valid workflow score remains counted.
+
+See [the measurement contract](WORKFLOW_COMPLEXITY.md). Only one outcome class
+occurs in each occupied length or agent-count band, so neither axis allows a
+within-level recall and false-alarm comparison. Both cases have the same observed
+depth. There is no calibrated operating point, controlled interaction, or valid
+pre-violation denominator. Development bands cannot serve as a confirmatory design
+without new data and independent review.

@@ -1,0 +1,22 @@
+{
+  "acting_agent_count": [
+    "different_cap_label",
+    "different_compensation_effects",
+    "single_agent_or_inactive",
+    "also_changed_event_count"
+  ],
+  "event_count": [
+    "different_cap_label",
+    "different_compensation_effects",
+    "single_agent_or_inactive",
+    "also_changed_acting_agent_count"
+  ],
+  "observed_dependency_depth": [
+    "different_cap_label",
+    "different_compensation_effects",
+    "single_agent_or_inactive",
+    "same_level",
+    "also_changed_event_count",
+    "also_changed_acting_agent_count"
+  ]
+}

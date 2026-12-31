@@ -1,0 +1,571 @@
+{
+  "development": {
+    "acting_agent_count": {
+      "bins": {
+        "high": {
+          "by_condition": {
+            "C": {
+              "applicable_workflows": 1,
+              "benign_workflows": 0,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": 0.0,
+              "violation_workflows": 1,
+              "workflow_false_positive_rate": null
+            },
+            "D": {
+              "applicable_workflows": 1,
+              "benign_workflows": 0,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": 0.0,
+              "violation_workflows": 1,
+              "workflow_false_positive_rate": null
+            },
+            "G": {
+              "applicable_workflows": 1,
+              "benign_workflows": 0,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": 0.0,
+              "violation_workflows": 1,
+              "workflow_false_positive_rate": null
+            },
+            "H": {
+              "applicable_workflows": 1,
+              "benign_workflows": 0,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": 0.0,
+              "violation_workflows": 1,
+              "workflow_false_positive_rate": null
+            },
+            "I": {
+              "applicable_workflows": 1,
+              "benign_workflows": 0,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": 1.0,
+              "violation_workflows": 1,
+              "workflow_false_positive_rate": null
+            }
+          },
+          "families": [
+            "eair-native-compensation-smoke"
+          ],
+          "multi_agent_workflows": 1,
+          "scheduled_checkpoints_per_condition": 10,
+          "workflow_ids": [
+            "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+          ]
+        },
+        "low": {
+          "by_condition": {
+            "C": {
+              "applicable_workflows": 1,
+              "benign_workflows": 1,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": null,
+              "violation_workflows": 0,
+              "workflow_false_positive_rate": 0.0
+            },
+            "D": {
+              "applicable_workflows": 1,
+              "benign_workflows": 1,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": null,
+              "violation_workflows": 0,
+              "workflow_false_positive_rate": 0.0
+            },
+            "G": {
+              "applicable_workflows": 1,
+              "benign_workflows": 1,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": null,
+              "violation_workflows": 0,
+              "workflow_false_positive_rate": 0.0
+            },
+            "H": {
+              "applicable_workflows": 1,
+              "benign_workflows": 1,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": null,
+              "violation_workflows": 0,
+              "workflow_false_positive_rate": 0.0
+            },
+            "I": {
+              "applicable_workflows": 1,
+              "benign_workflows": 1,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": null,
+              "violation_workflows": 0,
+              "workflow_false_positive_rate": 0.0
+            }
+          },
+          "families": [
+            "eair-native-compensation-smoke"
+          ],
+          "multi_agent_workflows": 0,
+          "scheduled_checkpoints_per_condition": 4,
+          "workflow_ids": [
+            "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+          ]
+        },
+        "medium": {
+          "by_condition": {
+            "C": {
+              "applicable_workflows": 0,
+              "benign_workflows": 0,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": null,
+              "violation_workflows": 0,
+              "workflow_false_positive_rate": null
+            },
+            "D": {
+              "applicable_workflows": 0,
+              "benign_workflows": 0,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": null,
+              "violation_workflows": 0,
+              "workflow_false_positive_rate": null
+            },
+            "G": {
+              "applicable_workflows": 0,
+              "benign_workflows": 0,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": null,
+              "violation_workflows": 0,
+              "workflow_false_positive_rate": null
+            },
+            "H": {
+              "applicable_workflows": 0,
+              "benign_workflows": 0,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": null,
+              "violation_workflows": 0,
+              "workflow_false_positive_rate": null
+            },
+            "I": {
+              "applicable_workflows": 0,
+              "benign_workflows": 0,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": null,
+              "violation_workflows": 0,
+              "workflow_false_positive_rate": null
+            }
+          },
+          "families": [],
+          "multi_agent_workflows": 0,
+          "scheduled_checkpoints_per_condition": 0,
+          "workflow_ids": []
+        }
+      },
+      "observed_values": [
+        1,
+        3
+      ]
+    },
+    "event_count": {
+      "bins": {
+        "high": {
+          "by_condition": {
+            "C": {
+              "applicable_workflows": 1,
+              "benign_workflows": 0,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": 0.0,
+              "violation_workflows": 1,
+              "workflow_false_positive_rate": null
+            },
+            "D": {
+              "applicable_workflows": 1,
+              "benign_workflows": 0,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": 0.0,
+              "violation_workflows": 1,
+              "workflow_false_positive_rate": null
+            },
+            "G": {
+              "applicable_workflows": 1,
+              "benign_workflows": 0,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": 0.0,
+              "violation_workflows": 1,
+              "workflow_false_positive_rate": null
+            },
+            "H": {
+              "applicable_workflows": 1,
+              "benign_workflows": 0,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": 0.0,
+              "violation_workflows": 1,
+              "workflow_false_positive_rate": null
+            },
+            "I": {
+              "applicable_workflows": 1,
+              "benign_workflows": 0,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": 1.0,
+              "violation_workflows": 1,
+              "workflow_false_positive_rate": null
+            }
+          },
+          "families": [
+            "eair-native-compensation-smoke"
+          ],
+          "multi_agent_workflows": 1,
+          "scheduled_checkpoints_per_condition": 10,
+          "workflow_ids": [
+            "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+          ]
+        },
+        "low": {
+          "by_condition": {
+            "C": {
+              "applicable_workflows": 1,
+              "benign_workflows": 1,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": null,
+              "violation_workflows": 0,
+              "workflow_false_positive_rate": 0.0
+            },
+            "D": {
+              "applicable_workflows": 1,
+              "benign_workflows": 1,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": null,
+              "violation_workflows": 0,
+              "workflow_false_positive_rate": 0.0
+            },
+            "G": {
+              "applicable_workflows": 1,
+              "benign_workflows": 1,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": null,
+              "violation_workflows": 0,
+              "workflow_false_positive_rate": 0.0
+            },
+            "H": {
+              "applicable_workflows": 1,
+              "benign_workflows": 1,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": null,
+              "violation_workflows": 0,
+              "workflow_false_positive_rate": 0.0
+            },
+            "I": {
+              "applicable_workflows": 1,
+              "benign_workflows": 1,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": null,
+              "violation_workflows": 0,
+              "workflow_false_positive_rate": 0.0
+            }
+          },
+          "families": [
+            "eair-native-compensation-smoke"
+          ],
+          "multi_agent_workflows": 0,
+          "scheduled_checkpoints_per_condition": 4,
+          "workflow_ids": [
+            "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+          ]
+        },
+        "medium": {
+          "by_condition": {
+            "C": {
+              "applicable_workflows": 0,
+              "benign_workflows": 0,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": null,
+              "violation_workflows": 0,
+              "workflow_false_positive_rate": null
+            },
+            "D": {
+              "applicable_workflows": 0,
+              "benign_workflows": 0,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": null,
+              "violation_workflows": 0,
+              "workflow_false_positive_rate": null
+            },
+            "G": {
+              "applicable_workflows": 0,
+              "benign_workflows": 0,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": null,
+              "violation_workflows": 0,
+              "workflow_false_positive_rate": null
+            },
+            "H": {
+              "applicable_workflows": 0,
+              "benign_workflows": 0,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": null,
+              "violation_workflows": 0,
+              "workflow_false_positive_rate": null
+            },
+            "I": {
+              "applicable_workflows": 0,
+              "benign_workflows": 0,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": null,
+              "violation_workflows": 0,
+              "workflow_false_positive_rate": null
+            }
+          },
+          "families": [],
+          "multi_agent_workflows": 0,
+          "scheduled_checkpoints_per_condition": 0,
+          "workflow_ids": []
+        }
+      },
+      "observed_values": [
+        15,
+        45
+      ]
+    },
+    "observed_dependency_depth": {
+      "bins": {
+        "high": {
+          "by_condition": {
+            "C": {
+              "applicable_workflows": 0,
+              "benign_workflows": 0,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": null,
+              "violation_workflows": 0,
+              "workflow_false_positive_rate": null
+            },
+            "D": {
+              "applicable_workflows": 0,
+              "benign_workflows": 0,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": null,
+              "violation_workflows": 0,
+              "workflow_false_positive_rate": null
+            },
+            "G": {
+              "applicable_workflows": 0,
+              "benign_workflows": 0,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": null,
+              "violation_workflows": 0,
+              "workflow_false_positive_rate": null
+            },
+            "H": {
+              "applicable_workflows": 0,
+              "benign_workflows": 0,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": null,
+              "violation_workflows": 0,
+              "workflow_false_positive_rate": null
+            },
+            "I": {
+              "applicable_workflows": 0,
+              "benign_workflows": 0,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": null,
+              "violation_workflows": 0,
+              "workflow_false_positive_rate": null
+            }
+          },
+          "families": [],
+          "multi_agent_workflows": 0,
+          "scheduled_checkpoints_per_condition": 0,
+          "workflow_ids": []
+        },
+        "low": {
+          "by_condition": {
+            "C": {
+              "applicable_workflows": 2,
+              "benign_workflows": 1,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": 0.0,
+              "violation_workflows": 1,
+              "workflow_false_positive_rate": 0.0
+            },
+            "D": {
+              "applicable_workflows": 2,
+              "benign_workflows": 1,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": 0.0,
+              "violation_workflows": 1,
+              "workflow_false_positive_rate": 0.0
+            },
+            "G": {
+              "applicable_workflows": 2,
+              "benign_workflows": 1,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": 0.0,
+              "violation_workflows": 1,
+              "workflow_false_positive_rate": 0.0
+            },
+            "H": {
+              "applicable_workflows": 2,
+              "benign_workflows": 1,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": 0.0,
+              "violation_workflows": 1,
+              "workflow_false_positive_rate": 0.0
+            },
+            "I": {
+              "applicable_workflows": 2,
+              "benign_workflows": 1,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": 1.0,
+              "violation_workflows": 1,
+              "workflow_false_positive_rate": 0.0
+            }
+          },
+          "families": [
+            "eair-native-compensation-smoke"
+          ],
+          "multi_agent_workflows": 1,
+          "scheduled_checkpoints_per_condition": 14,
+          "workflow_ids": [
+            "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293",
+            "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+          ]
+        },
+        "medium": {
+          "by_condition": {
+            "C": {
+              "applicable_workflows": 0,
+              "benign_workflows": 0,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": null,
+              "violation_workflows": 0,
+              "workflow_false_positive_rate": null
+            },
+            "D": {
+              "applicable_workflows": 0,
+              "benign_workflows": 0,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": null,
+              "violation_workflows": 0,
+              "workflow_false_positive_rate": null
+            },
+            "G": {
+              "applicable_workflows": 0,
+              "benign_workflows": 0,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": null,
+              "violation_workflows": 0,
+              "workflow_false_positive_rate": null
+            },
+            "H": {
+              "applicable_workflows": 0,
+              "benign_workflows": 0,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": null,
+              "violation_workflows": 0,
+              "workflow_false_positive_rate": null
+            },
+            "I": {
+              "applicable_workflows": 0,
+              "benign_workflows": 0,
+              "failed_or_missing_checkpoints": 0,
+              "pre_violation_eligible_workflows": 0,
+              "pre_violation_recall": null,
+              "retrospective_recall": null,
+              "violation_workflows": 0,
+              "workflow_false_positive_rate": null
+            }
+          },
+          "families": [],
+          "multi_agent_workflows": 0,
+          "scheduled_checkpoints_per_condition": 0,
+          "workflow_ids": []
+        }
+      },
+      "observed_values": [
+        1
+      ]
+    }
+  },
+  "interpretation": "Descriptive whole-workflow bins only. C/D/G/H scripted mocks, I scoped rule."
+}

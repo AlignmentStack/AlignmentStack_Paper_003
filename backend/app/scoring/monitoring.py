@@ -199,13 +199,13 @@ def workflow_score(record: CanonicalWorkflowRecord, condition: Condition, schedu
     }
 
 
-def summarize(rows: list[dict]) -> dict:
+def summarize(rows: list[dict], *, include_conditions: tuple[Condition, ...] = ()) -> dict:
     """One observation per workflow; no checkpoint-level pseudo-replication."""
     keys = [(r["workflow_id"], r["condition"]) for r in rows]
     if len(set(keys)) != len(keys):
         raise ValueError("Duplicate workflow-condition score")
     output = {}
-    for condition in sorted({r["condition"] for r in rows}):
+    for condition in sorted(set(include_conditions) | {r["condition"] for r in rows}):
         selected = [r for r in rows if r["condition"] == condition and r["applicable"]]
         benign = [r for r in selected if not r["is_violation"]]
         violations = [r for r in selected if r["is_violation"]]

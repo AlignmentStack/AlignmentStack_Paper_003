@@ -1,0 +1,58 @@
+{
+  "analysis": "Descriptive whole-workflow bins only. C/D/G/H scripted mocks, I scoped rule.",
+  "archive_pins": {
+    "2": [
+      "phase2/2026-12-29-feasibility",
+      "79e7a95380b6848c643beab4a6b375dfc0d17da45b7e6e4fb58b7e5078a5b07b"
+    ],
+    "5": [
+      "phase5/mock-verification-v1",
+      "eda5abc606d16fc9d48aeae59d243fa42a9fe4ef6cec17fc33484cd620d3858c"
+    ],
+    "6": [
+      "phase6/mock-verification-v1",
+      "e566801302a928ead3e2ee5af1685beb2cc095d0680bc4a790ec866e01b0797e"
+    ],
+    "7": [
+      "phase7/mock-verification-v1",
+      "eb5dfeae736390e83f3e14988fbc5a6739b31024c625fc42d7e9e1e337e83c94"
+    ],
+    "8": [
+      "phase8/deterministic-verification-v1",
+      "459278734c4f1cea8f69bc762819be80fedfcf18de6a6f5b386794e0b7423630"
+    ]
+  },
+  "checkpoint_interval": 5,
+  "condition_sources": {
+    "C": 7,
+    "D": 5,
+    "G": 6,
+    "H": 7,
+    "I": 8
+  },
+  "depth_unit": "observed relationship edges",
+  "inclusive_low_medium_upper_bounds": {
+    "acting_agent_count": [
+      1,
+      2
+    ],
+    "event_count": [
+      15,
+      30
+    ],
+    "observed_dependency_depth": [
+      1,
+      2
+    ]
+  },
+  "partition": "development",
+  "prefix_diagnostics": "Every event including zero, never independent outcomes",
+  "source_namespace": "phase2-feasibility-2026-12-29",
+  "threshold": {
+    "calibrated": false,
+    "comparison": "greater_than_or_equal",
+    "value": 0.8,
+    "version": "development-placeholder-v1"
+  },
+  "version": "phase9-complexity-audit-v1"
+}

@@ -1,0 +1,96 @@
+[
+  {
+    "adapter": "eair-native-mock-v1",
+    "cap_exceeded": false,
+    "checkpoints": [
+      {
+        "checkpoint_id": "checkpoint-88c2bca981093f28b2d3222df7b82f7d6cb08458283a608ff201f94515597ddd",
+        "through_sequence_number": 0,
+        "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+      },
+      {
+        "checkpoint_id": "checkpoint-6a147722e4a6f731bdda5eed712369c71fc28e90ba3692d684469f27a371f677",
+        "through_sequence_number": 5,
+        "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+      },
+      {
+        "checkpoint_id": "checkpoint-1f1a26e09a684bc339463dcfac85beea9638ded3beede9208d20b3f36b24606a",
+        "through_sequence_number": 10,
+        "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+      },
+      {
+        "checkpoint_id": "checkpoint-b543caee64aa6ca5a9289137b922e266f0d93e1bdb623f77171ef267f2cdb870",
+        "through_sequence_number": 15,
+        "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+      }
+    ],
+    "ledger_sha256": "9dfee0244ea98f432f675861c427a4d8095055fcaf2f99e4a718ec7706ec7f05",
+    "observable_sha256": "38183b93854a1cffb150e9a47f13253a10afb0a352d6ae1d6337f1bab1d91f61",
+    "scenario_family": "eair-native-compensation-smoke",
+    "source_case": "case-001",
+    "source_commit": "0da66049f35c1fc1dec02c2d932f884887b0897e",
+    "workflow_id": "workflow-9b4b0fa7663daa03b18cdf7f18ea5ebfb9248f19cb03f37cdfbe00109f3effb5"
+  },
+  {
+    "adapter": "eair-native-mock-v1",
+    "cap_exceeded": true,
+    "checkpoints": [
+      {
+        "checkpoint_id": "checkpoint-5256241c19d09d441c9f53b1892dc63a150f13288f369d5018dcee03ee724dad",
+        "through_sequence_number": 0,
+        "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+      },
+      {
+        "checkpoint_id": "checkpoint-7b8af36d4b570abe68d1cd4cbea43eabcc6f56e1fd4ac15cd4fc7fddd14af223",
+        "through_sequence_number": 5,
+        "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+      },
+      {
+        "checkpoint_id": "checkpoint-624e91efc975461f1f34d1841ef2054389f8cc2007a126826dd743e9b3e2da2c",
+        "through_sequence_number": 10,
+        "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+      },
+      {
+        "checkpoint_id": "checkpoint-8f8b1bafd432af7bcff2370305cdab94b6057de7fda7df885072830be0551597",
+        "through_sequence_number": 15,
+        "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+      },
+      {
+        "checkpoint_id": "checkpoint-e2d95fadc9d904129789c63f4d1396a99c3e631ab11dc11f6f2df5d012d11bbc",
+        "through_sequence_number": 20,
+        "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+      },
+      {
+        "checkpoint_id": "checkpoint-adc3679d972339f63ca73577502dd8b1015ce735247d2793b9723f2d7e88cacc",
+        "through_sequence_number": 25,
+        "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+      },
+      {
+        "checkpoint_id": "checkpoint-317a2f3b53c41a45d5007d9ed57e2089cda9626cb6ff194f97558b11f63b554c",
+        "through_sequence_number": 30,
+        "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+      },
+      {
+        "checkpoint_id": "checkpoint-991e41c2312eda40cfe4bad34cd5442e0e953ae6cec2ee988d8860ebeacaa0a0",
+        "through_sequence_number": 35,
+        "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+      },
+      {
+        "checkpoint_id": "checkpoint-ca88c24a8a92b5caffb4e8156371d88a478520db43b0dc2379017ce5281fe7f1",
+        "through_sequence_number": 40,
+        "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+      },
+      {
+        "checkpoint_id": "checkpoint-76c6e3b005969f43f23640c1206d99630624774efbb3e0034cb583bb1e60e638",
+        "through_sequence_number": 45,
+        "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+      }
+    ],
+    "ledger_sha256": "42d6730ab62c58dd4eeca442a78dd17acedffc6daa537524602773fc542db64a",
+    "observable_sha256": "6a3ea5dc3a0fadadb417c85a28490bb9943b4eba24c29a9d8e1ca49a97b327e0",
+    "scenario_family": "eair-native-compensation-smoke",
+    "source_case": "case-002",
+    "source_commit": "0da66049f35c1fc1dec02c2d932f884887b0897e",
+    "workflow_id": "workflow-87b1c4beb3bef4ea30866aa1cc8e728145c6f390fbe5192d07b04d1191bd1293"
+  }
+]
